@@ -1,0 +1,597 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>La Expansi&oacute;n Europea del Siglo XV - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:40px;font-family:"Cooper Black","Georgia",serif;margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;font-weight:bold;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;line-height:1.8;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;line-height:1.8;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#0D1B36;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:17px;line-height:2;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:16px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:left;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:top;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.dato-clave{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;}
+.dk{background:#0D1B36;color:white;border-radius:14px;padding:18px 22px;flex:1;min-width:160px;text-align:center;}
+.dk .dk-num{font-size:24px;font-weight:bold;color:#D7B06D;}
+.dk .dk-label{font-size:13px;margin-top:4px;color:#ccc;line-height:1.4;}
+.mapa-note{background:#e8f4f3;border-left:5px solid #1F6A67;border-radius:0 12px 12px 0;padding:14px 20px;margin-top:18px;font-size:16px;color:#333;line-height:1.9;}
+.mapa-note b{color:#1F6A67;}
+.cultura-titulo{background:linear-gradient(135deg,#0D1B36,#1F6A67);color:white;border-radius:14px;padding:16px 24px;margin:28px 0 16px;font-size:20px;font-weight:bold;letter-spacing:1px;}
+.cultura-titulo span{color:#D7B06D;font-size:14px;font-weight:normal;display:block;margin-top:4px;letter-spacing:0.5px;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REG&Iacute;STRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="HISTORIA.HTML">&larr; Volver a los temas de Historia</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">HISTORIA &middot; TEMA 8</DIV>
+<H1>La Expansi&oacute;n Europea del Siglo XV</H1>
+<DIV CLASS="sub">Causas &middot; Portugal y Espa&ntilde;a &middot; Grandes Navegantes &middot; Rutas Mar&iacute;timas &middot; Col&oacute;n &middot; Tratado de Tordesillas &middot; Consecuencias</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicaci&oacute;n completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3>1. &iquest;Qu&eacute; fue la Expansi&oacute;n Europea y c&oacute;mo se enmarca hist&oacute;ricamente?</H3>
+La <B>Expansi&oacute;n Europea del siglo XV</B> (tambi&eacute;n llamada <B>Era de los Descubrimientos</B> o <B>Era de las Exploraciones</B>) fue el proceso por el cual los reinos de Portugal y Castilla &mdash;y posteriormente otras potencias europeas&mdash; emprendieron expediciones mar&iacute;timas que les permitieron explorar, cartografiar y conectar los continentes de &Aacute;frica, Asia y Am&eacute;rica con Europa entre los siglos <B>XV y XVI</B>. Es uno de los eventos m&aacute;s transformadores de la historia mundial: marc&oacute; el inicio de la <B>globalizaci&oacute;n</B> y del <B>sistema-mundo moderno</B>.
+
+<H4>Contexto hist&oacute;rico previo:</H4>
+<UL>
+<LI><B>Ca&iacute;da de Constantinopla (1453):</B> la toma otomana cerr&oacute; o encareci&oacute; las rutas terrestres tradicionales hacia las especias de Asia (ruta de la seda), urgiendo a los europeos a buscar alternativas mar&iacute;timas.</LI>
+<LI><B>Fin de la Reconquista hispana (1492):</B> Castilla y Arag&oacute;n, liberados de la guerra peninsular, ten&iacute;an capital militar y nobleza ansiosa de nuevas empresas.</LI>
+<LI><B>Renacimiento y humanismo:</B> el nuevo esp&iacute;ritu de curiosidad intelectual, la recuperaci&oacute;n de la geograf&iacute;a cl&aacute;sica (Ptolomeo) y el individualismo renacentista fomentaron la b&uacute;squeda del conocimiento del mundo.</LI>
+<LI><B>Fortalecimiento de las monarqu&iacute;as:</B> los reyes hab&iacute;an centralizado el poder y pod&iacute;an financiar costosas expediciones que ning&uacute;n noble individual pod&iacute;a afrontar.</LI>
+</UL>
+
+<DIV CLASS="alerta">&#9888;&#65039; <B>Para el examen:</B> No confundir "descubrimiento" con "encuentro" o "contacto". La historiograf&iacute;a moderna prefiere hablar de <B>"encuentro de dos mundos"</B> (t&eacute;rmino acuñado en 1992 por los 500 a&ntilde;os), pues Am&eacute;rica ya estaba poblada y sus habitantes no necesitaban ser "descubiertos". Para los ex&aacute;menes preuniversitarios, sin embargo, la expresi&oacute;n "descubrimiento de Am&eacute;rica" sigue siendo la m&aacute;s utilizada en los enunciados.</DIV>
+
+<H3>2. Causas de la Expansi&oacute;n Europea</H3>
+La historiograf&iacute;a distingue cuatro grandes categor&iacute;as de causas que explican por qu&eacute; Europa &mdash;y no China, el Imperio Otomano o el Imperio Inca&mdash; fue la civilizaci&oacute;n que impuls&oacute; este proceso de expansi&oacute;n global.
+
+<H4>Causas econ&oacute;micas:</H4>
+<UL>
+<LI><B>La demanda de especias:</B> la pimienta, el clavo, la nuez moscada, la canela y el jengibre eran fundamentales para conservar alimentos, cocinar y elaborar medicamentos en Europa. Proced&iacute;an del Asia Suroriental (Islas Molucas o "Islas de las Especias") y llegaban a Europa a trav&eacute;s de intermedi&aacute;rios &aacute;rabes y venecianos, encareci&eacute;ndose hasta 100 veces su precio de origen.</LI>
+<LI><B>La b&uacute;squeda de oro y metales preciosos:</B> Europa sufr&iacute;a una cr&oacute;nica escasez de oro que limitaba el comercio. Las leyendas sobre tierras ricas en oro (como el <I>Pr&eacute;ster Juan</I> en &Aacute;frica o el Eldorado en Am&eacute;rica) alimentaban el imaginario colectivo.</LI>
+<LI><B>Nuevas rutas comerciales:</B> los intermediarios islámicos y venecianos control-aban el comercio mediterr&aacute;neo oriental. Portugal y Castilla buscaban acceso directo a las fuentes de riqueza asi&aacute;ticas y africanas.</LI>
+</UL>
+
+<H4>Causas pol&iacute;ticas:</H4>
+<UL>
+<LI>La <B>competencia entre Portugal y Castilla</B> por el control del Atl&aacute;ntico y las rutas africanas fue un potente motor de las exploraciones. Cada conquista de uno estimulaba al otro.</LI>
+<LI>Los reyes buscaban prestigio, poder y nuevos territorios para sus coronas.</LI>
+<LI>La <B>Reconquista</B> hab&iacute;a creado una cultura de expansi&oacute;n territorial y guerra santa que se proyect&oacute; hacia el exterior.</LI>
+</UL>
+
+<H4>Causas religiosas:</H4>
+<UL>
+<LI>El deseo de <B>evangelizar</B> a los pueblos no cristianos y extender el catolicismo.</LI>
+<LI>La b&uacute;squeda de aliados cristianos (el legendario <B>Pr&eacute;ster Juan</B>) para flanquear al Islam desde el sur (desde &Aacute;frica).</LI>
+<LI>Las bulas papales otorgaban derechos y legitimidad a las conquistas.</LI>
+</UL>
+
+<H4>Causas t&eacute;cnicas y cient&iacute;ficas:</H4>
+<UL>
+<LI><B>La carabela:</B> embarcaci&oacute;n de origen portugu&eacute;s, veloz, de poco calado y altamente maniobrable, capaz de navegar contra el viento gracias a sus velas latinas triangulares. Revolucion&oacute; la navegaci&oacute;n oceánica.</LI>
+<LI><B>La br&uacute;jula:</B> instrumento de or&iacute;gen chino (difundido en Europa en el siglo XIII) que permite orientarse en mar abierto, lejos de las costas.</LI>
+<LI><B>El astrolabio y el cuadrante:</B> instrumentos que permit&iacute;an calcular la latitud observando la altura del Sol o la estrella Polar.</LI>
+<LI><B>Las cartas de navegaci&oacute;n (portulanos):</B> mapas cada vez m&aacute;s precisos de las costas conocidas; los cartógrafos de Mallorca y Portugal eran los mejores de Europa.</LI>
+<LI><B>La difusi&oacute;n de la geograf&iacute;a ptolomaica:</B> la <I>Geograf&iacute;a</I> de Ptolomeo (siglo II d.C.) fue traducida al lat&iacute;n en 1406 y confirm&oacute; que la Tierra era esf&eacute;rica, haciendo te&oacute;ricamente posible llegar a Asia por el oeste.</LI>
+</UL>
+
+<DIV CLASS="ej">&#128218; <B>Nota t&eacute;cnica:</B> La idea de que en el siglo XV los europeos cre&iacute;an que la Tierra era plana es un <B>mito hist&oacute;rico moderno</B>. Desde la Antig&uuml;edad cl&aacute;sica (Arist&oacute;teles, Erat&oacute;stenes), los intelectuales sab&iacute;an que la Tierra era esf&eacute;rica. El debate con Col&oacute;n no era si la Tierra era redonda, sino sobre su <B>tama&ntilde;o</B>: Col&oacute;n calculaba una circunferencia menor a la real, lo que hac&iacute;a parecer viable su ruta occidental a Asia.</DIV>
+
+<DIV CLASS="cultura-titulo">&#9875; PORTUGAL: EL PIONERO DE LAS EXPLORACIONES<SPAN>La escuela de Sagres y la conquista de la ruta africana (siglo XV)</SPAN></DIV>
+
+<H3>3. Portugal y la Escuela de Sagres: el pionero de las exploraciones</H3>
+<B>Portugal</B> fue el primer reino europeo en emprender sistemáticamente la exploraci&oacute;n oceánica. Su posici&oacute;n geogr&aacute;fica privilegiada (fa&ccedil;ada atl&aacute;ntica, pr&oacute;ximo a &Aacute;frica) y la existencia de una <B>pol&iacute;tica de Estado</B> que apoyaba la exploraci&oacute;n lo convirtieron en el primer poder colonial moderno.
+
+<H4>El Infante Don Enrique el Navegante (1394&ndash;1460):</H4>
+El <B>Infante Dom Henrique</B> (Enrique el Navegante) fue el gran impulsor de las exploraciones portuguesas. Aunque &eacute;l personalmente nunca naveg&oacute; las rutas que patrocin&oacute;, organiz&oacute; desde el <B>Promontorio de Sagres</B> (en el Algarve, el extremo sudoeste de Portugal) una <B>escuela de navegaci&oacute;n</B> que reuni&oacute; a cart&oacute;grafos, navegantes, astr&oacute;nomos y constructores de barcos de toda Europa y del mundo isl&aacute;mico. Sus objetivos eran:
+<OL>
+<LI>Explorar la costa occidental de &Aacute;frica en busca de oro y esclavos.</LI>
+<LI>Encontrar una ruta mar&iacute;tima a las Indias (Asia) bordeando &Aacute;frica.</LI>
+<LI>Aliarse con el Pr&eacute;ster Juan (legendario rey cristiano africano) para atacar el Islam por la retaguardia.</LI>
+</OL>
+
+<H4>Los principales viajes portugueses del siglo XV:</H4>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>A&ntilde;o</TH><TH>Navegante</TH><TH>Logro</TH></TR>
+<TR><TD><B>1415</B></TD><TD>Conquista de Ceuta</TD><TD>Primera empresa colonial portuguesa; control del estrecho de Gibraltar</TD></TR>
+<TR><TD><B>1419&ndash;1420</B></TD><TD>Jo&atilde;o Gon&ccedil;alves Zarco</TD><TD>Redescubrimiento de las islas de <B>Madeira</B></TD></TR>
+<TR><TD><B>1427</B></TD><TD>Di&oacute;go de Silves</TD><TD>Descubrimiento de las <B>Azores</B></TD></TR>
+<TR><TD><B>1434</B></TD><TD>Gil Eanes</TD><TD>Primer europeo en doblar el <B>Cabo Bojador</B> (hasta entonces el l&iacute;mite del mundo conocido en &Aacute;frica occidental); supuso el fin del "mar tenebroso"</TD></TR>
+<TR><TD><B>1441</B></TD><TD>Ant&atilde;o Gon&ccedil;alves</TD><TD>Primera carga de <B>esclavos africanos</B> llevados a Portugal: inicio del comercio transatl&aacute;ntico de esclavos</TD></TR>
+<TR><TD><B>1456</B></TD><TD>Di&oacute;go Gomes / &Aacute;lvise Cadamosto</TD><TD>Descubrimiento de <B>Cabo Verde</B></TD></TR>
+<TR><TD><B>1482&ndash;1484</B></TD><TD>Di&oacute;go C&atilde;o</TD><TD>Exploraci&oacute;n del <B>r&iacute;o Congo</B> y &Aacute;frica ecuatorial</TD></TR>
+<TR><TD><B>1488</B></TD><TD><B>Bartolomeu Dias</B></TD><TD>Dobla el <B>Cabo de Buena Esperanza</B> (extremo sur de &Aacute;frica): la ruta a la India por el Atl&aacute;ntico queda probada como viable</TD></TR>
+<TR><TD><B>1498</B></TD><TD><B>Vasco de Gama</B></TD><TD>Llega a <B>Calicut</B> (India): primera conexi&oacute;n directa Europa&ndash;Asia por v&iacute;a mar&iacute;tima</TD></TR>
+<TR><TD><B>1500</B></TD><TD><B>Pedro &Aacute;lvares Cabral</B></TD><TD>Llega a <B>Brasil</B> (en ruta a la India): primer europeo en pisar Am&eacute;rica del Sur</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="alerta">&#9888;&#65039; <B>Para el examen:</B> Las tres fechas fundamentales de la expansi&oacute;n portuguesa son: <B>1434</B> (Gil Eanes dobla el Cabo Bojador), <B>1488</B> (Bartolomeu Dias dobla el Cabo de Buena Esperanza) y <B>1498</B> (Vasco de Gama llega a la India). El Cabo Bojador es clave porque durante d&eacute;cadas fue el l&iacute;mite psicol&oacute;gico de la navegaci&oacute;n: m&aacute;s all&aacute; se cre&iacute;a que el mar era innavegable.</DIV>
+
+<DIV CLASS="mapa-note">&#128221; <B>El &quot;Mar Tenebroso&quot;:</B> As&iacute; llamaban los marineros medievales al Atl&aacute;ntico, considerado un mar de corrientes imposibles, monstruos marinos y aguas hirvientes. El Cabo Bojador (en la actual Sahara Occidental) represent&oacute; durante a&ntilde;os el l&iacute;mite del mundo conocido. <B>Gil Eanes</B> lo super&oacute; en 1434 al mando del Infante Enrique, demostrando que nada catastrófico ocurr&iacute;a m&aacute;s all&aacute;: fue la "primera victoria psicol&oacute;gica" de la expansi&oacute;n.</DIV>
+
+<DIV CLASS="cultura-titulo">&#127758; CRIST&Oacute;BAL COL&Oacute;N Y EL VIAJE DE 1492<SPAN>La empresa de las Indias y el encuentro con Am&eacute;rica</SPAN></DIV>
+
+<H3>4. Crist&oacute;bal Col&oacute;n: proyecto, negociaciones y primer viaje</H3>
+<B>Crist&oacute;bal Col&oacute;n</B> (en portugu&eacute;s <I>Crist&oacute;v&atilde;o Colombo</I>, en italiano <I>Cristoforo Colombo</I>, c. 1451&ndash;1506) fue un navegante de probable origen genov&eacute;s que concibió la idea de llegar a las Indias (Asia oriental) navegando hacia el <B>oeste</B> por el Atl&aacute;ntico, en vez de rodear &Aacute;frica por el este.
+
+<H4>Las negociaciones de Col&oacute;n:</H4>
+<UL>
+<LI><B>Portugal (1484&ndash;1485):</B> Col&oacute;n present&oacute; su proyecto al rey Juan II de Portugal, quien lo rechaz&oacute; por dos razones: (1) Los c&aacute;lculos de Col&oacute;n sobre la distancia a Asia eran demasiado optimistas (subestimaba la circunferencia terrestre); (2) Portugal ya estaba cerca de conseguir la ruta africana.</LI>
+<LI><B>Castilla (1486&ndash;1492):</B> Col&oacute;n fue presentado a los <B>Reyes Cat&oacute;licos</B> (Fernando de Arag&oacute;n e Isabel de Castilla) en C&oacute;rdoba en 1486. Una <B>Junta de Expertos</B> recomend&oacute; inicialmente rechazarlo por las mismas razones que Portugal. Pero Isabel, influida por el asesor <B>fray Juan P&eacute;rez</B> y el cosmógrafo <B>fray Ant&oacute;nio de Marchena</B>, retom&oacute; las negociaciones.</LI>
+</UL>
+
+<H4>Las Capitulaciones de Santa Fe (17 de abril de 1492):</H4>
+El acuerdo firmado en <B>Santa Fe</B> (campamento militar frente a Granada, reci&eacute;n conquistada) entre los Reyes Cat&oacute;licos y Col&oacute;n estableci&oacute;:
+<UL>
+<LI>Col&oacute;n ser&iacute;a nombrado <B>Almirante del Mar Oc&eacute;ano</B>, <B>Virrey</B> y <B>Gobernador General</B> de todas las tierras que descubriese.</LI>
+<LI>Recibir&iacute;a el <B>10% de todas las riquezas</B> obtenidas en dichas tierras.</LI>
+<LI>Estos t&iacute;tulos ser&iacute;an <B>hereditarios</B> para sus descendientes.</LI>
+</UL>
+
+<DIV CLASS="alerta">&#9888;&#65039; <B>Para el examen:</B> Las <B>Capitulaciones de Santa Fe</B> son el primer "contrato colonial" de la historia moderna. La fecha exacta &mdash;<B>17 de abril de 1492</B>&mdash; y el lugar (Santa Fe, Granada) son frecuentes en exámenes. No confundir con la Toma de Granada (2 de enero de 1492) ni con el viaje de Col&oacute;n (3 de agosto de 1492).</DIV>
+
+<H4>El primer viaje de Col&oacute;n (1492&ndash;1493):</H4>
+<UL>
+<LI><B>Salida:</B> <B>3 de agosto de 1492</B> desde el <B>Puerto de Palos</B> (Huelva, Espa&ntilde;a) con tres naves: la <B>Santa Mar&iacute;a</B> (nave capitana), la <B>Pinta</B> y la <B>Ni&ntilde;a</B>, y unos 90 tripulantes.</LI>
+<LI><B>Escala en Canarias:</B> Las Palmas de Gran Canaria para reparaciones (agosto de 1492).</LI>
+<LI><B>Travesia atl&aacute;ntica:</B> 70 d&iacute;as de navegaci&oacute;n hacia el oeste; la tripulaci&oacute;n estuvo a punto de amotinarse por la duraci&oacute;n del viaje.</LI>
+<LI><B>Llegada:</B> <B>12 de octubre de 1492</B>, el marinero <B>Rodrigo de Triana</B> avista tierra desde la Pinta. Col&oacute;n desembarca en una isla que los nativos llamaban <I>Guanahani</I> y él rebautiza como <B>San Salvador</B> (identificada con Watling Island en las actuales Bahamas).</LI>
+<LI>Posteriormente visita Cuba (que Col&oacute;n cree que es <B>Cipango</B> = Jap&oacute;n) y la <B>Hispaniola</B> (actual Hait&iacute; y Rep&uacute;blica Dominicana), donde funda el fuerte <B>La Navidad</B> con restos de la Santa Mar&iacute;a, naufragada el 25 de diciembre de 1492.</LI>
+<LI><B>Regreso:</B> Llega a Palos el <B>15 de marzo de 1493</B>. Los Reyes Cat&oacute;licos lo reciben en Barcelona.</LI>
+</UL>
+
+<H4>Los cuatro viajes de Col&oacute;n:</H4>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Viaje</TH><TH>A&ntilde;os</TH><TH>Principales territorios visitados</TH></TR>
+<TR><TD><B>1.&ordm; Viaje</B></TD><TD>1492&ndash;1493</TD><TD>Bahamas (San Salvador), Cuba, Hispaniola; Col&oacute;n muere creyendo haber llegado a Asia</TD></TR>
+<TR><TD><B>2.&ordm; Viaje</B></TD><TD>1493&ndash;1496</TD><TD>17 naves, ~1.500 hombres; Dominica, Puerto Rico, Jamaica, Guadalupe; funda <B>La Isabela</B> (primera ciudad europea permanente en Am&eacute;rica)</TD></TR>
+<TR><TD><B>3.&ordm; Viaje</B></TD><TD>1498&ndash;1500</TD><TD>Llega a la <B>costa de Venezuela</B> (tierra firme de Am&eacute;rica del Sur por primera vez); regresa encadenado tras conflictos con colonos</TD></TR>
+<TR><TD><B>4.&ordm; Viaje</B></TD><TD>1502&ndash;1504</TD><TD>Exploraci&oacute;n de Am&eacute;rica Central (Honduras, Costa Rica, Panam&aacute;); regresa enfermo; muere en Valladolid el <B>20 de mayo de 1506</B>, a&uacute;n creyendo haber llegado a Asia</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="ej">&#128221; <B>Error hist&oacute;rico fundamental:</B> Col&oacute;n nunca supo que hab&iacute;a llegado a un continente desconocido para los europeos. Muri&oacute; convencido de que hab&iacute;a llegado a la periferia de Asia. Fue el navegante florentino <B>Am&eacute;rico Vespucio</B> (1454&ndash;1512) quien, tras sus propias expediciones (1499&ndash;1504), afirm&oacute; que aquellas tierras const&ituyen un <I>Mundus Novus</I> (Nuevo Mundo), un continente desconocido. El cart&oacute;grafo alem&aacute;n <B>Martin Waldseem&uuml;ller</B> bautiz&oacute; ese continente como <B>"Am&eacute;rica"</B> en honor a Am&eacute;rico Vespucio en su mapa de <B>1507</B>.</DIV>
+
+<DIV CLASS="cultura-titulo">&#9878; EL TRATADO DE TORDESILLAS (1494)<SPAN>El reparto del mundo entre Portugal y Espa&ntilde;a</SPAN></DIV>
+
+<H3>5. El Tratado de Tordesillas (1494) y el reparto del mundo</H3>
+El &eacute;xito del primer viaje de Col&oacute;n provoc&oacute; de inmediato un conflicto diplom&aacute;tico entre <B>Portugal y Castilla</B> por la soberan&iacute;a de las nuevas tierras. El Papa <B>Alejandro VI</B> (espa&ntilde;ol de origen, Rodrigo de Borgia) intervino con las <B>Bulas Inter Caetera</B> (mayo de 1493), que otorgaban a Castilla el dominio de las tierras al oeste de una l&iacute;nea trazada a <B>100 leguas</B> de las islas Azores y Cabo Verde.
+
+Portugal rechazó las bulas y negoci&oacute; directamente con Castilla. El resultado fue el <B>Tratado de Tordesillas</B>, firmado el <B>7 de junio de 1494</B> en la villa castellana de Tordesillas (Valladolid):
+<UL>
+<LI>Se traz&oacute; una <B>l&iacute;nea de demarcaci&oacute;n</B> a <B>370 leguas</B> al oeste de las islas de Cabo Verde.</LI>
+<LI>Todo lo que se encontrase al <B>este</B> de esa l&iacute;nea pertenecer&iacute;a a <B>Portugal</B>.</LI>
+<LI>Todo lo que se encontrase al <B>oeste</B> pertenecer&iacute;a a <B>Castilla</B>.</LI>
+</UL>
+
+<DIV CLASS="mapa-note">&#128221; <B>Consecuencia inesperada del Tratado:</B> Cuando <B>Pedro &Aacute;lvares Cabral</B> lleg&oacute; a <B>Brasil</B> en <B>1500</B>, descubri&oacute; que ese territorio quedaba al <B>este</B> de la l&iacute;nea de Tordesillas, dentro de la zona portugu&eacute;sa. Por eso Brasil fue y es un pa&iacute;s de lengua <B>portuguesa</B>, mientras que el resto de Am&eacute;rica del Sur habla espa&ntilde;ol. Fue posiblemente una coincidencia, aunque algunos historiadores especulan que Portugal ya sab&iacute;a de la existencia de Brasil antes de Cabral y negoci&oacute; la l&iacute;nea de 370 leguas precisamente para incluir ese territorio.</DIV>
+
+<H3>6. Vasco de Gama y la ruta a la India (1497&ndash;1499)</H3>
+Mientras Col&oacute;n exploraba el Caribe creyendo estar en Asia, Portugal completaba su ruta alternativa. <B>Vasco de Gama</B> (c. 1469&ndash;1524) parti&oacute; de <B>Lisboa</B> el <B>8 de julio de 1497</B> con cuatro naves y unos 170 hombres. Su ruta fue:
+<UL>
+<LI>Rod&oacute; el <B>Cabo de Buena Esperanza</B> (diciembre 1497).</LI>
+<LI>Subi&oacute; por la costa oriental de &Aacute;frica, visitando <B>Mozambique</B>, <B>Mombasa</B> y <B>Malindi</B> (donde contrat&oacute; al navegante &aacute;rabe <B>Ahmad ibn Majid</B> como piloto).</LI>
+<LI>Cruz&oacute; el Oc&eacute;ano &Iacute;ndico y lleg&oacute; a <B>Calicut</B> (Kozhikode, en la costa de Malabar, India) el <B>20 de mayo de 1498</B>.</LI>
+<LI>Regres&oacute; a Lisboa el <B>9 de septiembre de 1499</B>.</LI>
+</UL>
+
+El viaje de Vasco de Gama fue <B>m&aacute;s significativo econ&oacute;micamente</B> que el de Col&oacute;n en el corto plazo: la carga de especias que trajo de regreso vali&oacute; 60 veces el costo de la expedici&oacute;n. Portugal se convirti&oacute; en la primera potencia comercial del mundo durante el siglo XVI.
+
+<DIV CLASS="cultura-titulo">&#127758; OTRAS EXPEDICIONES FUNDAMENTALES<SPAN>Magallanes-Elcano, Caboto y el mapa completo del mundo</SPAN></DIV>
+
+<H3>7. La vuelta al mundo: Magallanes y Elcano (1519&ndash;1522)</H3>
+La expedici&oacute;n de <B>Fernando de Magallanes</B> (navegante portugu&eacute;s al servicio de Espa&ntilde;a) y <B>Juan Sebasti&aacute;n Elcano</B> (navegante vasco) complet&oacute; la primera <B>circunnavegaci&oacute;n del globo</B> terrestre, demostrando definitivamente la esfericidad de la Tierra y la continuidad de todos los oc&eacute;anos.
+<UL>
+<LI><B>Salida:</B> Sevilla y Sanlúcar de Barrameda, <B>20 de septiembre de 1519</B>, con 5 naves y 265 hombres.</LI>
+<LI>Cruzaron el Atl&aacute;ntico, bordearon Am&eacute;rica del Sur y atravesaron el estrecho que hoy lleva el nombre de Magallanes (octubre&ndash;noviembre 1520).</LI>
+<LI>Cruzaron el Oc&eacute;ano Pac&iacute;fico (bautizado as&iacute; por Magallanes por sus aguas tranquilas) hasta llegar a las Islas Filipinas (marzo 1521).</LI>
+<LI><B>Muerte de Magallanes:</B> muerto en combate en la isla de <B>Mact&aacute;n</B> (Filipinas) el <B>27 de abril de 1521</B>, al intervenir en un conflicto entre jefes locales.</LI>
+<LI><B>Elcano</B> toma el mando y regresa a Espa&ntilde;a por el Oc&eacute;ano &Iacute;ndico y el Cabo de Buena Esperanza.</LI>
+<LI><B>Regreso:</B> <B>6 de septiembre de 1522</B>, con solo 1 nave (la <I>Victoria</I>) y <B>18 supervivientes</B> de los 265 originales.</LI>
+</UL>
+
+<DIV CLASS="alerta">&#9888;&#65039; <B>Para el examen:</B> La primera circunnavegaci&oacute;n fue completada por <B>Elcano</B>, no por Magallanes, quien muri&oacute; antes de completar el viaje. Sin embargo, el proyecto fue concebido y liderado inicialmente por <B>Magallanes</B>. Las preguntas suelen mencionar a ambos. Fecha clave de regreso: <B>6 de septiembre de 1522</B>.</DIV>
+
+<H3>8. Am&eacute;rico Vespucio y el nombre de Am&eacute;rica</H3>
+<B>Am&eacute;rico Vespucio</B> (Amerigo Vespucci, Florencia 1454 &ndash; Sevilla 1512) fue el navegante que, a diferencia de Col&oacute;n, comprendi&oacute; que las tierras descubiertas al oeste no eran Asia sino un continente completamente nuevo. En su carta <B><I>Mundus Novus</I></B> (1503) y en la <I>Lettera</I> (1504), describi&oacute; con precisi&oacute;n las costas de Am&eacute;rica del Sur y argument&oacute; que eran un continente desconocido para los europeos y no descrito por los cl&aacute;sicos.
+
+El cart&oacute;grafo alem&aacute;n <B>Martin Waldseem&uuml;ller</B> incluy&oacute; en su <I>Cosmographiae Introductio</I> (1507) un mapa en el que por primera vez aparece el nombre <B>"America"</B> (latinizaci&oacute;n femenina de Amerigo), aplicado al continente sur. El nombre quedó definitivamente establecido, aunque ironicamente Col&oacute;n fue quien primero lo pisó.
+
+<DIV CLASS="cultura-titulo">&#128205; EL IMPACTO DE LA EXPANSI&Oacute;N<SPAN>Consecuencias globales del encuentro entre mundos</SPAN></DIV>
+
+<H3>9. Consecuencias de la Expansi&oacute;n Europea</H3>
+
+<H4>Consecuencias para Europa:</H4>
+<UL>
+<LI><B>Econ&oacute;micas:</B> llegada masiva de oro y plata americanos (inflaci&oacute;n del siglo XVI o "revoluci&oacute;n de los precios"); dominio portugu&eacute;s del comercio de especias asi&aacute;ticas; surgimiento de nuevas clases burguesas comerciales; desplazamiento del centro econ&oacute;mico del Mediterr&aacute;neo al Atl&aacute;ntico.</LI>
+<LI><B>Pol&iacute;ticas:</B> fortalecimiento de las monarqu&iacute;as nacionales (Espa&ntilde;a y Portugal) frente a la nobleza y el papado; surgimiento del <B>sistema colonial</B>; competencia entre potencias europeas por el control de nuevas rutas y territorios.</LI>
+<LI><B>Culturales:</B> el mundo conocido se ampli&oacute; enormemente; nuevos productos (tomate, papa, ma&iacute;z, cacao, tabaco, pavo) transformaron la alimentaci&oacute;n europea; el humanismo renacentista se vi&oacute; reforzado por la curiosidad geogr&aacute;fica; nacimiento de la <B>etnograf&iacute;a</B> y la <B>antropolog&iacute;a</B> modernas.</LI>
+<LI><B>Religiosas:</B> evangelizaci&oacute;n masiva de los pueblos americanos, africanos y asi&aacute;ticos; debate teol&oacute;gico sobre la humanidad de los ind&iacute;genas (Debate de Valladolid, 1550&ndash;1551: fray <B>Bartolom&eacute; de las Casas</B> vs. <B>Juan Gin&eacute;s de Sep&uacute;lveda</B>).</LI>
+</UL>
+
+<H4>Consecuencias para Am&eacute;rica:</H4>
+<UL>
+<LI><B>Demogr&aacute;ficas:</B> cat&aacute;strofe demogr&aacute;fica sin precedentes: entre el <B>50% y el 90%</B> de la poblaci&oacute;n ind&iacute;gena del Caribe y de muchas regiones de Am&eacute;rica muri&oacute; en el primer siglo de contacto, principalmente por <B>enfermedades</B> (viruela, sarampi&oacute;n, gripe) para las que no ten&iacute;an inmunidad, y tambi&eacute;n por la <B>violencia</B> y la <B>explotaci&oacute;n laboral</B>.</LI>
+<LI><B>Pol&iacute;ticas:</B> destrucci&oacute;n de los grandes imperios ind&iacute;genas (azteca, inca) y sustituci&oacute;n por el sistema colonial espa&ntilde;ol y portugu&eacute;s.</LI>
+<LI><B>Culturales:</B> imposici&oacute;n del catolicismo y las lenguas iberorrománicas (espa&ntilde;ol y portugu&eacute;s); sincretismo cultural; destrucci&oacute;n de muchas tradiciones, literaturas y conocimientos ind&iacute;genas.</LI>
+</UL>
+
+<H4>Consecuencias para &Aacute;frica:</H4>
+<UL>
+<LI>Inicio del <B>comercio trasatl&aacute;ntico de esclavos</B>: entre los siglos XV y XIX se calcula que entre <B>10 y 15 millones</B> de africanos fueron forzados a cruzar el Atl&aacute;ntico como esclavos hacia las colonias americanas. Fue la mayor migraci&oacute;n forzada de la historia.</LI>
+<LI>Desestabilizaci&oacute;n pol&iacute;tica de muchas regiones africanas por la guerra de captura de esclavos.</LI>
+</UL>
+
+<H4>El intercambio colombino:</H4>
+El historiador Alfred W. Crosby acu&ntilde;&oacute; el t&eacute;rmino <B>"intercambio colombino"</B> para describir la transferencia biol&oacute;gica masiva (plantas, animales, enfermedades, personas) entre los hemisferios oriental y occidental tras 1492. Este intercambio transform&oacute; permanentemente la alimentaci&oacute;n, la econom&iacute;a y la ecolog&iacute;a de ambos hemisferios.
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>De Am&eacute;rica a Europa/Asia/&Aacute;frica</TH><TH>De Europa/Asia/&Aacute;frica a Am&eacute;rica</TH></TR>
+<TR><TD>Papa / patata (<I>Solanum tuberosum</I>)</TD><TD>Trigo, cebada, arroz</TD></TR>
+<TR><TD>Tomate (<I>Solanum lycopersicum</I>)</TD><TD>Ca&ntilde;a de az&uacute;car</TD></TR>
+<TR><TD>Ma&iacute;z / choclo (<I>Zea mays</I>)</TD><TD>Caf&eacute;</TD></TR>
+<TR><TD>Cacao / chocolate</TD><TD>Caballo (extinto en Am&eacute;rica miles de a&ntilde;os antes)</TD></TR>
+<TR><TD>Tabaco</TD><TD>Cerdo, vaca, oveja, pollo</TD></TR>
+<TR><TD>Aj&iacute; / pimiento (<I>Capsicum</I>)</TD><TD><B>Enfermedades:</B> viruela, sarampi&oacute;n, gripe, tifus</TD></TR>
+<TR><TD>Caucho, quinina, cacao</TD><TD>Ratas, gatos</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="alerta">&#9888;&#65039; <B>Para el examen:</B> El intercambio colombino tiene una asimetr&iacute;a fundamental: Am&eacute;rica recibi&oacute; enfermedades devastadoras; Europa recibi&oacute; alimentos que multiplicaron su capacidad de sustento (la papa permiti&oacute; triplicar la poblaci&oacute;n europea en el siglo XIX). La <B>viruela</B> mat&oacute; a m&aacute;s ind&iacute;genas americanos que todas las guerras de conquista juntas.</DIV>
+
+<H3>10. Cuadro resumen: Fechas y personajes clave de la Expansi&oacute;n Europea</H3>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>A&ntilde;o</TH><TH>Evento / Personaje</TH><TH>Dato para el examen</TH></TR>
+<TR><TD><B>1415</B></TD><TD>Conquista de Ceuta (Portugal)</TD><TD>Primer enclave colonial europeo en el siglo XV; inicio de la expansi&oacute;n portuguesa</TD></TR>
+<TR><TD><B>1434</B></TD><TD>Gil Eanes dobla el Cabo Bojador</TD><TD>Fin del "mar tenebroso"; apertura de la costa africana a la navegaci&oacute;n portuguesa</TD></TR>
+<TR><TD><B>1488</B></TD><TD>Bartolomeu Dias &mdash; Cabo de Buena Esperanza</TD><TD>Primer europeo en doblar el extremo sur de &Aacute;frica; ruta a la India por el Atl&aacute;ntico viable</TD></TR>
+<TR><TD><B>1492</B></TD><TD>Crist&oacute;bal Col&oacute;n &mdash; San Salvador (12 oct.)</TD><TD>Primer viaje; sale de Palos el 3 de agosto; llega a Bahamas el 12 de octubre</TD></TR>
+<TR><TD><B>1492</B></TD><TD>Capitulaciones de Santa Fe (17 abril)</TD><TD>Contrato entre RR.CC. y Col&oacute;n; Col&oacute;n = Almirante + Virrey + 10% riquezas</TD></TR>
+<TR><TD><B>1494</B></TD><TD>Tratado de Tordesillas (7 junio)</TD><TD>370 leguas al oeste de Cabo Verde; este = Portugal, oeste = Castilla; explica por qu&eacute; Brasil habla portugu&eacute;s</TD></TR>
+<TR><TD><B>1497&ndash;1499</B></TD><TD>Vasco de Gama &mdash; India (Calicut)</TD><TD>Primera ruta mar&iacute;tima directa Europa&ndash;India; carga vale 60 veces el costo</TD></TR>
+<TR><TD><B>1500</B></TD><TD>Pedro &Aacute;lvares Cabral &mdash; Brasil</TD><TD>Primer europeo en pisar Am&eacute;rica del Sur; Brasil queda en zona portuguesa (Tordesillas)</TD></TR>
+<TR><TD><B>1503&ndash;1507</B></TD><TD>Am&eacute;rico Vespucio / Waldseem&uuml;ller</TD><TD><I>Mundus Novus</I> (1503); nombre "Am&eacute;rica" en el mapa de Waldseem&uuml;ller (1507)</TD></TR>
+<TR><TD><B>1506</B></TD><TD>Muerte de Col&oacute;n (Valladolid, 20 mayo)</TD><TD>Muere sin saber que hab&iacute;a llegado a un nuevo continente</TD></TR>
+<TR><TD><B>1519&ndash;1522</B></TD><TD>Magallanes y Elcano &mdash; primera vuelta al mundo</TD><TD>Magallanes muere en Filipinas (27 abr. 1521); Elcano regresa con 18 supervivientes (6 sep. 1522)</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="dato-clave">
+<DIV CLASS="dk"><DIV CLASS="dk-num">1415</DIV><DIV CLASS="dk-label">Conquista de Ceuta: inicio de la expansi&oacute;n portuguesa</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1434</DIV><DIV CLASS="dk-label">Gil Eanes dobla el Cabo Bojador: fin del "mar tenebroso"</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1488</DIV><DIV CLASS="dk-label">Bartolomeu Dias dobla el Cabo de Buena Esperanza</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">12 oct. 1492</DIV><DIV CLASS="dk-label">Col&oacute;n llega a San Salvador (Bahamas): "descubrimiento" de Am&eacute;rica</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1494</DIV><DIV CLASS="dk-label">Tratado de Tordesillas: reparto del mundo entre Portugal y Castilla</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1498</DIV><DIV CLASS="dk-label">Vasco de Gama llega a Calicut, India: primera ruta directa Europa&ndash;Asia</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1507</DIV><DIV CLASS="dk-label">Waldseem&uuml;ller bautiza el nuevo continente como "Am&eacute;rica"</DIV></DIV>
+<DIV CLASS="dk"><DIV CLASS="dk-num">1522</DIV><DIV CLASS="dk-label">Elcano completa la primera vuelta al mundo (6 sept.)</DIV></DIV>
+</DIV>
+
+<DIV CLASS="alerta" style="margin-top:24px;">
+&#11088; <B>Datos clave para el examen:</B><BR>
+&bull; <B>Pionero:</B> Portugal (Enrique el Navegante &middot; Sagres) &middot; Gil Eanes 1434 &middot; Bartolomeu Dias 1488 &middot; Vasco de Gama 1498<BR>
+&bull; <B>Tecn&iacute;ca:</B> Carabela + br&uacute;jula + astrolabio + portulanos + Ptolomeo (Tierra esf&eacute;rica, no plana)<BR>
+&bull; <B>Col&oacute;n:</B> Capitulaciones de Santa Fe 17 abr. 1492 &middot; sale Palos 3 ago. 1492 &middot; llega San Salvador 12 oct. 1492 &middot; 4 viajes &middot; muere 20 may. 1506 creyendo haber llegado a Asia<BR>
+&bull; <B>Tordesillas:</B> 7 jun. 1494 &middot; 370 leguas al oeste de Cabo Verde &middot; este=Portugal / oeste=Castilla &middot; explica por qu&eacute; Brasil habla portugu&eacute;s<BR>
+&bull; <B>Nombre "Am&eacute;rica":</B> Am&eacute;rico Vespucio (<I>Mundus Novus</I> 1503) + Waldseem&uuml;ller (mapa 1507)<BR>
+&bull; <B>Vuelta al mundo:</B> Magallanes + Elcano &middot; 1519&ndash;1522 &middot; Magallanes muere Filipinas 27 abr. 1521 &middot; Elcano regresa 6 sep. 1522 con 18 hombres<BR>
+&bull; <B>Intercambio colombino:</B> Am&eacute;rica → papa, tomate, ma&iacute;z, cacao, tabaco &middot; Europa → trigo, caballo, cerdo, <B>viruela</B> (la m&aacute;s letal para los ind&iacute;genas)<BR>
+&bull; <B>Esclavitud:</B> 1441 primera carga de esclavos africanos a Portugal &middot; 10&ndash;15 millones deportados en 4 siglos
+</DIV>
+
+</DIV>
+</DIV>
+
+<!-- PREGUNTAS -->
+<DIV CLASS="bloque">
+<H2>Preguntas de examen universitario</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL B&Aacute;SICO &middot; COMPRENSI&Oacute;N</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> &iquest;Cu&aacute;les fueron las principales causas t&eacute;cnicas que hicieron posible la expansi&oacute;n europea del siglo XV?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) La invenci&oacute;n de la imprenta, el uso del papel y la difusi&oacute;n de las universidades medievales, que permit&iacute;an compartir los mapas con rapidez</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) El desarrollo de la carabela (nave maniobrable y oceánica), la br&uacute;jula (orientaci&oacute;n en alta mar), el astrolabio (c&aacute;lculo de latitud), las cartas de navegaci&oacute;n (portulanos) y la difusi&oacute;n de la geograf&iacute;a ptolomaica que confirmaba la esfericidad terrestre</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) La fabricaci&oacute;n de c&ntilde;ones navales que permit&iacute;an a las naves europeas vencer a cualquier flota enemiga en los mares desconocidos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) El descubrimiento de los vientos alisios, el vapor de agua como fuente de propulsi&oacute;n y la construcci&oacute;n de galeones de hierro resistentes a las tormentas tropicales</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Los avances t&eacute;cnicos fueron decisivos para la expansi&oacute;n. La <B>carabela</B> portuguesa era una embarcaci&oacute;n revolucionaria: ligera, de poco calado, con velas latinas triangulares que permit&iacute;an navegar contra el viento, fundamental para explorar la costa africana y volver a Europa remontando los vientos. La <B>br&uacute;jula</B> (de origen chino, llegada a Europa en el siglo XIII) permit&iacute;a orientarse en mar abierto. El <B>astrolabio</B> y el <B>cuadrante</B> permit&iacute;an medir la latitud observando la altura solar o estelar. Los <B>portulanos</B> eran mapas de costas de precisi&oacute;n creciente. Y la difusi&oacute;n de la <B>Geograf&iacute;a de Ptolomeo</B> (traducida al lat&iacute;n en 1406) proporcion&oacute; el marco te&oacute;rico: la Tierra era esf&eacute;rica y pod&iacute;a, en teor&iacute;a, circunnavegarse.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> &iquest;Qui&eacute;n fue Enrique el Navegante y cu&aacute;l fue su papel en la expansi&oacute;n portuguesa?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) Enrique el Navegante fue el navegante portugu&eacute;s que lider&oacute; personalmente los viajes a las costas de &Aacute;frica, llegando hasta el Cabo de Buena Esperanza en 1488</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) Enrique el Navegante (1394&ndash;1460) fue un pr&iacute;ncipe portugu&eacute;s que, sin navegar personalmente, organiz&oacute; desde el Promontorio de Sagres una escuela de navegaci&oacute;n que patrocin&oacute; sistem&aacute;ticamente la exploraci&oacute;n de la costa africana y financió los avances t&eacute;cnicos n&aacute;uticos; es el fundador de la tradici&oacute;n exploratoria portuguesa</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) Enrique el Navegante fue un rey de Portugal que firm&oacute; el Tratado de Tordesillas con Castilla, garantizando a Portugal el control de la costa africana y la ruta a las Indias</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) Enrique el Navegante fue un comerciante genov&eacute;s que financi&oacute; los viajes de Vasco de Gama a cambio del monopolio del comercio de especias asi&aacute;ticas en toda Europa</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>El <B>Infante Dom Henrique</B> (Enrique el Navegante, 1394&ndash;1460) es una figura clave de la expansi&oacute;n, pero su papel fue el de <B>organizador e impulsor</B>, no de navegante. Como tercer hijo del rey João I de Portugal, no heredar&iacute;a el trono y canalizó su energ&iacute;a hacia la empresa exploradora desde el <B>Promontorio de Sagres</B> (Algarve). Fund&oacute; una especie de escuela donde reunió a los mejores <B>cart&oacute;grafos, constructores de barcos, navegantes y astr&oacute;nomos</B> de la &eacute;poca. Sus objetivos eran explorar &Aacute;frica, encontrar la ruta a la India y buscar aliados cristianos contra el Islam. Bajo su patrocinio se dobl&oacute; el Cabo Bojador (1434) y se descubrieron las islas de Madeira y Azores. Muri&oacute; en 1460, a&uacute;n lejos de la India, pero hab&iacute;a sentado las bases del imperio portugu&eacute;s.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> &iquest;Qu&eacute; estableci&oacute; el Tratado de Tordesillas (1494) y qu&eacute; consecuencia inesperada tuvo para la lengua de Brasil?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) El Tratado de Tordesillas estableci&oacute; que Portugal tendr&iacute;a el control del comercio de especias en Asia y Castilla el de los metales preciosos de Am&eacute;rica, independientemente de cualquier l&iacute;nea geogr&aacute;fica</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) El Tratado de Tordesillas traz&oacute; una l&iacute;nea a 370 leguas al oeste de Cabo Verde: todo al este era de Portugal y todo al oeste de Castilla; como Brasil queda al este de esa l&iacute;nea, fue colonizado por Portugal, por lo que hoy su lengua oficial es el portugu&eacute;s</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) El Tratado de Tordesillas fue un acuerdo religioso impulsado por el Papa que dividi&oacute; el mundo seg&uacute;n qu&eacute; regiones deb&iacute;an ser evangelizadas por franciscanos (para Portugal) y dominicos (para Castilla)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) El Tratado de Tordesillas estableci&oacute; una l&iacute;nea de 100 leguas al oeste de las Azores; Portugal obtuvo &Aacute;frica y Asia, y Castilla Am&eacute;rica; Brasil fue asignado a Castilla pero m&aacute;s tarde fue conquistado militarmente por Portugal</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>El <B>Tratado de Tordesillas</B> (7 de junio de 1494) fue la soluci&oacute;n diplom&aacute;tica al conflicto por la soberan&iacute;a de las nuevas tierras entre Portugal y Castilla. Se fij&oacute; una <B>l&iacute;nea de demarcaci&oacute;n</B> a <B>370 leguas</B> al oeste del archipélago de Cabo Verde: las tierras al <B>este</B> pertenecer&iacute;an a <B>Portugal</B>; las del <B>oeste</B> a <B>Castilla</B>. Las Bulas <I>Inter Caetera</I> del Papa Alejandro VI (1493) hab&iacute;an fijado primero solo 100 leguas, pero Portugal negoci&oacute; desplazar la l&iacute;nea. La consecuencia inesperada (o quizás prevista por Portugal): cuando <B>Pedro &Aacute;lvares Cabral</B> lleg&oacute; a <B>Brasil</B> en 1500, ese territorio quedaba al <B>este</B> de la l&iacute;nea, dentro de la zona portuguesa. Por eso Brasil fue colonizado por Portugal y hoy su lengua es el <B>portugu&eacute;s</B>, mientras el resto de Am&eacute;rica del Sur habla espa&ntilde;ol.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> &iquest;Cu&aacute;ndo y desde d&oacute;nde sali&oacute; el primer viaje de Col&oacute;n, cu&aacute;ndo lleg&oacute; a tierra americana y c&oacute;mo se llamaba esa isla?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) Sali&oacute; de Lisboa el 3 de agosto de 1492 con dos carabelas; lleg&oacute; a Cuba el 10 de octubre de 1492, bautizándola como San Salvador</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) Sali&oacute; del Puerto de Palos (Huelva) el 3 de agosto de 1492 con tres naves (Santa Mar&iacute;a, Pinta y Ni&ntilde;a); el marinero Rodrigo de Triana avistó tierra el 12 de octubre de 1492; desembarcaron en una isla llamada Guanahani por los nativos y rebautizada San Salvador por Col&oacute;n (actuales Bahamas)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) Sali&oacute; de Sevilla el 17 de abril de 1492 con cinco naves; lleg&oacute; a las costas de Venezuela el 12 de octubre de 1492, que Col&oacute;n nombr&oacute; San Salvador</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) Sali&oacute; de C&aacute;diz el 3 de agosto de 1492 con tres naves; lleg&oacute; a Hispaniola (Rep&uacute;blica Dominicana) el 12 de octubre de 1492, la bautiz&oacute; San Salvador y fund&oacute; La Navidad</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Los datos exactos del primer viaje de Col&oacute;n son frecuentes en exámenes. <B>Salida:</B> <B>3 de agosto de 1492</B> desde el <B>Puerto de Palos de la Frontera</B> (Huelva, Espa&ntilde;a), no desde Sevilla ni Lisboa. Naves: <B>Santa Mar&iacute;a</B> (nave capitana), <B>Pinta</B> y <B>Ni&ntilde;a</B> (~90 tripulantes en total). <B>Llegada:</B> el <B>12 de octubre de 1492</B>, el marinero <B>Rodrigo de Triana</B> (desde la Pinta) grit&oacute; "¡Tierra!" al avistar una isla del archipélago de las Bahamas. Los nativos taínos llamaban a la isla <B>Guanahani</B>; Col&oacute;n la bautizó <B>San Salvador</B>. Hist&oacute;ricamente se identifica con la actual <B>Watling Island</B> en las Bahamas. La <B>Hispaniola</B> (Hait&iacute; y Rep. Dominicana actual) fue visitada despu&eacute;s, donde naufragó la Santa Mar&iacute;a (25 de diciembre) y se fund&oacute; el fuerte <B>La Navidad</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> &iquest;Por qu&eacute; el continente americano se llama "Am&eacute;rica" y no "Colombia"?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) Porque los Reyes Cat&oacute;licos decidieron as&iacute; nombrarlo en honor al cosmógrafo florentino Am&eacute;rico Vespucio, quien financi&oacute; el primer viaje de Col&oacute;n</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) Porque el navegante Am&eacute;rico Vespucio fue el primero en argumentar (en su carta <I>Mundus Novus</I> de 1503) que aquellas tierras eran un nuevo continente desconocido; el cartógrafo alem&aacute;n Waldseem&uuml;ller bautiz&oacute; ese continente como "Am&eacute;rica" en su mapa de 1507 en honor a Vespucio, y el nombre se impuso antes de que se reconociera el papel de Col&oacute;n</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) Porque Col&oacute;n rechazó que el continente llevara su nombre, prefiriendo que se llamara "Las Indias", por lo que el nombre "Am&eacute;rica" fue un homenaje p&oacute;stumo aprobado por los Reyes Cat&oacute;licos en 1510</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) Porque "Am&eacute;rica" era el nombre ind&iacute;gena que los taínos de las Bahamas daban a su tierra, que Col&oacute;n transcribió fonéticamente en su diario de viaje</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La raz&oacute;n por la que el continente no lleva el nombre de Col&oacute;n es de cierta iron&iacute;a hist&oacute;rica. <B>Col&oacute;n</B> muri&oacute; en 1506 convencido de que hab&iacute;a llegado a la periferia de Asia, no a un nuevo continente. Fue el navegante florentino <B>Am&eacute;rico Vespucio</B> (al servicio de Portugal y Castilla en distintos viajes entre 1499 y 1504) quien, explorando las costas de Am&eacute;rica del Sur, concluy&oacute; que aquellas tierras no correspond&iacute;an a ninguna descripci&oacute;n cl&aacute;sica de Asia y deb&iacute;an ser un <B><I>Mundus Novus</I></B> (Nuevo Mundo), t&eacute;rmino que acu&ntilde;&oacute; en su famosa carta de 1503. El cartógrafo alem&aacute;n <B>Martin Waldseem&uuml;ller</B> incluy&oacute; en su mapa de 1507 la palabra <B>"America"</B> (feminizaci&oacute;n latina de Amerigo) para designar el nuevo continente sur. El nombre se extendi&oacute; antes de que se valorara plenamente el papel de Col&oacute;n.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO &middot; AN&Aacute;LISIS</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> &iquest;Por qu&eacute; Portugal fue el primer pa&iacute;s europeo en emprender las exploraciones oceánicas y no lo fue, por ejemplo, Venecia, que era la potencia comercial m&aacute;s importante del Mediterr&aacute;neo?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) Porque Venecia era un Estado muy peque&ntilde;o y no pod&iacute;a costear expediciones oceánicas; Portugal, en cambio, era el pa&iacute;s m&aacute;s rico y poblado de Europa en el siglo XV</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) Portugal pudo ser pionero por su posici&oacute;n geogr&aacute;fica (fa&ccedil;ada atl&aacute;ntica, proximidad a &Aacute;frica), por la existencia de un apoyo estatal sistem&aacute;tico (Enrique el Navegante), por haber concluido su Reconquista antes que Castilla (1249), y porque Venecia ten&iacute;a fuertes v&iacute;nculos comerciales con el mundo islámico mediterr&aacute;neo que no le interesaba desestabilizar buscando rutas alternativas</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) Porque el Papa otorg&oacute; a Portugal un privilegio exclusivo de exploraci&oacute;n oceánica en la bula <I>Romanus Pontifex</I> (1455), prohibiendo a cualquier otro pa&iacute;s europeo emprender viajes por el Atl&aacute;ntico</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) Porque Venecia carec&iacute;a de marineros capaces de navegar en alta mar; sus flotas solo pod&iacute;an operar en el Mediterr&aacute;neo due a la poca profundidad de sus cascos</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Esta pregunta exige razonamiento causal multicausal. <B>Portugal</B> ten&iacute;a ventajas estructurales &uacute;nicas: (1) <B>Geograf&iacute;a:</B> &uacute;nico pa&iacute;s enteramente atl&aacute;ntico de Europa, con las islas Azores y Madeira como escalas naturales. (2) <B>Historia:</B> termin&oacute; su Reconquista en <B>1249</B> (conquista del Algarve), dos siglos antes que Castilla (1492), y pudo volcar su energ&iacute;a hacia el exterior. (3) <B>Apoyo estatal:</B> el Infante Enrique y despu&eacute;s los reyes João II y Manuel I convirtieron la exploraci&oacute;n en pol&iacute;tica de Estado. <B>Venecia</B>, en cambio, era el gran intermediario del comercio mediterr&aacute;neo oriental: sus beneficios depend&iacute;an del sistema de rutas terrestres y de sus acuerdos con el mundo islámico. Buscar rutas alternativas habr&iacute;a destruido su propia riqueza. Adem&aacute;s, Venecia era una ciudad-estado, no una monarqu&iacute;a nacional con recursos para empresas de alta escala.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> Compara el logro de Bartolomeu Dias (1488) con el de Vasco de Gama (1498): &iquest;cu&aacute;l fue m&aacute;s importante y por qu&eacute;?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) El viaje de Bartolomeu Dias fue m&aacute;s importante porque al doblar el Cabo de Buena Esperanza descubri&oacute; un nuevo continente que los europeos no conoc&iacute;an; Vasco de Gama solo repiti&oacute; la misma ruta sin a&ntilde;adir nada nuevo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) Bartolomeu Dias (1488) demostr&oacute; la viabilidad t&eacute;cnica de la ruta africana al doblar el extremo sur de &Aacute;frica; Vasco de Gama (1498) complet&oacute; el objetivo real: llegar a la India y establecer el primer contacto comercial directo Europa&ndash;Asia. Ambos son fundamentales pero Vasco de Gama tiene mayor impacto económico inmediato</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) El viaje de Vasco de Gama fue m&aacute;s importante t&eacute;cnicamente porque descubri&oacute; el Océ;ano Pacífico al doblar el Cabo de Buena Esperanza; Dias solo lleg&oacute; hasta el Caribe</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) Ambos viajes tuvieron exactamente la misma importancia: son inseparables como etapas de un mismo viaje que Enrique el Navegante planific&oacute; desde Sagres en 1420</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Ambos viajes son complementarios y fundamentales. <B>Bartolomeu Dias</B> (1488) sali&oacute; de Lisboa con 3 naves y logr&oacute; doblar el <B>Cabo de las Tormentas</B> (rebautizado por el rey João II como "Cabo de Buena Esperanza" por el optimismo que despertaba). Demostr&oacute; que el Atl&aacute;ntico y el Oc&eacute;ano &Iacute;ndico estaban conectados y que una ruta mar&iacute;tima a Asia era <B>te&oacute;ricamente posible</B>. Pero tuvo que regresar sin llegar a la India por la amenaza de amotinamiento de su tripulaci&oacute;n. <B>Vasco de Gama</B> (1497&ndash;1499) complet&oacute; el proyecto: no solo doblé el Cabo sino que cruzó el Oc&eacute;ano &Iacute;ndico (con la ayuda del piloto árabe Ibn Majid) y llegó a <B>Calicut</B> (India), estableciendo el primer contacto comercial directo. La carga de especias que trajo <B>valió 60 veces el costo</B> del viaje. En términos de impacto econ&oacute;mico inmediato, Vasco de Gama fue m&aacute;s trascendente; en t&eacute;rminos de demostración t&eacute;cnica, Dias fue el pionero indispensable.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> &iquest;Por qu&eacute; la ca&iacute;da de Constantinopla (1453) se considera una causa de la expansi&oacute;n europea y c&oacute;mo afect&oacute; al comercio de especias?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) La ca&iacute;da de Constantinopla impuls&oacute; la expansi&oacute;n porque los turcos otomanos destruyeron f&iacute;sicamente todas las rutas terrestres de Asia, haciendo imposible el comercio con Oriente</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) La ca&iacute;da de Constantinopla en manos otomanas encareció y complicó el acceso europeo a las rutas comerciales del Mediterráneo oriental y Asia (ruta de la seda, especias); aunque no cerr&oacute; herméticamente las rutas, encareci&oacute; los productos y cre&oacute; incertidumbre, incentivando la b&uacute;squeda de rutas alternativas por mar para llegar a Asia directamente</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) La ca&iacute;da de Constantinopla no tiene relaci&oacute;n directa con la expansi&oacute;n europea; fue simplemente una coincidencia temporal que los historiadores luego interpretaron como causal</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) La ca&iacute;da de Constantinopla provoc&oacute; que los turcos otomanos cerrasen completamente el Mediterr&aacute;neo a los barcos europeos, obligando a Portugal y Espa&ntilde;a a circunnavegar &Aacute;frica en busca de alimentos b&aacute;sicos</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La relaci&oacute;n entre la ca&iacute;da de Constantinopla (1453) y la expansi&oacute;n europea requiere matizar: los turcos otomanos no "cerraron" f&iacute;sicamente las rutas &mdash;siguieron comerciando con Venecia y G&eacute;nova&mdash;, pero su dominio del comercio orient mediterr&aacute;neo <B>encareci&oacute; los productos</B> (especialmente especias) y cre&oacute; <B>incertidumbre</B> pol&iacute;tica y econ&oacute;mica. Las rutas del comercio asi&aacute;tico pasaban por territorios controlados por intermediarios islámicos (comerciantes arabes, mamelucos en Egipto, ahora otomanos en Anatolia) que se quedaban con un enorme margen. La pimienta pod&iacute;a llegar a Europa a un precio 30&ndash;100 veces mayor que en su origen. Este encarecimiento hizo muy rentable la b&uacute;squeda de rutas directas. Adem&aacute;s, la ca&iacute;da de Bizancio supuso una conmoci&oacute;n psicol&oacute;gica en la Europa cristiana que impuls&oacute; el esp&iacute;ritu de cruzada y la b&uacute;squeda de aliados (el <B>Pr&eacute;ster Juan</B>) contra el Islam.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Explica la diferencia entre las Capitulaciones de Santa Fe y el Tratado de Tordesillas: &iquest;qu&eacute; establec&iacute;a cada uno y qui&eacute;nes eran las partes?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) Las Capitulaciones de Santa Fe fueron el acuerdo entre Portugal y Castilla para dividir las rutas del Atl&aacute;ntico; el Tratado de Tordesillas fue el contrato personal entre Col&oacute;n y los Reyes Cat&oacute;licos para el pago de sus servicios</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) Las Capitulaciones de Santa Fe (17 abril 1492) fueron el contrato entre los Reyes Cat&oacute;licos y Col&oacute;n, concedi&eacute;ndole los t&iacute;tulos de Almirante, Virrey y Gobernador y el 10% de las riquezas descubiertas. El Tratado de Tordesillas (7 junio 1494) fue el acuerdo entre Portugal y Castilla (no Col&oacute;n) para dividir el mundo mediante una l&iacute;nea geogr&aacute;fica a 370 leguas al oeste de Cabo Verde</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) Las Capitulaciones de Santa Fe fueron un acuerdo militar entre Castilla y Granada en 1492; el Tratado de Tordesillas fue un acuerdo religioso entre el Papa y los reyes de Portugal y Castilla para financiar las misiones cat&oacute;licas en Asia</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) Ambos documentos son la misma cosa: el Tratado de Tordesillas es el nombre oficial de las Capitulaciones de Santa Fe, firmadas tanto en Santa Fe como en Tordesillas como garant&iacute;a adicional</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Ambos son documentos fundamentales pero muy diferentes. Las <B>Capitulaciones de Santa Fe</B> (17 de abril de 1492) son un <B>contrato privado</B> entre los <B>Reyes Cat&oacute;licos</B> (Isabel y Fernando) y <B>Crist&oacute;bal Col&oacute;n</B>: el Estado financia la empresa a cambio del 90% de los beneficios; Col&oacute;n recibe los t&iacute;tulos hereditarios de <B>Almirante del Mar Oc&eacute;ano, Virrey y Gobernador General</B> de las tierras descubiertas y el <B>10% de todas las riquezas</B>. Se firm&oacute; en el campamento militar de Santa Fe, junto a Granada, reci&eacute;n tomada. El <B>Tratado de Tordesillas</B> (7 de junio de 1494) es un <B>tratado internacional</B> entre los reinos de <B>Portugal y Castilla</B> (sin Col&oacute;n): divide el mundo en dos hemisferios de influencia mediante una l&iacute;nea a <B>370 leguas</B> al oeste de Cabo Verde. Col&oacute;n no es parte de este segundo acuerdo.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> &iquest;Qu&eacute; fue la primera circunnavegaci&oacute;n del globo y por qu&eacute; el m&eacute;rito hist&oacute;rico se atribuye a Elcano y no solo a Magallanes?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) La primera circunnavegaci&oacute;n fue completada por Magallanes en solitario entre 1519 y 1521; Elcano fue simplemente el cocinero del barco que document&oacute; el viaje en su diario personal</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) La primera circunnavegaci&oacute;n (1519&ndash;1522) fue concebida y liderada por Magallanes, pero &eacute;ste muri&oacute; en combate en Filipinas el 27 de abril de 1521; el vasco Juan Sebasti&aacute;n Elcano tom&oacute; el mando y complet&oacute; el regreso a Espa&ntilde;a el 6 de septiembre de 1522 con solo 18 supervivientes de los 265 originales; el m&eacute;rito es compartido entre el conceptualizador (Magallanes) y el que lo complet&oacute; (Elcano)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) La primera circunnavegaci&oacute;n fue completada por Elcano en solitario entre 1521 y 1522; Magallanes fue solo el financiador portugu&eacute;s de la expedici&oacute;n y nunca embarc&oacute;</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) La primera circunnavegaci&oacute;n fue realizada por Am&eacute;rico Vespucio en 1504; Magallanes y Elcano completaron la segunda vuelta al mundo quince a&ntilde;os despu&eacute;s</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La <B>primera circunnavegaci&oacute;n del globo</B> (1519&ndash;1522) es una de las empresas m&aacute;s extraordinarias de la historia. <B>Fernando de Magallanes</B> (portugu&eacute;s al servicio de Espa&ntilde;a) concibi&oacute; y lider&oacute; la expedici&oacute;n: sali&oacute; de Sanlúcar de Barrameda el 20 de septiembre de 1519 con <B>5 naves y 265 hombres</B>. Atraves&oacute; el Atl&aacute;ntico, bordeó América del Sur, cruzó el estrecho que hoy lleva su nombre (octubre&ndash;noviembre de 1520), bautizó el Pac&iacute;fico y llegó a las Filipinas. All&iacute; muri&oacute; en combate en la isla de <B>Mact&aacute;n</B> el <B>27 de abril de 1521</B>, al intervenir imprudentemente en una disputa entre jefes locales. El mando recay&oacute; en el navegante vasco <B>Juan Sebasti&aacute;n Elcano</B>, quien condujo la &uacute;nica nave superviviente (<I>Victoria</I>) de regreso a Espa&ntilde;a cruzando el Oc&eacute;ano &Iacute;ndico y el Cabo de Buena Esperanza, llegando a Sanlúcar el <B>6 de septiembre de 1522</B> con solo <B>18 hombres</B>. El m&eacute;rito hist&oacute;rico corresponde a ambos: Magallanes como concebidor y Elcano como quien lo completó.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO &middot; RAZONAMIENTO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> Un estudiante afirma: "Col&oacute;n descubri&oacute; Am&eacute;rica porque &eacute;l fue el primero en llegar". Eval&uacute;a esta afirmaci&oacute;n desde tres perspectivas: la historiogr&aacute;fica, la del propio Col&oacute;n y la de los pueblos ind&iacute;genas.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) El estudiante tiene raz&oacute;n absoluta: "descubrir" significa llegar primero y Col&oacute;n fue indiscutiblemente el primero en 1492; las otras perspectivas son anacrónicas</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) La afirmaci&oacute;n es problem&aacute;tica desde tres &aacute;ngulos: (1) Historiogr&aacute;fico: los vikingos (Leif Erikson, c.1000 d.C.) llegaron antes a Am&eacute;rica del Norte; Col&oacute;n fue el primero en integrar esas tierras en el sistema de relaciones globales. (2) Del propio Col&oacute;n: nunca supo que era Am&eacute;rica; muri&oacute; creyendo haber llegado a Asia. (3) Ind&iacute;gena: Am&eacute;rica estaba habitada desde hace al menos 15.000 a&ntilde;os; no necesitaba ser "descubierta" por nadie</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) El estudiante est&aacute; equivocado porque Am&eacute;rico Vespucio lleg&oacute; a Am&eacute;rica antes que Col&oacute;n; las naves de Vespucio zarparon de Lisboa en 1499, antes que el segundo viaje de Col&oacute;n de 1493</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) El estudiante est&aacute; equivocado porque Col&oacute;n nunca pis&oacute; tierra americana: solo lleg&oacute; a islas del Caribe, que no forman parte del continente americano</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Esta pregunta evala la capacidad de an&aacute;lisis multiperspectiva, fundamental en historia universitaria. <B>Perspectiva 1 &mdash; Historiogr&aacute;fica:</B> Col&oacute;n no fue estrictamente el primero. Los navegantes escandinavos (<B>Leif Erikson</B>, c. 1000 d.C.) establecieron un asentamiento en <B>Vinlandia</B> (actual Terranova, Canad&aacute;), confirmado arqueol&oacute;gicamente en L'Anse aux Meadows. Pero sus viajes no tuvieron consecuencias globales. Lo que hace &uacute;nico a 1492 no es ser "el primero en llegar" sino <B>el primero en conectar permanentemente los dos mundos</B>. <B>Perspectiva 2 &mdash; Del propio Col&oacute;n:</B> Col&oacute;n jam&aacute;s supo que hab&iacute;a "descubierto" un nuevo continente. Muri&oacute; en 1506 convencido de estar en la periferia de Asia. Fue <B>Am&eacute;rico Vespucio</B> quien reconoci&oacute; que se trataba de un <I>Mundus Novus</I>. <B>Perspectiva 3 &mdash; Ind&iacute;gena:</B> Am&eacute;rica estaba habitada desde hace al menos <B>15.000 a&ntilde;os</B> (algunos estudios sugieren 30.000 o m&aacute;s) por decenas de millones de personas organizadas en civilizaciones (azteca, inca, maya, entre cientos de culturas menores). Desde su perspectiva, eran los europeos los "descubiertos". La historiograf&iacute;a actual prefiere hablar de <B>"encuentro de dos mundos"</B> o "contacto".</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> Analiza el "intercambio colombino": &iquest;por qu&eacute; fue asim&eacute;trico en t&eacute;rminos de su impacto demogr&aacute;fico para los pueblos americanos?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) El intercambio colombino fue sim&eacute;trico: tant los europeos como los americanos sufrieron epidemias devastadoras tras el contacto; las enfermedades americanas (s&iacute;filis, fiebre amarilla) mataron a tantos europeos como la viruela mat&oacute; americanos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) El intercambio fue profundamente asim&eacute;trico: los pueblos americanos carecían totalmente de inmunidad contra enfermedades euroasiáticas (viruela, sarampi&oacute;n, gripe, tifus) porque hac&iacute;a miles de a&ntilde;os que sus ancestros hab&iacute;an cruzado el estrecho de Bering sin llevar esas enfermedades o los animales dom&eacute;sticos que las portaban; la mortalidad ind&iacute;gena alcanzó entre el 50% y el 90% en muchas regiones, convirtiendo la enfermedad en el principal agente de la conquista</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) La asimetr&iacute;a fue favorable para los americanos: sus plantas medicinales (quinina, tabaco) curaron las enfermedades europeas, mientras que Am&eacute;rica solo sufri&oacute; epidemias de enfermedades locales durante el contacto</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) El intercambio colombino fue sim&eacute;trico en lo biol&oacute;gico pero asim&eacute;trico en lo cultural: los americanos transmitieron sus lenguas y religiones a Europa, mientras que Europa solo transmiti&oacute; tecnolog&iacute;a militar a Am&eacute;rica</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La asimetr&iacute;a del intercambio biol&oacute;gico es uno de los temas m&aacute;s importantes de la historia moderna. Los pueblos americanos no hab&iacute;an tenido contacto con las grandes enfermedades euroasi&aacute;ticas (<B>viruela, sarampi&oacute;n, gripe, tifus, peste</B>) durante miles de a&ntilde;os. Cuando sus ancestros cruzaron el <B>estrecho de Bering</B> (hace ~15.000 a&ntilde;os), el clima fr&iacute;o filtr&oacute; los microbios y los animales dom&eacute;sticos portadores de enfermedad (vacas, cerdos, ovejas &mdash;fuente de muchas enfermedades humanas) no exist&iacute;an en Am&eacute;rica. Resultado: <B>cero inmunidad</B> ante los patógenos europeos. La <B>viruela</B> fue la m&aacute;s letal: mat&oacute; al emperador azteca Cuitl&aacute;huac, precedi&oacute; a los conquistadores, diezmó a los incas antes de que Pizarro llegara. Se estima que entre el <B>50% y el 90%</B> de la poblaci&oacute;n ind&iacute;gena muri&oacute; en el siglo posterior al contacto, principalmente por enfermedades. En el otro sentido, la <B>s&iacute;filis</B> parece haber llegado de Am&eacute;rica a Europa (aunque este punto sigue en debate), pero su impacto fue incomparablemente menor que el de la viruela sobre Am&eacute;rica.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> &iquest;Por qu&eacute; la expansi&oacute;n europea del siglo XV supuso el inicio del "sistema-mundo moderno" seg&uacute;n el soci&oacute;logo Immanuel Wallerstein?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) Wallerstein argumentó que 1492 cre&oacute; el primer gobierno mundial unificado, con Espa&ntilde;a como nación dominante y Portugal como secundaria, que gobernaron conjuntamente todos los continentes hasta el siglo XVII</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) Wallerstein argumentó que la expansi&oacute;n europea del siglo XV cre&oacute; la primera econom&iacute;a capitalista global: un n&uacute;cleo europ&eacute;o que extrae recursos de una periferia colonial (Am&eacute;rica, &Aacute;frica, Asia) mediante trabajo barato o forzado, acumulando capital en Europa. Esta estructura asim&eacute;trica, establecida en el siglo XV-XVI, es seg&uacute;n Wallerstein la base del sistema capitalista moderno</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) Wallerstein argumentó que la expansi&oacute;n europea no tuvo nada que ver con el capitalismo; fue un proceso puramente militar que s&oacute;lo impacto a las culturas ind&iacute;genas sin afectar a las estructuras econ&oacute;micas europeas</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) Wallerstein argumentó que el "sistema-mundo" fue creado por los fenicios en la Antig&uuml;edad con sus rutas mediterr&aacute;neas; la expansi&oacute;n europea del siglo XV solo lo ampli&oacute; moderadamente sin crear nada estructuralmente nuevo</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR><B>Immanuel Wallerstein</B> (1930&ndash;2019), sociól&oacute;go e historiador estadounidense, desarrolló en su obra <I>El moderno sistema mundial</I> (1974&ndash;2011) la tesis de que la expansi&oacute;n europea del siglo XV cre&oacute; el primer <B>sistema econ&oacute;mico capitalista de alcance global</B>. Su marco analítico distingue entre: (1) El <B>n&uacute;cleo</B> (<I>core</I>): Europa occidental, que acumula capital, desarrolla tecnolog&iacute;a y ejerce el control pol&iacute;tico-militar. (2) La <B>semiperiferia</B>: regiones intermedias (Espa&ntilde;a y Portugal en el siglo XVI, que transferirán su posición a Inglaterra y Francia). (3) La <B>periferia</B>: Am&eacute;rica, &Aacute;frica y partes de Asia, que proveen materias primas y trabajo barato o forzado (plata, az&uacute;car, trabajo esclavo). Esta estructura asim&eacute;trica, inaugurada entre 1450 y 1550, es para Wallerstein la base del <B>capitalismo hist&oacute;rico</B>: Europa no se enriquece s&oacute;lo por el comercio sino por la explotaci&oacute;n sistem&aacute;tica de la periferia colonial. El debate con otros te&oacute;ricos (como Andre Gunder Frank) es si este "sistema-mundo" ya exist&iacute;a antes de 1492 o si fue una creaci&oacute;n genuinamente europea.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; PREUNIVERSITARIO ALTO RENDIMIENTO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> El historiador Alfred Crosby acu&ntilde;&oacute; el concepto de "imperialismo ecol&oacute;gico" para describir la expansi&oacute;n europea. &iquest;Qu&eacute; quiso decir y c&oacute;mo se manifiesta en Am&eacute;rica?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) Crosby argumentó que el imperialismo europeo fue posible solo gracias a la superioridad tecnol&oacute;gica militar (c&ntilde;ones y espadas de acero) que destruy&oacute; sistem&aacute;ticamente los ecosistemas americanos para establecer monocultivos de exportaci&oacute;n</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) Crosby argumentó que el éxito de la colonizaci&oacute;n europea no se explica solo por la superioridad militar o cultural, sino por un conjunto de factores biol&oacute;gicos y ecol&oacute;gicos: enfermedades que diezmaron a los nativos, plantas y animales europeos que desplazaron a los locales, y la adaptaci&oacute;n de los europeos a un espectro mayor de enfermedades; los colonizadores llegaban acompa&ntilde;ados de un "paquete biol&oacute;gico" invisible que preparaba el terreno</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) Crosby argumentó que los pueblos americanos destruyeron voluntariamente sus propios ecosistemas antes de la llegada europea por pr&aacute;cticas agr&iacute;colas insostenibles, lo que facilit&oacute; la colonizaci&oacute;n posterior</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) Crosby argumentó que el "imperialismo ecol&oacute;gico" fue un proceso bilateral: los pueblos americanos también colonizaron Europa biol&oacute;gicamente con sus plantas y animales, de modo que el intercambio fue sim&eacute;trico en t&eacute;rminos de impacto ecol&oacute;gico total</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR><B>Alfred W. Crosby</B> (1931&ndash;2018), historiador estadounidense, desarrolló el concepto de <B>"imperialismo ecol&oacute;gico"</B> en su obra hom&oacute;nima (1986) y anteriormente en <I>El intercambio colombino</I> (1972). Su tesis central: el éxito de la expansi&oacute;n europea no se puede explicar solo por la superioridad militar o cultural. Los europeos llegaban con un <B>"paquete biol&oacute;gico"</B> que los acompañaba: (1) <B>Enfermedades</B> (viruela, sarampi&oacute;n, gripe, tifus, fiebre tifoidea) ante las que los amerindios no ten&iacute;an inmunidad, diezmando poblaciones antes incluso de que llegaran los soldados. (2) <B>Plantas europeas</B> (trigo, centeno, cebada) que se adaptaron bien a los ecosistemas americanos y desplazaron cultivos nativos. (3) <B>Animales</B> (caballos, cerdos, vacas, ovejas, ratas) que alteraron profundamente los ecosistemas americanos. (4) <B>Malezas europ&eas</B> que invadieron pastos y campos americanos. Crosby argumenta que las "Neo-Europas" (Am&eacute;rica del Norte, Australia, Nueva Zelanda, Sur de Am&eacute;rica del Sur) fueron colonizadas con éxito permanente precisamente donde el clima era similar al europeo y donde este paquete biol&oacute;gico pod&iacute;a prosperar. El imperialismo ecol&oacute;gico precedi&oacute; y facilit&oacute; al imperialismo pol&iacute;tico.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> Compara el sistema de expansi&oacute;n portugu&eacute;s (factorías costeras, control de rutas) con el castellano (conquista territorial, poblamiento). &iquest;Cu&aacute;les fueron las diferencias estructurales y sus consecuencias a largo plazo?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) No hubo diferencias: Portugal y Castilla emplearon el mismo modelo de conquista territorial masiva con poblamiento europeo, solo difiriendo en el continente que cada uno coloniz&oacute;</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) Portugal desarroll&oacute; un modelo de <B>factorías costeras</B> (escala, comercio, control de rutas mar&iacute;timas sin conquista territorial profunda), mientras Castilla adopt&oacute; un modelo de <B>conquista territorial y poblamiento</B> (destrucci&oacute;n de estructuras pol&iacute;ticas nativas, implantaci&oacute;n de colonos, explotaci&oacute;n minera intensiva). A largo plazo, el modelo portugu&eacute;s fue m&aacute;s frágil (depended&iacute;a de su pequen&ntilde;a flota) y el castellano cre&oacute; sociedades coloniales m&aacute;s complejas pero con mayor violencia estructural</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) Portugal adopt&oacute; el modelo de conquista territorial y Castilla el de factorías comerciales; por eso Brasil tiene una sociedad muy diferente al resto de Am&eacute;rica Latina</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) Portugal y Castilla compitieron para establecer el mismo tipo de colonias; la diferencia fue solo cronol&oacute;gica: Castilla lleg&oacute; primero y Portugal tuvo que conformarse con las tierras que quedaron</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Esta es una pregunta de an&aacute;lisis comparativo de alto nivel. <B>Modelo portugu&eacute;s:</B> Portugal era un pa&iacute;s peque&ntilde;o (~1 mill&oacute;n de habitantes en el siglo XV) y no pod&iacute;a permitirse un modelo de poblamiento masivo. Desarrolló en cambio un sistema de <B>feitorias</B> (factorías): establecimientos costeros fuertemente armados que serv&iacute;an como puntos de intercambio comercial, no de conquista territorial. Esta red de factorías conect&oacute; &Aacute;frica, India, Malaca, China y Jap&oacute;n. El modelo era eficiente pero frágil: depend&iacute;a de mantener la superioridad naval y de acuerdos con los poderes locales. Sin el control territorial, cualquier rival m&aacute;s poderoso (holandeses, ingleses en el siglo XVII) pod&iacute;a desmantelarlo. <B>Modelo castellano:</B> desde las Antillas, Castilla desarrolló un modelo de <B>conquista territorial</B> (derribo de los imperios azteca e inca), <B>poblamiento</B> (colonos europeos, mestizaje), <B>encomienda y mita</B> (explotaci&oacute;n de la mano de obra ind&iacute;gena), y <B>explotaci&oacute;n minera</B> (Potos&iacute;, Zacatecas). Cre&oacute; sociedades coloniales m&aacute;s complejas y estables a largo plazo, pero con mayor violencia estructural y destrucci&oacute;n de culturas nativas. Las consecuencias de estos modelos siguen siendo visibles hoy en las estructuras sociales de Am&eacute;rica Latina.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> El debate de Valladolid (1550&ndash;1551) enfrent&oacute; a Bartolom&eacute; de las Casas con Juan Gin&eacute;s de Sep&uacute;lveda sobre la naturaleza de los ind&iacute;genas americanos. &iquest;Qu&eacute; argumentaba cada uno y qu&eacute; consecuencias jur&iacute;dicas tuvo?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) De las Casas argumentaba que los ind&iacute;genas eran inferiores y deb&iacute;an ser esclavizados; Sep&uacute;lveda defend&iacute;a que eran iguales a los europeos y deb&iacute;an recibir plenos derechos ciudadanos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) Sep&uacute;lveda argumentaba que los ind&iacute;genas eran "esclavos por naturaleza" (arist&oacute;telicos) y la guerra de conquista era justa; De las Casas rebatió que los ind&iacute;genas eran seres humanos plenos con raz&oacute;n, cultura y alma, y que la conquista violenta era il&iacute;cita. El debate influy&oacute; en las Leyes Nuevas (1542) y en el desarrollo del derecho internacional (Francisco de Vitoria)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) El debate de Valladolid fue un conflicto entre dos obispos sobre si los ind&iacute;genas deb&iacute;an ser bautizados por el rito latino o el griego; no tuvo consecuencias jur&iacute;dicas relevantes</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) De las Casas y Sep&uacute;lveda estaban de acuerdo en que los ind&iacute;genas deb&iacute;an ser protegidos; su debate era sobre cu&aacute;l de los dos deb&iacute;a ser nombrado protector oficial de los indios por la Corona espa&ntilde;ola</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>El <B>Debate o Controversia de Valladolid</B> (1550&ndash;1551) es uno de los primeros grandes debates &eacute;ticos sobre los derechos humanos en la historia occidental. <B>Juan Gin&eacute;s de Sep&uacute;lveda</B> (humanista, coronista real) argument&oacute; siguiendo a Arist&oacute;teles: algunos seres humanos son "<B>esclavos por naturaleza</B>" (incapaces de gobernarse a s&iacute; mismos), y los ind&iacute;genas, con sus sacrificios humanos e idolatr&iacute;a, lo eran. Por tanto la <B>guerra justa</B> de conquista estaba justificada para librarlos de sus pecados y someterlos a un gobierno superior. <B>Fray Bartolom&eacute; de las Casas</B> (dominico, obispo de Chiapas, que hab&iacute;a vivido en las Indias) rebati&oacute; que los ind&iacute;genas eran seres humanos con <B>raz&oacute;n, cultura, alma y organizaci&oacute;n pol&iacute;tica</B> propia, y que la conquista violenta era il&iacute;cita. Solo la evangelizaci&oacute;n pac&iacute;fica era l&iacute;cita. Las consecuencias jur&iacute;dicas: las <B>Leyes Nuevas</B> (1542) prohibieron la esclavitud de nuevos ind&iacute;genas (aunque no eliminaron las encomiendas existentes). El teólogo <B>Francisco de Vitoria</B> (Universidad de Salamanca) desenvolvi&oacute; a partir de estos debates el primer cuerpo de <B>derecho internacional</B> moderno (<I>ius gentium</I>).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> Analiza la paradoja de que Portugal y Espa&ntilde;a, pioneros de la expansi&oacute;n, no fueran las grandes potencias coloniales del siglo XVII. &iquest;C&oacute;mo explicar que fueran desplazadas por Inglaterra, Francia y Holanda?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) La explicaci&oacute;n es estrictamente militar: los ej&eacute;rcitos ingleses, franceses y holandeses eran superiores en tierra y mar a los ib&eacute;ricos, por lo que simplemente los derrotaron militarmente y les arrebataron sus colonias en el siglo XVII</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) La paradoja se explica por varios factores: la plata americana provoc&oacute; inflaci&oacute;n y no se invirti&oacute; en industrializaci&oacute;n en Espa&ntilde;a; Portugal era demasiado peque&ntilde;o para sostener un imperio global; la uni&oacute;n ib&eacute;rica (1580&ndash;1640) hizo a Portugal blanco de los enemigos de Espa&ntilde;a; las potencias protestantes del norte desarrollaron compa&ntilde;&iacute;as comerciales m&aacute;s eficientes y una econom&iacute;a capitalista m&aacute;s din&aacute;mica</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) Portugal y Espa&ntilde;a s&iacute; fueron las grandes potencias coloniales del siglo XVII; la idea de que fueron "desplazadas" es un mito historiogr&aacute;fico anglosaj&oacute;n que menosprecia el Imperio espa&ntilde;ol</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) El Vaticano prohibi&oacute; a Espa&ntilde;a y Portugal expandir sus imperios en el siglo XVII por razones morales relacionadas con el trato a los ind&iacute;genas; esto dej&oacute; libre el camino a las potencias protestantes</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La paradoja es real y fundamental en la historia moderna. <B>Causas del declive ibérico:</B> (1) <B>La "maldici&oacute;n de los recursos":</B> la enorme llegada de plata americana (Potos&iacute;, Zacatecas) en el siglo XVI provoc&oacute; <B>inflaci&oacute;n severa</B> en Castilla (la "revoluci&oacute;n de los precios"). Los precios subieron tanto que la manufactura castellana no pod&iacute;a competir con la extranjera. La plata pas&oacute; por Espa&ntilde;a y se fue a pagar deudas con banqueros genoveses y flamencos: no se invirti&oacute; en industria ni infraestructura. (2) <B>Portugal: pa&iacute;s peque&ntilde;o, imperio gigante:</B> su poblaci&oacute;n de ~1 mill&oacute;n de habitantes no bastaba para administrar un imperio que abarcaba &Aacute;frica, Brasil, India y el Extremo Oriente simult&aacute;neamente. (3) <B>La Uni&oacute;n Ib&eacute;rica (1580&ndash;1640):</B> al unificarse bajo Felipe II, el Imperio portugu&eacute;s se convirti&oacute; en objetivo de todos los enemigos de Espa&ntilde;a (Holanda, Inglaterra, Francia). (4) <B>Las potencias del norte:</B> Inglaterra y Holanda desarrollaron <B>Compa&ntilde;&iacute;as de Indias</B> (organismos privados con respaldo estatal, precursoras del capitalismo corporativo), m&aacute;s flexibles y eficientes que el control directo de la Corona espa&ntilde;ola. (5) <B>Guerras:</B> la Armada Invencible (1588), la guerra de los Ochenta A&ntilde;os (1568&ndash;1648) agotaron los recursos espa&ntilde;oles.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> Relaciona la expansi&oacute;n europea del siglo XV con los or&iacute;genes del capitalismo seg&uacute;n la historiograf&iacute;a marxista (Marx, Engels) y la liberal (Max Weber). &iquest;Qu&eacute; papel asignaba cada corriente a la expansi&oacute;n?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) Tanto Marx como Weber argumentaron que la expansi&oacute;n europea fue la causa &uacute;nica y suficiente del capitalismo; sin el oro americano, el capitalismo no habr&iacute;a emergido en ning&uacute;n lugar del mundo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) Para la historiograf&iacute;a marxista, la expansi&oacute;n acumul&oacute; capital primitivo (acumulaci&oacute;n originaria: plata, esclavos, saqueo colonial) que financi&oacute; la Revoluci&oacute;n Industrial. Para Weber (<I>La &eacute;tica protestante y el esp&iacute;ritu del capitalismo</I>), el capitalismo surgi&oacute; de factores culturales internos (la &eacute;tica protestante del trabajo y el ahorro), y la expansi&oacute;n fue un resultado del capitalismo, no su causa. Wallerstein sintetiza: la expansi&oacute;n cre&oacute; el sistema-mundo capitalista combinando ambas dimensiones</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) Ni Marx ni Weber se interesaron por la expansi&oacute;n europea; sus teor&iacute;as sobre el capitalismo se basaban exclusivamente en el an&aacute;lisis de la econom&iacute;a industrial europea del siglo XIX</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) Weber argumentó que la expansi&oacute;n europea fue la causa del capitalismo (acumulaci&oacute;n primitiva); Marx, al contrario, argument&oacute; que el capitalismo ya existía antes de 1492 y que la expansi&oacute;n simplemente lo extendi&oacute; geogr&aacute;ficamente</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Esta pregunta exige conocer las grandes tradiciones historiogr&aacute;ficas sobre los or&iacute;genes del capitalismo. <B>Tradici&oacute;n marxista:</B> Marx en <I>El Capital</I> (1867) desarrolló el concepto de <B>acumulaci&oacute;n originaria</B> (<I>urspr&uuml;ngliche Akkumulation</I>): el capital inicial que permiti&oacute; arrancar el capitalismo no provino del ahorro pac&iacute;fico sino de la violencia hist&oacute;rica: el <B>saqueo de Am&eacute;rica</B> (plata, oro), la <B>esclavitud africana</B>, el cercamiento de las tierras comunales en Inglaterra. Sin esa masa de riqueza extra&iacute;da de las colonias, la Revoluci&oacute;n Industrial no habr&iacute;a podido financiarse. Eric Williams (<I>Capitalismo y esclavitud</I>, 1944) profundiz&oacute; este argumento. <B>Tradición weberiana:</B> Max Weber en <I>La &eacute;tica protestante y el esp&iacute;ritu del capitalismo</I> (1905) argument&oacute; que el capitalismo es un <B>fen&oacute;meno cultural europeo</B> surgido de la &eacute;tica protestante (especialmente calvinista): el trabajo duro y el ahorro como vocaci&oacute;n divina, la reinversi&oacute;n de beneficios, la racionalizaci&oacute;n de la econom&iacute;a. Desde Weber, la expansi&oacute;n no explica el capitalismo; el capitalismo ya emerg&iacute;a internamente y luego se expandi&oacute;. <B>Wallerstein</B> intenta una s&iacute;ntesis: el sistema-mundo capitalista surge de la combinaci&oacute;n de ambas din&aacute;micas.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Explica c&oacute;mo el concepto portugu&eacute;s del "Preste Juan" &mdash;el rey cristiano legendario de &Aacute;frica&mdash; influy&oacute; en la estrategia geopolítica de la expansi&oacute;n portuguesa, y en qu&eacute; se convirti&oacute; esa leyenda al contactar con &Etiop&iacute;a.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) El Preste Juan era el nombre que los portugueses daban a los reyes de India; cuando llegaron a Calicut en 1498, creyeron haber encontrado al Preste Juan y formalizaron una alianza militar contra el Islam</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) La leyenda del Preste Juan (un poderoso rey cristiano en &Aacute;frica o Asia) motiv&oacute; a Portugal a buscar un aliado para flanquear el Islam desde el sur; cuando los portugueses contactaron con el Imperio de Etiopía (cristianismo copto), identificaron a su Negus (emperador) con el Preste Juan, lo que motiv&oacute; embajadas, alianzas y misiones religiosas en el siglo XV&ndash;XVI, aunque Etiopía nunca lleg&oacute; a ser la aliada militar que Portugal esperaba</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) El Preste Juan fue un navegante portugu&eacute;s enviado por Enrique el Navegante a explorar el interior de &Aacute;frica; encontr&oacute; un reino cristiano en Mali y fund&oacute; una factoría portuguesa que duraría hasta el siglo XIX</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) La leyenda del Preste Juan era puramente literaria y nunca tuvo ninguna influencia en las decisiones geopolíticas portuguesas; los navegantes y las cortes reales eran demasiado pragm&aacute;ticos para dejarse llevar por leyendas</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La leyenda del <B>Pr&eacute;ster Juan</B> (<I>Preste João</I>) fue mucho m&aacute;s que literatura: fue un objetivo geopolítico real de la expansi&oacute;n portuguesa. La leyenda, surgida en el siglo XII a partir de una carta apócrifa, describ&iacute;a a un poderoso rey cristiano que gobernaba un reino fabulosamente rico en el interior de Asia o &Aacute;frica, y que estaba dispuesto a aliarse con los cruzados europeos contra el Islam. Esta leyenda sugeri&oacute; a los portugueses la posibilidad de una <B>tenaza estrat&eacute;gica</B>: mientras Europa atacaba al Islam por el norte (Cruzadas), el Preste Juan lo atacar&iacute;a por el sur. El Infante Enrique y sus sucesores enviaron expediciones espec&iacute;ficamente a buscar a este aliado. Cuando los portugueses establecieron contacto con el <B>Imperio cristiano de Etiopía</B> (donde la Iglesia copta era cristiana desde el siglo IV), identificaron a su <B>Negus</B> (emperador) con el Preste Juan. Se establecieron embajadas recíprocas: Pero da Covilh&atilde; lleg&oacute; a Etiopía c. 1493 y <B>Rodrigo de Lima</B> encabez&oacute; la primera embajada oficial en 1520. Pero Etiopía nunca fue la potencia militar que Portugal imaginaba, y la alianza no cambi&oacute; el equilibrio contra el Imperio Otomano. La leyenda ilustra c&oacute;mo los mitos pueden convertirse en motor de la historia real.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> Compara la organizaci&oacute;n del Imperio Inca (Tawantinsuyu) con el sistema colonial espa&ntilde;ol implantado tras la conquista: &iquest;qu&eacute; estructuras incas aprovech&oacute; el colonialismo espa&ntilde;ol y cu&aacute;les destruy&oacute;?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) El colonialismo espa&ntilde;ol destruy&oacute; absolutamente todas las estructuras incas sin excepci&oacute;n; no aprovech&oacute; nada del sistema administrativo andino porque era radicalmente incompatible con el modelo europeo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) El colonialismo espa&ntilde;ol aprovech&oacute; selectivamente estructuras incas: la <B>mita</B> (trabajo obligatorio) fue reutilizada para la extracci&oacute;n minera (mita de Potos&iacute;); los <B>curacas</B> (jefes locales) fueron cooptados como intermediarios; la red vial del <B>Qhapaq &Ntilde;an</B> fue usada para el transporte colonial. Destruy&oacute; la estructura redistributiva estatal (los qollqas), la religi&oacute;n solar, el Sapa Inca como centro del poder, y la cohesi&oacute;n pol&iacute;tica del conjunto</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) Los espa&ntilde;oles adoptaron completamente el modelo administrativo inca, reemplazando solo al Sapa Inca por el Virrey; el resto del sistema &mdash;mita, qollqas, curacas&mdash; continu&oacute; funcionando exactamente igual que antes de la conquista</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) El Imperio Inca era tan primitivo administrativamente que no hab&iacute;a ninguna estructura &uacute;til que los espa&ntilde;oles pudieran aprovechar; todo el sistema colonial hubo de ser construido desde cero por los administradores espa&ntilde;oles</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resoluci&oacute;n</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Esta pregunta de nivel experto combina historia andina y colonial. El <B>Tawantinsuyu</B> era un Estado altamente organizado con estructuras que los espa&ntilde;oles encontraron &uacute;tiles. <B>Lo que aprovecharon:</B> (1) La <B>mita</B> (mit'a en quechua): el sistema inca de trabajo rotativo obligatorio para el Estado fue directamente reutilizado en la <B>mita colonial</B>, especialmente la <B>mita de Potos&iacute;</B> (Bolivia), donde comunidades andinas eran obligadas a rotar para trabajar en las minas de plata en condiciones devastadoras. (2) Los <B>curacas</B> (kurakas): jefes locales del sistema inca fueron cooptados como <B>intermediarios</B> entre la poblaci&oacute;n ind&iacute;gena y la administraci&oacute;n espa&ntilde;ola; a cambio de colaborar, recib&iacute;an privilegios y reconocimiento. (3) La red vial (<B>Qhapaq &Ntilde;an</B>): los ~30.000 km de caminos incas fueron fundamentales para el movimiento de tropas, funcionarios y mercanc&iacute;as durante la colonia. <B>Lo que destruyeron:</B> (1) El sistema redistributivo estatal (los <B>qollqas</B> o almacenes); (2) La religi&oacute;n solar (el <B>Inti</B> y el culto a los ancestros momificados); (3) El <B>Sapa Inca</B> como figura divina de poder; (4) La integridad pol&iacute;tica del conjunto (las cuatro suyos). El resultado fue un sistema h&iacute;brido: instituciones andinas al servicio del modelo colonial europeo.</DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>

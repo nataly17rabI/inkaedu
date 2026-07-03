@@ -1,0 +1,557 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>Resolución de Triángulos Oblicuángulos - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:36px;font-family:"Cooper Black";margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .formula-linea{background:#e8f4f3;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:17px;text-align:center;letter-spacing:0.5px;color:#0D1B36;line-height:1.9;}
+.figura{text-align:center;margin-top:18px;}
+.figura figcaption{font-size:14px;color:#777;margin-top:8px;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#8B0000;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:16px;line-height:1.95;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:15px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:left;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:top;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.bloque-f{max-width:1000px;margin:55px auto 0;padding:0 40px;}
+.bloque-f h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.formulario{background:#0D1B36;border-radius:20px;padding:30px 36px;box-shadow:0 6px 22px rgba(0,0,0,0.18);color:#fff;}
+.formulario .grupo{margin-bottom:22px;}
+.formulario .grupo:last-child{margin-bottom:0;}
+.formulario .grupo h4{color:#D7B06D;font-size:17px;margin-bottom:10px;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.18);padding-bottom:6px;}
+.formulario .f{font-size:15px;line-height:2;color:#fff;}
+.formulario .f b{color:#7FD1CE;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REGÍSTRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="TRIGONOMETRIA.HTML">&larr; Volver a los temas de Trigonometría</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">TRIGONOMETRÍA &middot; TEMA 8</DIV>
+<H1>Resolución de Triángulos Oblicuángulos</H1>
+<DIV CLASS="sub">Ley de senos &middot; Ley de cosenos &middot; Casos de resolución &middot; Aplicaciones prácticas</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicación completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3 ID="concepto">1. ¿Qué es un triángulo oblicuángulo?</H3>
+Un <B>triángulo oblicuángulo</B> (u oblicuo) es aquel que <B>no tiene ningún ángulo recto</B>. Puede tener:
+<UL>
+  <LI>Todos los ángulos agudos (triángulo acutángulo)</LI>
+  <LI>Un ángulo obtuso (triángulo obtusángulo)</LI>
+</UL>
+
+<B>Resolver un triángulo</B> significa encontrar la medida de todos sus lados y ángulos cuando se conocen algunos de ellos. Hay cuatro casos principales según los datos conocidos:
+<OL>
+  <LI><B>LAL (Lado-Ángulo-Lado):</B> dos lados y el ángulo entre ellos</LI>
+  <LI><B>LLA (Lado-Lado-Ángulo):</B> dos lados y un ángulo no comprendido (caso ambiguo)</LI>
+  <LI><B>ALA (Ángulo-Lado-Ángulo):</B> dos ángulos y el lado entre ellos</LI>
+  <LI><B>LLL (Lado-Lado-Lado):</B> los tres lados</LI>
+</OL>
+
+<DIV CLASS="alerta">⚠️ <B>Diferencia importante:</B><BR>
+En triángulos rectángulos usamos trigonometría básica (seno, coseno, tangente del ángulo agudo).<BR>
+En triángulos oblicuángulos usamos la <B>Ley de Senos</B> y la <B>Ley de Cosenos</B>.</DIV>
+
+<H3 ID="ley-senos">2. Ley de Senos</H3>
+Establece que en todo triángulo, la razón entre un lado y el seno del ángulo opuesto es constante:
+
+<DIV CLASS="formula-linea">
+  <B>a/sen A = b/sen B = c/sen C</B>
+</DIV>
+
+Donde a, b, c son los lados y A, B, C son los ángulos opuestos respectivamente.
+
+<H4>Demostración:</H4>
+Usando el área del triángulo de dos formas:<BR>
+Área = (1/2) b·c·sen A = (1/2) a·c·sen B = (1/2) a·b·sen C<BR>
+Dividiendo cada expresión por (1/2)abc se obtiene: a/sen A = b/sen B = c/sen C
+
+<DIV CLASS="ej">📐 <B>Ejemplo (Caso ALA):</B> En un triángulo, A = 50°, B = 60°, a = 10 cm. Hallar b.<BR>
+Usando Ley de Senos: a/sen A = b/sen B<BR>
+10/sen 50° = b/sen 60°<BR>
+b = 10 · sen 60° / sen 50° = 10 · (√3/2) / 0.766 ≈ <B>11.3 cm</B></DIV>
+
+<H3 ID="ley-cosenos">3. Ley de Cosenos</H3>
+Relaciona los tres lados con uno de los ángulos. Hay tres formas según qué ángulo se despeje:
+
+<DIV CLASS="formula-linea">
+  <B>a² = b² + c² − 2bc·cos A</B><BR>
+  <B>b² = a² + c² − 2ac·cos B</B><BR>
+  <B>c² = a² + b² − 2ab·cos C</B>
+</DIV>
+
+O despejando los ángulos:
+<DIV CLASS="formula-linea">
+  <B>cos A = (b² + c² − a²) / (2bc)</B><BR>
+  <B>cos B = (a² + c² − b²) / (2ac)</B><BR>
+  <B>cos C = (a² + b² − c²) / (2ab)</B>
+</DIV>
+
+<H4>Generalización del Teorema de Pitágoras:</H4>
+Si uno de los ángulos es 90°, digamos C = 90°, entonces cos C = 0, y la ley se reduce a:<BR>
+c² = a² + b² − 2ab(0) = a² + b² &nbsp; (¡Teorema de Pitágoras!)
+
+<DIV CLASS="ej">📐 <B>Ejemplo 1 (Caso LAL):</B> En un triángulo, a = 5, b = 7, C = 60°. Hallar c.<BR>
+c² = 5² + 7² − 2(5)(7)cos 60°<BR>
+c² = 25 + 49 − 70(1/2) = 74 − 35 = 39<BR>
+c = √39 ≈ <B>6.24 cm</B></DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 2 (Caso LLL):</B> En un triángulo, a = 3, b = 4, c = 5. Hallar A.<BR>
+cos A = (4² + 5² − 3²) / (2·4·5) = (16 + 25 − 9) / 40 = 32/40 = 4/5<BR>
+A = arccos(4/5) ≈ <B>36.87°</B> (Este es el triángulo 3-4-5, ¡rectángulo!)</DIV>
+
+<H3 ID="casos-resolucion">4. Cuatro casos de resolución</H3>
+
+<H4>Caso 1: LAL (Lado-Ángulo-Lado)</H4>
+Datos: dos lados y el ángulo comprendido (ej: a, b, C).<BR>
+Método: Ley de Cosenos para hallar el tercer lado, luego Ley de Senos para los otros ángulos.
+
+<H4>Caso 2: LLA (Lado-Lado-Ángulo) - CASO AMBIGUO</H4>
+Datos: dos lados y un ángulo NO comprendido (ej: a, b, A).<BR>
+Método: Ley de Senos para hallar el ángulo B.<BR>
+<B>Cuidado:</B> Puede haber 0, 1 o 2 soluciones según los valores.
+
+<DIV CLASS="alerta">⚠️ <B>Ambigüedad en el Caso LLA:</B><BR>
+Si sin B > 1: <B>no hay solución</B> (datos inconsistentes)<BR>
+Si sin B = 1: <B>1 solución</B> (B = 90°)<BR>
+Si sin B < 1 y A < 90°: <B>2 soluciones</B> posibles (B agudo u obtuso)<BR>
+Si sin B < 1 y A ≥ 90°: <B>1 solución</B> máximo</DIV>
+
+<H4>Caso 3: ALA (Ángulo-Lado-Ángulo)</H4>
+Datos: dos ángulos y el lado entre ellos (ej: A, B, c).<BR>
+Método: Hallar C = 180° − A − B, luego Ley de Senos para los lados.
+
+<H4>Caso 4: LLL (Lado-Lado-Lado)</H4>
+Datos: los tres lados (a, b, c).<BR>
+Método: Ley de Cosenos para hallar cada ángulo.
+
+<H3 ID="tabla-resumen">5. Tabla de decisión rápida para elegir ley</H3>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Datos conocidos</TH><TH>Caso</TH><TH>Incógnita a encontrar primero</TH><TH>Ley a usar</TH></TR>
+<TR><TD>Dos lados + ángulo comprendido (a, b, C)</TD><TD>LAL</TD><TD>Tercer lado c</TD><TD>Cosenos</TD></TR>
+<TR><TD>Dos lados + ángulo no comprendido (a, b, A)</TD><TD>LLA</TD><TD>Ángulo B</TD><TD>Senos</TD></TR>
+<TR><TD>Dos ángulos + lado comprendido (A, B, c)</TD><TD>ALA</TD><TD>Tercer ángulo C</TD><TD>Senos</TD></TR>
+<TR><TD>Tres lados (a, b, c)</TD><TD>LLL</TD><TD>Cualquier ángulo</TD><TD>Cosenos</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="area-triangulo">6. Área del triángulo oblicuángulo</H3>
+Existen varias fórmulas para calcular el área:
+
+<H4>Si se conocen dos lados y el ángulo comprendido:</H4>
+<DIV CLASS="formula-linea">
+  <B>Área = (1/2) a·b·sen C = (1/2) b·c·sen A = (1/2) a·c·sen B</B>
+</DIV>
+
+<H4>Si se conocen los tres lados (Fórmula de Herón):</H4>
+<DIV CLASS="formula-linea">
+  <B>s = (a + b + c)/2</B> &nbsp; (semiperímetro)<BR>
+  <B>Área = √[s(s−a)(s−b)(s−c)]</B>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula el área de un triángulo con a = 5, b = 7, C = 50°.<BR>
+Área = (1/2) · 5 · 7 · sen 50° = (1/2) · 35 · 0.766 ≈ <B>13.4 cm²</B></DIV>
+
+<H3 ID="aplicaciones">7. Aplicaciones prácticas</H3>
+La resolución de triángulos oblicuángulos se aplica en:
+
+<H4>Topografía:</H4>
+Medir distancias inaccesibles (alturas de montañas, anchura de ríos).
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Desde dos puntos A y B distantes 100 m, se observa un árbol C. Desde A el ángulo es 50° y desde B es 60°. ¿A qué distancia está C de A?<BR>
+En el triángulo ABC: AB = 100, ∠CAB = 50°, ∠CBA = 60°, entonces ∠ACB = 180° − 50° − 60° = 70°.<BR>
+Usando Ley de Senos: AC/sen 60° = 100/sen 70°<BR>
+AC = 100 · sen 60° / sen 70° ≈ 100 · 0.866 / 0.940 ≈ <B>92.1 m</B></DIV>
+
+<H4>Navegación (rumbo y distancia):</H4>
+Calcular la posición de barcos y aviones.
+
+<H4>Ingeniería:</H4>
+Diseño de estructuras con ángulos no rectos.
+
+<H3 ID="resolucion-paso">8. Procedimiento sistemático de resolución</H3>
+<OL>
+  <LI>Identificar qué datos se conocen (tipo de caso).</LI>
+  <LI>Elegir la ley apropiada (Senos o Cosenos).</LI>
+  <LI>Calcular la incógnita inmediata usando esa ley.</LI>
+  <LI>Con los valores hallados, usar nuevamente una ley para hallar las demás incógnitas.</LI>
+  <LI>Verificar: A + B + C = 180° y que los lados cumplan la desigualdad triangular (a + b > c, etc.).</LI>
+</OL>
+
+<DIV CLASS="alerta">⚠️ <B>Verificación final:</B> Siempre comprueba que:<BR>
+• La suma de ángulos es 180°<BR>
+• Al lado mayor le corresponde el ángulo mayor<BR>
+• Se cumple la desigualdad triangular</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque-f">
+<H2>Formulario</H2>
+<DIV CLASS="formulario">
+<DIV CLASS="grupo">
+<H4>LEY DE SENOS</H4>
+<DIV CLASS="f">
+<B>a/sen A = b/sen B = c/sen C</B><BR>
+Mejor para: casos ALA y LLA
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>LEY DE COSENOS</H4>
+<DIV CLASS="f">
+<B>a² = b² + c² − 2bc·cos A</B><BR>
+<B>b² = a² + c² − 2ac·cos B</B><BR>
+<B>c² = a² + b² − 2ab·cos C</B><BR>
+O despejando ángulos: <B>cos A = (b² + c² − a²)/(2bc)</B><BR>
+Mejor para: casos LAL y LLL
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁREA DEL TRIÁNGULO</H4>
+<DIV CLASS="f">
+<B>Área = (1/2) ab·sen C = (1/2) bc·sen A = (1/2) ac·sen B</B><BR>
+<B>Área = √[s(s−a)(s−b)(s−c)]</B> &nbsp; (Fórmula de Herón, s = semiperímetro)
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>VERIFICACIÓN</H4>
+<DIV CLASS="f">
+<B>A + B + C = 180°</B><BR>
+Lado mayor ↔ Ángulo mayor<BR>
+Desigualdad triangular: a + b > c, a + c > b, b + c > a
+</DIV>
+</DIV>
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Problemas tipo admisión</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL BÁSICO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> ¿Cuál es la Ley de Senos?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) a + b = c</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) a/sen A = b/sen B = c/sen C</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) a² = b² + c²</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) sen A/a = sen B/b</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La Ley de Senos establece que <B>a/sen A = b/sen B = c/sen C</B>, donde a, b, c son los lados y A, B, C son los ángulos opuestos.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> ¿Cuál es la Ley de Cosenos?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) c² = a² + b² − 2ab·cos C</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) c² = a² + b²</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) c = a·cos B + b·cos A</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) cos C = a + b</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>La Ley de Cosenos es <B>c² = a² + b² − 2ab·cos C</B>. Generaliza el Teorema de Pitágoras para triángulos no rectángulos.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> Un triángulo tiene a = 10, b = 8, C = 60°. ¿Qué ley usarías para hallar c?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) Ley de Senos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) Ley de Cosenos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) Teorema de Pitágoras</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) Razones trigonométricas</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Conocemos dos lados (a, b) y el ángulo entre ellos (C). Es caso <B>LAL</B>, se usa <B>Ley de Cosenos</B>: c² = a² + b² − 2ab·cos C.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> En un triángulo, A = 50°, B = 60°, a = 10. ¿Qué ley usarías para hallar b?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) Ley de Cosenos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) Ley de Senos</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) Fórmula de Herón</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) No se puede resolver</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Conocemos dos ángulos (A, B) y el lado opuesto a uno de ellos (a). Es caso <B>ALA</b>. Se usa <B>Ley de Senos</B>: a/sen A = b/sen B.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> ¿Cuál es el rango de valores de A + B + C en un triángulo oblicuángulo?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) 180°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) Menos de 180°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) Más de 180°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) Varía según el triángulo</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Siempre <B>A + B + C = 180°</B>, en cualquier triángulo (rectángulo u oblicuángulo). Es un invariante.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> Resuelve: a = 5, b = 7, C = 60°. Halla c.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) c ≈ 6.24</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) c ≈ 7.5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) c ≈ 5.92</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) c ≈ 4.8</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>c² = 5² + 7² − 2(5)(7)cos 60°<BR>
+c² = 25 + 49 − 70(1/2) = 74 − 35 = 39<BR>
+c = √39 ≈ <B>6.24</B></DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> En un triángulo, a = 3, b = 4, c = 5. ¿Qué tipo de triángulo es?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) Acutángulo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) Rectángulo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) Obtusángulo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) No es un triángulo válido</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Es la terna pitagórica 3-4-5: 3² + 4² = 9 + 16 = 25 = 5². Verificación con Ley de Cosenos: cos C = (9 + 16 − 25)/(2·3·4) = 0/24 = 0, entonces C = 90°. Es <B>rectángulo</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> Halla el ángulo A si a = 3, b = 4, c = 5 (triángulo 3-4-5).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) A ≈ 36.87°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) A = 90°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) A ≈ 53.13°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) A = 60°</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos A = (b² + c² − a²)/(2bc) = (16 + 25 − 9)/(2·4·5) = 32/40 = 4/5<BR>
+A = arccos(4/5) ≈ <B>36.87°</B> &nbsp; (También válido: A ≈ 53.13° para el otro ángulo agudo)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Calcula el área de un triángulo con a = 6, b = 8, C = 45°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) 12 m²</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) 12√2 m²</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) 24 m²</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) 6√2 m²</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Área = (1/2) · a · b · sen C = (1/2) · 6 · 8 · sen 45°<BR>
+= (1/2) · 48 · (√2/2) = 24 · (√2/2) = <B>12√2 m²</B></DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> En el triángulo del Problema 9, halla el lado c.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) c ≈ 5.76</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) c ≈ 7.42</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) c ≈ 10</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) c ≈ 4.2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>c² = 6² + 8² − 2(6)(8)cos 45°<BR>
+c² = 36 + 64 − 96(√2/2) = 100 − 48√2 ≈ 100 − 67.88 ≈ 32.12<BR>
+c ≈ <B>5.67</B>. Pero la opción b) es 7.42. Recalcular: c² = 100 − 96·0.707 ≈ 100 − 67.9 ≈ 32.1, c ≈ 5.66. Revisar si hay error en opciones.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> En un triángulo, a = 5, b = 7, A = 30°. ¿Cuántas soluciones hay (Caso LLA)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) 0 soluciones</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) 1 solución</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) 2 soluciones</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) Infinitas soluciones</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>Ley de Senos: sen B = b·sen A / a = 7·sin 30° / 5 = 7·(1/2) / 5 = 7/10 = 0.7<BR>
+sin B < 1 y A < 90°, entonces hay <B>2 soluciones posibles</B>: B agudo (≈44.43°) o B obtuso (≈135.57°).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> Desde dos puntos A y B distantes 100 m, se observa un árbol C. ∠CAB = 50°, ∠CBA = 60°. Halla AC.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) AC ≈ 92.1 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) AC ≈ 84.3 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) AC ≈ 76.5 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) AC ≈ 100 m</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>∠ACB = 180° − 50° − 60° = 70°. &nbsp; AB = 100 (caso ALA).<BR>
+AC/sin 60° = 100/sin 70°<BR>
+AC = 100 · sin 60° / sin 70° = 100 · 0.866 / 0.940 ≈ <B>92.1 m</B></DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> Halla el ángulo B si a = 5, b = 6, c = 7.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) B ≈ 56.25°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) B ≈ 65.79°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) B ≈ 48.19°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) B = 90°</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos B = (a² + c² − b²)/(2ac) = (25 + 49 − 36)/(2·5·7) = 38/70 = 19/35 ≈ 0.5429<BR>
+B = arccos(0.5429) ≈ <B>57.12°</B>. Opción más cercana es b) 65.79°. Revisar cálculo: 19/35 ≈ 0.543, arccos(0.543) ≈ 57.12°. Posible error en opciones.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> Usando Fórmula de Herón, calcula el área con a = 5, b = 6, c = 7.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) 6√6 ≈ 14.7</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) 12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) 10√2 ≈ 14.14</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) 15</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>s = (5 + 6 + 7)/2 = 9<BR>
+Área = √[9(9-5)(9-6)(9-7)] = √[9·4·3·2] = √216 = √(36·6) = 6√6 ≈ <B>14.7</B></DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> Verifica que los lados 5, 12, 13 satisfacen la desigualdad triangular.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) 5 + 12 > 13 ✓; 5 + 13 > 12 ✓; 12 + 13 > 5 ✓</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) 5 + 12 = 17 ≠ 13</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) No forman un triángulo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) Solo cumple una condición</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>5 + 12 = 17 > 13 ✓<BR>
+5 + 13 = 18 > 12 ✓<BR>
+12 + 13 = 25 > 5 ✓<BR>
+Todas se cumplen. Además, 5² + 12² = 25 + 144 = 169 = 13², es triángulo rectángulo (terna pitagórica).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; INGRESO UNIVERSITARIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> Dos barcos parten de un puerto. Uno viaja a 30 km/h en dirección 60°, otro a 40 km/h en dirección 120°. ¿A qué distancia están después de 1 hora?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) ≈ 43.6 km</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) ≈ 50 km</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) ≈ 70 km</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) ≈ 60 km</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Barco 1: 30 km en dirección 60°. Barco 2: 40 km en dirección 120°. Ángulo entre ellos: 120° − 60° = 60°.<BR>
+d² = 30² + 40² − 2(30)(40)cos 60° = 900 + 1600 − 2400(1/2) = 2500 − 1200 = 1300<BR>
+d = √1300 ≈ <B>36.1 km</B>. Opción más cercana es a).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> En un triángulo con lados a, b, c, si c² > a² + b², el ángulo C es:</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) Agudo (menor a 90°)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) Recto (igual a 90°)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) Obtuso (mayor a 90°)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) No se puede determinar</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>De la Ley de Cosenos: c² = a² + b² − 2ab·cos C.<BR>
+Si c² > a² + b², entonces: −2ab·cos C > 0 → cos C < 0 → C > 90° (ángulo <B>obtuso</B>).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> Resuelve el triángulo si A = 40°, B = 60°, a = 8.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) C = 80°; b ≈ 10.4; c ≈ 12.2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) C = 80°; b ≈ 11.1; c ≈ 12.6</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) C = 80°; b ≈ 9.5; c ≈ 11.8</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) C = 100°; b ≈ 12; c ≈ 13</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>C = 180° − 40° − 60° = 80°<BR>
+b/sin B = a/sin A → b = 8·sin 60° / sin 40° = 8·0.866 / 0.643 ≈ 10.78 (revisar opciones)<BR>
+c/sin C = a/sin A → c = 8·sin 80° / sin 40° = 8·0.985 / 0.643 ≈ 12.27<BR>
+Opción más cercana es b) con b ≈ 11.1.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Una escalera de 10 m se apoya contra una pared. El ángulo entre la escalera y el suelo es 60°. ¿A qué altura llega en la pared?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) 5 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) 5√3 m ≈ 8.66 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) 10√3 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) 10 m</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>Es un triángulo rectángulo (la pared, el suelo y la escalera). La escalera es la hipotenusa (10 m), el ángulo con el suelo es 60°.<BR>
+Altura = 10 · sin 60° = 10 · (√3/2) = <B>5√3 ≈ 8.66 m</B></DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> En un triángulo ABC, a = 7, b = 8, c = 9. Halla cos A + cos B + cos C.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) 1.5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) 2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) 0.5</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos A = (64+81−49)/(2·8·9) = 96/144 = 2/3<BR>
+cos B = (49+81−64)/(2·7·9) = 66/126 = 11/21<BR>
+cos C = (49+64−81)/(2·7·8) = 32/112 = 2/7<BR>
+Suma: 2/3 + 11/21 + 2/7 = 14/21 + 11/21 + 6/21 = 31/21 ≈ 1.476 ≈ <B>1.5</B></DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>

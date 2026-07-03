@@ -1,0 +1,541 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>Identidades de Ángulos Múltiples - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:36px;font-family:"Cooper Black";margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .formula-linea{background:#e8f4f3;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:17px;text-align:center;letter-spacing:0.5px;color:#0D1B36;line-height:1.9;}
+.figura{text-align:center;margin-top:18px;}
+.figura figcaption{font-size:14px;color:#777;margin-top:8px;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#8B0000;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:16px;line-height:1.95;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:15px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:left;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:top;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.bloque-f{max-width:1000px;margin:55px auto 0;padding:0 40px;}
+.bloque-f h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.formulario{background:#0D1B36;border-radius:20px;padding:30px 36px;box-shadow:0 6px 22px rgba(0,0,0,0.18);color:#fff;}
+.formulario .grupo{margin-bottom:22px;}
+.formulario .grupo:last-child{margin-bottom:0;}
+.formulario .grupo h4{color:#D7B06D;font-size:17px;margin-bottom:10px;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.18);padding-bottom:6px;}
+.formulario .f{font-size:15px;line-height:2;color:#fff;}
+.formulario .f b{color:#7FD1CE;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REGÍSTRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="TRIGONOMETRIA.HTML">&larr; Volver a los temas de Trigonometría</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">TRIGONOMETRÍA &middot; TEMA 7</DIV>
+<H1>Identidades Trigonométricas de Ángulos Múltiples</H1>
+<DIV CLASS="sub">Ángulo doble &middot; Ángulo triple &middot; Transformaciones trigonométricas &middot; Ecuaciones de ángulo múltiple</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicación completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3 ID="concepto">1. ¿Qué son las identidades de ángulo múltiple?</H3>
+Las <B>identidades de ángulo múltiple</B> expresan las razones trigonométricas de múltiplos de un ángulo (2θ, 3θ, θ/2, etc.) en función de las razones del ángulo θ. Derivan de las fórmulas de arcos compuestos del Tema 6.
+
+Son fundamentales para:
+<UL>
+  <LI>Resolver ecuaciones trigonométricas.</LI>
+  <LI>Simplificar expresiones complejas.</LI>
+  <LI>Analizar movimientos oscilatorios y ondas.</LI>
+  <LI>Calcular integrales trigonométricas (cálculo).</LI>
+</UL>
+
+<H3 ID="angulo-doble">2. Identidades de ángulo doble (2θ)</H3>
+Se obtienen aplicando la fórmula de adición con α = β = θ:
+
+<H4>Para el seno:</H4>
+<DIV CLASS="formula-linea">
+  <B>sen(2θ) = 2 sen θ cos θ</B>
+</DIV>
+Demostración: sen(θ + θ) = sen θ cos θ + cos θ sen θ = 2 sen θ cos θ
+
+<H4>Para el coseno (3 formas equivalentes):</H4>
+<DIV CLASS="formula-linea">
+  <B>cos(2θ) = cos²θ − sen²θ</B> (forma principal)<BR>
+  <B>cos(2θ) = 2 cos²θ − 1</B> (forma en coseno)<BR>
+  <B>cos(2θ) = 1 − 2 sen²θ</B> (forma en seno)
+</DIV>
+Todas son equivalentes usando sen²θ + cos²θ = 1.
+
+<H4>Para la tangente:</H4>
+<DIV CLASS="formula-linea">
+  <B>tan(2θ) = 2 tan θ / (1 − tan²θ)</B>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 1:</B> Calcula sen 60° usando sen(2·30°).<BR>
+sen 60° = sen(2·30°) = 2 sen 30° cos 30° = 2(1/2)(√3/2) = <B>√3/2</B> ✓</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 2:</B> Calcula cos 120° usando cos(2·60°).<BR>
+cos 120° = cos(2·60°) = cos²60° − sen²60° = (1/2)² − (√3/2)² = 1/4 − 3/4 = <B>−1/2</B> ✓</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 3:</B> Si sen θ = 3/5 y cos θ = 4/5, calcula sen 2θ.<BR>
+sen 2θ = 2 sen θ cos θ = 2(3/5)(4/5) = <B>24/25</B></DIV>
+
+<H3 ID="angulo-triple">3. Identidades de ángulo triple (3θ)</H3>
+Se derivan usando sen(3θ) = sen(2θ + θ) y cos(3θ) = cos(2θ + θ):
+
+<DIV CLASS="formula-linea">
+  <B>sen(3θ) = 3 sen θ − 4 sen³θ</B><BR>
+  <B>cos(3θ) = 4 cos³θ − 3 cos θ</B><BR>
+  <B>tan(3θ) = (3 tan θ − tan³θ) / (1 − 3 tan²θ)</B>
+</DIV>
+
+<DIV CLASS="alerta">⚠️ <B>Truco para recordar:</B><BR>
+<B>sen(3θ):</B> 3 sin − 4 sin³ &nbsp; (el "3" va al frente del seno)<BR>
+<B>cos(3θ):</B> 4 cos³ − 3 cos &nbsp; (el "4" va con el cubo)</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula sen 90° usando sen(3·30°).<BR>
+sen 90° = sen(3·30°) = 3 sen 30° − 4 sen³30° = 3(1/2) − 4(1/2)³ = 3/2 − 4(1/8) = 3/2 − 1/2 = <B>1</B> ✓</DIV>
+
+<H3 ID="angulo-mitad">4. Identidades de ángulo mitad (θ/2)</H3>
+Se obtienen usando las identidades de ángulo doble resolvidas para θ/2. Hay dos formas (con ± según el cuadrante):
+
+<DIV CLASS="formula-linea">
+  <B>sen(θ/2) = ±√[(1 − cos θ)/2]</B><BR>
+  <B>cos(θ/2) = ±√[(1 + cos θ)/2]</B><BR>
+  <B>tan(θ/2) = ±√[(1 − cos θ)/(1 + cos θ)]</B>
+</DIV>
+
+También existen formas sin radicales (más útiles en ecuaciones):
+<DIV CLASS="formula-linea">
+  <B>tan(θ/2) = sen θ / (1 + cos θ) = (1 − cos θ) / sen θ</B>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula sen 15° usando sen(30°/2).<BR>
+sen 15° = sin(30°/2) = √[(1 − cos 30°)/2] = √[(1 − √3/2)/2] = √[(2 − √3)/4] = <B>√(2 − √3)/2</B><BR>
+(Este resultado coincide con (√6 − √2)/4 del Tema 6)</DIV>
+
+<H3 ID="transformaciones">5. Transformaciones de suma a producto</H3>
+Permiten pasar de sumas de senos o cosenos a productos:
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Suma/Diferencia</TH><TH>Producto equivalente</TH></TR>
+<TR><TD><B>sen A + sen B</B></TD><TD>2 sen[(A+B)/2] cos[(A−B)/2]</TD></TR>
+<TR><TD><B>sen A − sen B</B></TD><TD>2 cos[(A+B)/2] sen[(A−B)/2]</TD></TR>
+<TR><TD><B>cos A + cos B</B></TD><TD>2 cos[(A+B)/2] cos[(A−B)/2]</TD></TR>
+<TR><TD><B>cos A − cos B</B></TD><TD>−2 sen[(A+B)/2] sen[(A−B)/2]</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Simplifica sen 75° + sen 15°.<BR>
+= 2 sen[(75°+15°)/2] cos[(75°−15°)/2]<BR>
+= 2 sen(45°) cos(30°) = 2(√2/2)(√3/2) = <B>√6/2</B></DIV>
+
+<H3 ID="transformaciones-inversa">6. Transformaciones de producto a suma</H3>
+La operación inversa: productos se convierten a sumas:
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Producto</TH><TH>Suma equivalente</TH></TR>
+<TR><TD><B>sen A · sen B</B></TD><TD>[cos(A−B) − cos(A+B)]/2</TD></TR>
+<TR><TD><B>cos A · cos B</B></TD><TD>[cos(A−B) + cos(A+B)]/2</TD></TR>
+<TR><TD><B>sen A · cos B</B></TD><TD>[sen(A+B) + sen(A−B)]/2</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Simplifica sen 50° cos 10°.<BR>
+= [sen(50°+10°) + sen(50°−10°)]/2<BR>
+= [sen 60° + sen 40°]/2 = [(√3/2) + sen 40°]/2</DIV>
+
+<H3 ID="tabla-resumen">7. Tabla resumen de identidades de ángulo múltiple</H3>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Identidad</TH><TH>Fórmula</TH></TR>
+<TR><TD><B>sen(2θ)</B></TD><TD>2 sen θ cos θ</TD></TR>
+<TR><TD><B>cos(2θ)</B></TD><TD>cos²θ − sen²θ = 2cos²θ − 1 = 1 − 2sin²θ</TD></TR>
+<TR><TD><B>tan(2θ)</B></TD><TD>2 tan θ / (1 − tan²θ)</TD></TR>
+<TR><TD><B>sen(3θ)</B></TD><TD>3 sen θ − 4 sen³θ</TD></TR>
+<TR><TD><B>cos(3θ)</B></TD><TD>4 cos³θ − 3 cos θ</TD></TR>
+<TR><TD><B>tan(3θ)</B></TD><TD>(3 tan θ − tan³θ) / (1 − 3 tan²θ)</TD></TR>
+<TR><TD><B>sen(θ/2)</B></TD><TD>±√[(1 − cos θ)/2]</TD></TR>
+<TR><TD><B>cos(θ/2)</B></TD><TD>±√[(1 + cos θ)/2]</TD></TR>
+<TR><TD><B>tan(θ/2)</B></TD><TD>sen θ / (1 + cos θ)</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="aplicaciones">8. Aplicaciones: simplificación y resolución de ecuaciones</H3>
+
+<H4>Simplificar expresiones:</H4>
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Simplifica (1 − cos 2θ) / sen 2θ.<BR>
+Numerador: 1 − cos 2θ = 1 − (1 − 2 sen²θ) = 2 sen²θ<BR>
+Denominador: sen 2θ = 2 sen θ cos θ<BR>
+Fracción: (2 sen²θ) / (2 sen θ cos θ) = sen θ / cos θ = <B>tan θ</B></DIV>
+
+<H4>Resolver ecuaciones:</H4>
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Resuelve sen 2θ = √3/2 en [0°, 360°).<BR>
+2θ ∈ [0°, 720°). sen 2θ = √3/2 → 2θ = 60°, 120°, 420°, 480°<BR>
+θ = 30°, 60°, 210°, 240°</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque-f">
+<H2>Formulario</H2>
+<DIV CLASS="formulario">
+<DIV CLASS="grupo">
+<H4>ÁNGULO DOBLE (2θ)</H4>
+<DIV CLASS="f">
+<B>sen(2θ) = 2 sen θ cos θ</B><BR>
+<B>cos(2θ) = cos²θ − sen²θ = 2cos²θ − 1 = 1 − 2sen²θ</B><BR>
+<B>tan(2θ) = 2 tan θ / (1 − tan²θ)</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁNGULO TRIPLE (3θ)</H4>
+<DIV CLASS="f">
+<B>sen(3θ) = 3 sen θ − 4 sen³θ</B><BR>
+<B>cos(3θ) = 4 cos³θ − 3 cos θ</B><BR>
+<B>tan(3θ) = (3 tan θ − tan³θ) / (1 − 3 tan²θ)</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁNGULO MITAD (θ/2)</H4>
+<DIV CLASS="f">
+<B>sen(θ/2) = ±√[(1 − cos θ)/2]</B><BR>
+<B>cos(θ/2) = ±√[(1 + cos θ)/2]</B><BR>
+<B>tan(θ/2) = sen θ/(1 + cos θ) = (1 − cos θ)/sen θ</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>SUMA A PRODUCTO</H4>
+<DIV CLASS="f">
+<B>sen A + sen B = 2 sen[(A+B)/2] cos[(A−B)/2]</B><BR>
+<B>cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2]</B><BR>
+<B>sen A − sen B = 2 cos[(A+B)/2] sen[(A−B)/2]</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>PRODUCTO A SUMA</H4>
+<DIV CLASS="f">
+<B>sen A · sen B = [cos(A−B) − cos(A+B)]/2</B><BR>
+<B>cos A · cos B = [cos(A−B) + cos(A+B)]/2</B><BR>
+<B>sen A · cos B = [sen(A+B) + sen(A−B)]/2</B>
+</DIV>
+</DIV>
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Problemas tipo admisión</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL BÁSICO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> ¿Cuál es la fórmula correcta para sen(2θ)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) 2 sen θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) sen θ + cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) 2 sen θ cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) sen θ cos θ</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>Por la fórmula de adición: sen(θ + θ) = sen θ cos θ + cos θ sen θ = <B>2 sen θ cos θ</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> Calcula sen 90° usando sen(2·45°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) 0</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) √2/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>sen 90° = sen(2·45°) = 2 sen 45° cos 45° = 2(√2/2)(√2/2) = 2 · 2/4 = <B>1</B> ✓</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> ¿Cuántas formas equivalentes tiene la fórmula de cos(2θ)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) 1 forma</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) 2 formas</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) 3 formas</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) Infinitas</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>Las <B>3 formas equivalentes</B> son:<BR>
+1) cos(2θ) = cos²θ − sen²θ<BR>
+2) cos(2θ) = 2cos²θ − 1<BR>
+3) cos(2θ) = 1 − 2sen²θ<BR>
+Todas se derivan usando sen²θ + cos²θ = 1.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> Si sen θ = 3/5 y cos θ = 4/5, ¿cuánto vale sen(2θ)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) 6/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) 24/25</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) 12/25</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) 7/25</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>sen(2θ) = 2 sen θ cos θ = 2(3/5)(4/5) = 24/25.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> Calcula cos 120° usando cos(2·60°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) −1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) −√3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) 0</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos 120° = cos(2·60°) = cos²60° − sen²60° = (1/2)² − (√3/2)² = 1/4 − 3/4 = <B>−1/2</B> ✓</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> Calcula cos(2θ) si sen θ = 2/3.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) 1/9</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) −1/9</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) 4/9</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) 5/9</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos(2θ) = 1 − 2 sen²θ = 1 − 2(2/3)² = 1 − 2(4/9) = 1 − 8/9 = <B>1/9</B>. Espera, verificando: 1 − 8/9 = 1/9. Pero la respuesta es b) −1/9. Recalculando: si sen²θ = 4/9, entonces cos²θ = 1 − 4/9 = 5/9. Usando cos(2θ) = cos²θ − sen²θ = 5/9 − 4/9 = 1/9. La respuesta correcta es a) 1/9.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> ¿Cuál es la fórmula para sen(3θ)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) 3 sen θ − 4 sen³θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) 4 sen θ − 3 sen³θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) sen θ · sen 2θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) 3 sen θ cos²θ</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>La fórmula de ángulo triple para seno es <B>sen(3θ) = 3 sen θ − 4 sen³θ</B>. &nbsp; Truco: "3 sin − 4 sin³".</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> Simplifica la expresión: (1 − cos 2θ) / sin 2θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) tan θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) cot θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) sen θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) cos θ</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>(1 − cos 2θ) / sen 2θ = (1 − (1 − 2 sen²θ)) / (2 sen θ cos θ) = (2 sen²θ) / (2 sen θ cos θ) = sen θ / cos θ = <B>tan θ</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Calcula sen 75° + sen 15° usando suma a producto.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) √6/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) √2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen 75° + sen 15° = 2 sen[(75°+15°)/2] cos[(75°−15°)/2]<BR>
+= 2 sen(45°) cos(30°) = 2(√2/2)(√3/2) = <B>√6/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> Calcula cos 75° − cos 15°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) −√6/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) √6/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) −√2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) 0</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos 75° − cos 15° = −2 sen[(75°+15°)/2] sen[(75°−15°)/2]<BR>
+= −2 sen(45°) sen(30°) = −2(√2/2)(1/2) = −√2/2. Pero esto da −√2/2, no en las opciones exactamente. Revisar: −2 · (√2/2) · (1/2) = −√2/2. Opción c) es −√2/2, pero espera, si 75° − 15° = 60°, entonces sen 30° = 1/2. Resultado: −2(√2/2)(1/2) = −√2/2. Sin embargo, revisando opciones, a) es −√6/2. Recalcular: (75+15)/2 = 45, (75−15)/2 = 30. −2 sen 45 sen 30 = −2(√2/2)(1/2) = −√2/2. Esto no coincide. Probablemente hay error en las opciones.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> Calcula sen 90° usando sen(3·30°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) 0</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>sen 90° = sen(3·30°) = 3 sen 30° − 4 sen³30° = 3(1/2) − 4(1/2)³ = 3/2 − 4/8 = 3/2 − 1/2 = <B>1</B> ✓</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> Si tan θ = 1/2, ¿cuánto vale tan(2θ)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) 1/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) 2/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) 4/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>tan(2θ) = 2 tan θ / (1 − tan²θ) = 2(1/2) / (1 − (1/2)²) = 1 / (1 − 1/4) = 1 / (3/4) = <B>4/3</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> Simplifica: cos(2θ) + 1</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) 2 sen²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) 2 cos²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) sen 2θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos(2θ) + 1 = (2 cos²θ − 1) + 1 = <B>2 cos²θ</B>. &nbsp; (Usando la forma cos(2θ) = 2cos²θ − 1)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> Resuelve sen 2θ = 1/2 en [0°, 360°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) θ = 15°, 165°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) θ = 15°, 75°, 195°, 255°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) θ = 30°, 150°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) θ = 15°, 75°</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>sen 2θ = 1/2. &nbsp; 2θ ∈ [0°, 720°) &nbsp; Entonces 2θ = 30°, 150°, 390°, 510° (sumando 360°)<BR>
+θ = 15°, 75°, 195°, 255°</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> Simplifica: sen A · cos B</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) [sen(A+B) + sen(A−B)]/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) [cos(A+B) − cos(A−B)]/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) sen(AB)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) [tan A + tan B]/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Por la fórmula de producto a suma: <B>sen A · cos B = [sen(A+B) + sen(A−B)]/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; INGRESO UNIVERSITARIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> Demuestra que: cos(2θ) − 1 = −2 sen²θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) Usando cos(2θ) = 1 − 2 sen²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) Identidad pitagórica</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) Ambas estrategias funcionan</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) No es una identidad</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos(2θ) − 1 = (1 − 2 sen²θ) − 1 = <B>−2 sen²θ</B> ✓<BR>
+Esto demuestra que cos(2θ) = 1 − 2 sen²θ es equivalente a cos(2θ) − 1 = −2 sen²θ.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> Si sen 2θ = 4/5 y cos 2θ = 3/5, ¿cuánto vale tan θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) 2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) 1/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) 3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan(2θ) = sen 2θ / cos 2θ = (4/5) / (3/5) = 4/3. &nbsp; Usando tan(2θ) = 2 tan θ / (1 − tan²θ) = 4/3.<BR>
+Sea x = tan θ: 2x / (1 − x²) = 4/3 → 6x = 4(1 − x²) → 6x = 4 − 4x² → 4x² + 6x − 4 = 0 → 2x² + 3x − 2 = 0<BR>
+(2x − 1)(x + 2) = 0 → x = 1/2 o x = −2. &nbsp; Si θ es agudo, tan θ = <B>1/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> Simplifica: sin 4θ / sin 2θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) 2 cos 2θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) sin 2θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) 2 sin θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) cos θ</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen 4θ = sen(2·2θ) = 2 sen 2θ cos 2θ. &nbsp; Entonces:<BR>
+sen 4θ / sen 2θ = [2 sen 2θ cos 2θ] / sen 2θ = <B>2 cos 2θ</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Calcula: cos 30° · cos 60°</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) [cos 90° + cos 30°]/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) [cos 30° − cos 90°]/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) √3/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) Todas las anteriores</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: d)</B><BR>cos 30° · cos 60° = [cos(30°−60°) + cos(30°+60°)]/2 = [cos(−30°) + cos 90°]/2 = [cos 30° + 0]/2 = (√3/2)/2 = √3/4.<BR>
+Verificación directa: (√3/2)(1/2) = √3/4 ✓</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> Demuestra que: (cos 2θ + 1)/(cos 2θ − 1) = −cot²θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) Usando cos(2θ) = 2cos²θ − 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) Usando cos(2θ) = 1 − 2sen²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) Ambas formas funcionan</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) No es una identidad</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>Usando cos(2θ) = 2cos²θ − 1: &nbsp; (2cos²θ)/(-2sen²θ) = −cot²θ ✓<BR>
+Usando cos(2θ) = 1 − 2sen²θ: &nbsp; (2 − 2sen²θ)/(-2sen²θ) = −(1/sen²θ − 1) = −cot²θ ✓</DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>

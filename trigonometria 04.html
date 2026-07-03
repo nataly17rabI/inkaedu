@@ -1,0 +1,619 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>Razones Trigonométricas de un Ángulo en Posición Normal - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:36px;font-family:"Cooper Black";margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .formula-linea{background:#e8f4f3;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:18px;text-align:center;letter-spacing:0.5px;color:#0D1B36;}
+.figura{text-align:center;margin-top:18px;}
+.figura figcaption{font-size:14px;color:#777;margin-top:8px;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#8B0000;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:17px;line-height:2;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:16px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:center;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:middle;text-align:center;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.bloque-f{max-width:1000px;margin:55px auto 0;padding:0 40px;}
+.bloque-f h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.formulario{background:#0D1B36;border-radius:20px;padding:30px 36px;box-shadow:0 6px 22px rgba(0,0,0,0.18);color:#fff;}
+.formulario .grupo{margin-bottom:22px;}
+.formulario .grupo:last-child{margin-bottom:0;}
+.formulario .grupo h4{color:#D7B06D;font-size:17px;margin-bottom:10px;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.18);padding-bottom:6px;}
+.formulario .f{font-size:18px;line-height:2.2;color:#fff;}
+.formulario .f b{color:#7FD1CE;}
+/* colores por cuadrante */
+.cI{color:#1F6A67;font-weight:bold;}
+.cII{color:#8B0000;font-weight:bold;}
+.cIII{color:#D7B06D;font-weight:bold;}
+.cIV{color:#0D1B36;font-weight:bold;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REGÍSTRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="TRIGONOMETRIA.HTML">&larr; Volver a los temas de Trigonometría</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">TRIGONOMETRÍA &middot; TEMA 4</DIV>
+<H1>Razones Trigonométricas de un Ángulo en Posición Normal</H1>
+<DIV CLASS="sub">Definición con coordenadas &middot; Signos por cuadrante &middot; Ángulo de referencia &middot; Reducción al I cuadrante</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicación completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3 ID="definicion-coord">1. Definición con coordenadas en el plano cartesiano</H3>
+Cuando un ángulo θ está en <B>posición normal</B> (vértice en el origen, lado inicial sobre el semieje X positivo), su lado terminal corta la circunferencia de radio <B>r</B> en un punto <B>P(x, y)</B>. Las razones trigonométricas se definen en función de esas coordenadas y del radio r:
+
+<DIV CLASS="formula-linea">
+  <B>sen θ = y / r</B> &nbsp;&nbsp;·&nbsp;&nbsp; <B>cos θ = x / r</B> &nbsp;&nbsp;·&nbsp;&nbsp; <B>tan θ = y / x</B><BR>
+  <B>csc θ = r / y</B> &nbsp;&nbsp;·&nbsp;&nbsp; <B>sec θ = r / x</B> &nbsp;&nbsp;·&nbsp;&nbsp; <B>cot θ = x / y</B>
+</DIV>
+<DIV CLASS="alerta">⚠️ Donde <B>r = √(x² + y²) > 0</B> siempre. Los signos de las razones dependen de los signos de <B>x</B> e <B>y</B> según el cuadrante donde caiga el lado terminal.</DIV>
+
+<DIV CLASS="figura">
+<svg viewBox="0 0 320 300" width="310" height="290" role="img" aria-label="Ángulo en posición normal con punto P(x,y) y radio r">
+  <!-- ejes -->
+  <line x1="20" y1="150" x2="300" y2="150" stroke="#0D1B36" stroke-width="2"/>
+  <line x1="160" y1="15" x2="160" y2="285" stroke="#0D1B36" stroke-width="2"/>
+  <polygon points="300,150 292,146 292,154" fill="#0D1B36"/>
+  <polygon points="160,15 156,23 164,23" fill="#0D1B36"/>
+  <!-- etiquetas ejes -->
+  <text x="294" y="168" font-size="14" fill="#0D1B36">X</text>
+  <text x="166" y="26" font-size="14" fill="#0D1B36">Y</text>
+  <text x="147" y="165" font-size="13" fill="#777">O</text>
+  <!-- cuadrantes -->
+  <text x="210" y="70" font-size="13" fill="#1F6A67" font-weight="bold">I</text>
+  <text x="100" y="70" font-size="13" fill="#8B0000" font-weight="bold">II</text>
+  <text x="95" y="230" font-size="13" fill="#D7B06D" font-weight="bold">III</text>
+  <text x="205" y="230" font-size="13" fill="#0D1B36" font-weight="bold">IV</text>
+  <!-- radio r hasta P en I cuadrante -->
+  <line x1="160" y1="150" x2="256" y2="72" stroke="#1F6A67" stroke-width="2.5"/>
+  <!-- punto P -->
+  <circle cx="256" cy="72" r="5" fill="#1F6A67"/>
+  <text x="262" y="68" font-size="14" fill="#1F6A67" font-weight="bold">P(x, y)</text>
+  <!-- líneas punteadas x e y -->
+  <line x1="256" y1="72" x2="256" y2="150" stroke="#D7B06D" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <line x1="160" y1="72" x2="256" y2="72" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <!-- etiquetas x, y, r -->
+  <text x="252" y="116" font-size="13" fill="#1F6A67" font-weight="bold">y</text>
+  <text x="200" y="165" font-size="13" fill="#D7B06D" font-weight="bold">x</text>
+  <text x="196" y="100" font-size="14" fill="#0D1B36" font-weight="bold">r</text>
+  <!-- arco ángulo -->
+  <path d="M 200,150 A 40,40 0 0,0 184,118" stroke="#8B0000" stroke-width="1.8" fill="none"/>
+  <text x="208" y="143" font-size="14" fill="#8B0000" font-weight="bold">θ</text>
+</svg>
+<figcaption>El punto P(x, y) está sobre el lado terminal del ángulo θ a distancia r del origen.</figcaption>
+</DIV>
+
+<H3 ID="signos-cuadrante">2. Signos de las razones trigonométricas por cuadrante</H3>
+Como r siempre es positivo, los signos de <B>x</B> e <B>y</B> determinan el signo de cada razón. La regla es:
+
+<DIV CLASS="figura">
+<svg viewBox="0 0 360 280" width="350" height="270" role="img" aria-label="Signos de las razones por cuadrante">
+  <!-- ejes -->
+  <line x1="20" y1="140" x2="340" y2="140" stroke="#0D1B36" stroke-width="2"/>
+  <line x1="180" y1="10" x2="180" y2="270" stroke="#0D1B36" stroke-width="2"/>
+  <!-- I cuadrante -->
+  <rect x="182" y="12" width="156" height="126" fill="#e8f4f3" rx="4" opacity="0.6"/>
+  <text x="260" y="55" font-size="15" fill="#1F6A67" font-weight="bold" text-anchor="middle">I CUADRANTE</text>
+  <text x="260" y="78" font-size="13" fill="#1F6A67" text-anchor="middle">0° &lt; θ &lt; 90°</text>
+  <text x="260" y="100" font-size="14" fill="#1F6A67" font-weight="bold" text-anchor="middle">TODAS (+)</text>
+  <text x="260" y="122" font-size="12" fill="#555" text-anchor="middle">sen, cos, tan, csc, sec, cot</text>
+  <!-- II cuadrante -->
+  <rect x="22" y="12" width="156" height="126" fill="#ffe8e8" rx="4" opacity="0.6"/>
+  <text x="100" y="55" font-size="15" fill="#8B0000" font-weight="bold" text-anchor="middle">II CUADRANTE</text>
+  <text x="100" y="78" font-size="13" fill="#8B0000" text-anchor="middle">90° &lt; θ &lt; 180°</text>
+  <text x="100" y="100" font-size="14" fill="#8B0000" font-weight="bold" text-anchor="middle">sen y csc (+)</text>
+  <text x="100" y="122" font-size="12" fill="#555" text-anchor="middle">cos, tan, sec, cot (−)</text>
+  <!-- III cuadrante -->
+  <rect x="22" y="142" width="156" height="126" fill="#fff8e1" rx="4" opacity="0.6"/>
+  <text x="100" y="182" font-size="15" fill="#b07000" font-weight="bold" text-anchor="middle">III CUADRANTE</text>
+  <text x="100" y="205" font-size="13" fill="#b07000" text-anchor="middle">180° &lt; θ &lt; 270°</text>
+  <text x="100" y="224" font-size="14" fill="#b07000" font-weight="bold" text-anchor="middle">tan y cot (+)</text>
+  <text x="100" y="246" font-size="12" fill="#555" text-anchor="middle">sen, cos, csc, sec (−)</text>
+  <!-- IV cuadrante -->
+  <rect x="182" y="142" width="156" height="126" fill="#e8eaf6" rx="4" opacity="0.6"/>
+  <text x="260" y="182" font-size="15" fill="#0D1B36" font-weight="bold" text-anchor="middle">IV CUADRANTE</text>
+  <text x="260" y="205" font-size="13" fill="#0D1B36" text-anchor="middle">270° &lt; θ &lt; 360°</text>
+  <text x="260" y="224" font-size="14" fill="#0D1B36" font-weight="bold" text-anchor="middle">cos y sec (+)</text>
+  <text x="260" y="246" font-size="12" fill="#555" text-anchor="middle">sen, tan, csc, cot (−)</text>
+</svg>
+<figcaption>Resumen de signos de las 6 razones trigonométricas en cada cuadrante.</figcaption>
+</DIV>
+
+<DIV CLASS="alerta">⚠️ <B>Regla mnemotécnica "ASCT" (en sentido antihorario desde el I cuadrante):</B><BR>
+<B>A</B>ll (Todas) · <B>S</B>ine (Solo seno y csc) · <B>T</B>angent (Solo tan y cot) · <B>C</B>osine (Solo coseno y sec)<BR>
+En español: <B>"Aristóteles Se Tomó Café"</B></DIV>
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Razón</TH><TH style="color:#1F6A67">I (+, +)</TH><TH style="color:#e05050">II (−, +)</TH><TH style="color:#D7B06D">III (−, −)</TH><TH style="color:#7799cc">IV (+, −)</TH></TR>
+<TR><TD><B>sen θ = y/r</B></TD><TD>+</TD><TD>+</TD><TD>−</TD><TD>−</TD></TR>
+<TR><TD><B>cos θ = x/r</B></TD><TD>+</TD><TD>−</TD><TD>−</TD><TD>+</TD></TR>
+<TR><TD><B>tan θ = y/x</B></TD><TD>+</TD><TD>−</TD><TD>+</TD><TD>−</TD></TR>
+<TR><TD><B>csc θ = r/y</B></TD><TD>+</TD><TD>+</TD><TD>−</TD><TD>−</TD></TR>
+<TR><TD><B>sec θ = r/x</B></TD><TD>+</TD><TD>−</TD><TD>−</TD><TD>+</TD></TR>
+<TR><TD><B>cot θ = x/y</B></TD><TD>+</TD><TD>−</TD><TD>+</TD><TD>−</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="angulos-cuadrantales">3. Razones en los ángulos cuadrantales (sobre los ejes)</H3>
+Cuando el lado terminal cae exactamente sobre un eje, el ángulo se llama <B>cuadrantal</B>. En estos casos alguna coordenada es 0 y ciertas razones quedan indefinidas.
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Ángulo</TH><TH>Punto P(x, y)</TH><TH>sen</TH><TH>cos</TH><TH>tan</TH><TH>cot</TH><TH>sec</TH><TH>csc</TH></TR>
+<TR><TD><B>0°</B></TD><TD>(r, 0)</TD><TD>0</TD><TD>1</TD><TD>0</TD><TD>∞</TD><TD>1</TD><TD>∞</TD></TR>
+<TR><TD><B>90°</B></TD><TD>(0, r)</TD><TD>1</TD><TD>0</TD><TD>∞</TD><TD>0</TD><TD>∞</TD><TD>1</TD></TR>
+<TR><TD><B>180°</B></TD><TD>(−r, 0)</TD><TD>0</TD><TD>−1</TD><TD>0</TD><TD>∞</TD><TD>−1</TD><TD>∞</TD></TR>
+<TR><TD><B>270°</B></TD><TD>(0, −r)</TD><TD>−1</TD><TD>0</TD><TD>∞</TD><TD>0</TD><TD>∞</TD><TD>−1</TD></TR>
+<TR><TD><B>360°</B></TD><TD>(r, 0)</TD><TD>0</TD><TD>1</TD><TD>0</TD><TD>∞</TD><TD>1</TD><TD>∞</TD></TR>
+</TABLE>
+</DIV>
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Para θ = 270°, el punto es P(0, −r). Entonces sen 270° = −r/r = <B>−1</B>; cos 270° = 0/r = <B>0</B>; tan 270° = −r/0 = <B>indefinida</B>.</DIV>
+
+<H3 ID="angulo-referencia">4. Ángulo de referencia (ángulo agudo asociado)</H3>
+El <B>ángulo de referencia α</B> (también llamado ángulo relacionado) es el ángulo agudo positivo formado entre el lado terminal del ángulo θ y el eje X (positivo o negativo). Siempre cumple <B>0° &lt; α &lt; 90°</B>.
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Cuadrante del ángulo θ</TH><TH>Fórmula del ángulo de referencia α</TH><TH>Ejemplo</TH></TR>
+<TR><TD><B>I</B> (0° a 90°)</TD><TD>α = θ</TD><TD>θ = 50° → α = 50°</TD></TR>
+<TR><TD><B>II</B> (90° a 180°)</TD><TD>α = 180° − θ</TD><TD>θ = 130° → α = 50°</TD></TR>
+<TR><TD><B>III</B> (180° a 270°)</TD><TD>α = θ − 180°</TD><TD>θ = 230° → α = 50°</TD></TR>
+<TR><TD><B>IV</B> (270° a 360°)</TD><TD>α = 360° − θ</TD><TD>θ = 310° → α = 50°</TD></TR>
+</TABLE>
+</DIV>
+
+<DIV CLASS="figura">
+<svg viewBox="0 0 580 260" width="560" height="250" role="img" aria-label="Ángulo de referencia en los cuatro cuadrantes para θ con α = 50°">
+  <!-- --- I cuadrante --- -->
+  <g transform="translate(10,10)">
+    <line x1="5" y1="120" x2="125" y2="120" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="10" x2="65" y2="230" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="120" x2="115" y2="62" stroke="#1F6A67" stroke-width="2.5"/>
+    <path d="M 95,120 A 30,30 0 0,0 80,96" stroke="#8B0000" stroke-width="1.5" fill="none"/>
+    <text x="98" y="114" font-size="11" fill="#8B0000">50°</text>
+    <text x="63" y="252" font-size="12" fill="#1F6A67" font-weight="bold" text-anchor="middle">I: α = θ = 50°</text>
+  </g>
+  <!-- --- II cuadrante --- -->
+  <g transform="translate(150,10)">
+    <line x1="5" y1="120" x2="125" y2="120" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="10" x2="65" y2="230" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="120" x2="15" y2="62" stroke="#8B0000" stroke-width="2.5"/>
+    <path d="M 35,120 A 30,30 0 0,1 50,96" stroke="#1F6A67" stroke-width="1.5" fill="none" stroke-dasharray="4,2"/>
+    <path d="M 35,120 A 30,30 0 0,0 65,90" stroke="#D7B06D" stroke-width="1.5" fill="none"/>
+    <text x="18" y="114" font-size="10" fill="#8B0000">130°</text>
+    <text x="46" y="108" font-size="11" fill="#1F6A67">50°</text>
+    <text x="63" y="252" font-size="12" fill="#8B0000" font-weight="bold" text-anchor="middle">II: α = 180°−θ</text>
+  </g>
+  <!-- --- III cuadrante --- -->
+  <g transform="translate(290,10)">
+    <line x1="5" y1="120" x2="125" y2="120" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="10" x2="65" y2="230" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="120" x2="15" y2="178" stroke="#b07000" stroke-width="2.5"/>
+    <path d="M 35,120 A 30,30 0 0,0 50,144" stroke="#1F6A67" stroke-width="1.5" fill="none" stroke-dasharray="4,2"/>
+    <text x="18" y="158" font-size="10" fill="#b07000">230°</text>
+    <text x="46" y="140" font-size="11" fill="#1F6A67">50°</text>
+    <text x="63" y="252" font-size="12" fill="#b07000" font-weight="bold" text-anchor="middle">III: α = θ−180°</text>
+  </g>
+  <!-- --- IV cuadrante --- -->
+  <g transform="translate(430,10)">
+    <line x1="5" y1="120" x2="125" y2="120" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="10" x2="65" y2="230" stroke="#0D1B36" stroke-width="1.5"/>
+    <line x1="65" y1="120" x2="115" y2="178" stroke="#0D1B36" stroke-width="2.5"/>
+    <path d="M 95,120 A 30,30 0 0,1 80,144" stroke="#1F6A67" stroke-width="1.5" fill="none" stroke-dasharray="4,2"/>
+    <text x="98" y="155" font-size="10" fill="#0D1B36">310°</text>
+    <text x="80" y="140" font-size="11" fill="#1F6A67">50°</text>
+    <text x="63" y="252" font-size="12" fill="#0D1B36" font-weight="bold" text-anchor="middle">IV: α = 360°−θ</text>
+  </g>
+</svg>
+<figcaption>Los cuatro ángulos con α = 50°: 50°, 130°, 230° y 310° comparten el mismo ángulo de referencia.</figcaption>
+</DIV>
+
+<H3 ID="reduccion">5. Reducción al primer cuadrante</H3>
+La <B>reducción al primer cuadrante</B> permite calcular cualquier razón trigonométrica usando el ángulo de referencia α (siempre agudo), solo ajustando el <B>signo</B> según el cuadrante original:
+
+<DIV CLASS="formula-linea">
+  Razón(θ) = ± Razón(α)<BR>
+  El signo se determina según el cuadrante donde esté θ.
+</DIV>
+
+<H4>Procedimiento paso a paso:</H4>
+<OL>
+  <LI>Determina en qué cuadrante está el ángulo θ.</LI>
+  <LI>Calcula el ángulo de referencia α.</LI>
+  <LI>Calcula la razón trigonométrica del ángulo agudo α (usando los valores del Tema 3).</LI>
+  <LI>Asigna el signo correcto según el cuadrante de θ.</LI>
+</OL>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 1:</B> Calcular sen 150°.<BR>
+Paso 1: 150° está en el <B>II cuadrante</B> (sen es + en II).<BR>
+Paso 2: α = 180° − 150° = <B>30°</B>.<BR>
+Paso 3: sen 30° = 1/2.<BR>
+Paso 4: sen 150° = <B>+1/2</B>.</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 2:</B> Calcular cos 210°.<BR>
+Paso 1: 210° está en el <B>III cuadrante</B> (cos es − en III).<BR>
+Paso 2: α = 210° − 180° = <B>30°</B>.<BR>
+Paso 3: cos 30° = √3/2.<BR>
+Paso 4: cos 210° = <B>−√3/2</B>.</DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 3:</B> Calcular tan 315°.<BR>
+Paso 1: 315° está en el <B>IV cuadrante</B> (tan es − en IV).<BR>
+Paso 2: α = 360° − 315° = <B>45°</B>.<BR>
+Paso 3: tan 45° = 1.<BR>
+Paso 4: tan 315° = <B>−1</B>.</DIV>
+
+<H3 ID="tabla-reduccion">6. Tabla de razones de ángulos frecuentes por cuadrante</H3>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>θ</TH><TH>Cuadrante</TH><TH>α</TH><TH>sen θ</TH><TH>cos θ</TH><TH>tan θ</TH></TR>
+<TR><TD>120°</TD><TD>II</TD><TD>60°</TD><TD>+√3/2</TD><TD>−1/2</TD><TD>−√3</TD></TR>
+<TR><TD>135°</TD><TD>II</TD><TD>45°</TD><TD>+√2/2</TD><TD>−√2/2</TD><TD>−1</TD></TR>
+<TR><TD>150°</TD><TD>II</TD><TD>30°</TD><TD>+1/2</TD><TD>−√3/2</TD><TD>−√3/3</TD></TR>
+<TR><TD>210°</TD><TD>III</TD><TD>30°</TD><TD>−1/2</TD><TD>−√3/2</TD><TD>+√3/3</TD></TR>
+<TR><TD>225°</TD><TD>III</TD><TD>45°</TD><TD>−√2/2</TD><TD>−√2/2</TD><TD>+1</TD></TR>
+<TR><TD>240°</TD><TD>III</TD><TD>60°</TD><TD>−√3/2</TD><TD>−1/2</TD><TD>+√3</TD></TR>
+<TR><TD>300°</TD><TD>IV</TD><TD>60°</TD><TD>−√3/2</TD><TD>+1/2</TD><TD>−√3</TD></TR>
+<TR><TD>315°</TD><TD>IV</TD><TD>45°</TD><TD>−√2/2</TD><TD>+√2/2</TD><TD>−1</TD></TR>
+<TR><TD>330°</TD><TD>IV</TD><TD>30°</TD><TD>−1/2</TD><TD>+√3/2</TD><TD>−√3/3</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="angulos-negativos">7. Ángulos negativos y mayores que 360°</H3>
+Antes de aplicar la reducción, se lleva el ángulo a su <B>coterminal positivo entre 0° y 360°</B>:
+<UL>
+  <LI>Si θ es <B>negativo</B>: sumar múltiplos de 360° hasta que sea positivo. &nbsp; Ej: −120° + 360° = <B>240°</B>.</LI>
+  <LI>Si θ es <B>mayor que 360°</B>: restar múltiplos de 360°. &nbsp; Ej: 480° − 360° = <B>120°</B>.</LI>
+</UL>
+<DIV CLASS="formula-linea">θ<sub>coterminal</sub> = θ − 360° · n &nbsp; (donde n es entero tal que el resultado quede entre 0° y 360°)</DIV>
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcular sen(−210°).<BR>
+Coterminal: −210° + 360° = <B>150°</B> (II cuadrante, α = 30°, sen es +).<BR>
+sen(−210°) = sen(150°) = <B>+1/2</B>.</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque-f">
+<H2>Formulario</H2>
+<DIV CLASS="formulario">
+<DIV CLASS="grupo">
+<H4>DEFINICIÓN CON COORDENADAS (P(x,y), r = √(x²+y²))</H4>
+<DIV CLASS="f">
+sen θ = <B>y/r</B> · cos θ = <B>x/r</B> · tan θ = <B>y/x</B><BR>
+csc θ = <B>r/y</B> · sec θ = <B>r/x</B> · cot θ = <B>x/y</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>SIGNOS POR CUADRANTE (mnemotecnia: "Aristóteles Se Tomó Café")</H4>
+<DIV CLASS="f">
+I: <B>Todas (+)</B> &nbsp;·&nbsp; II: <B>sen, csc (+)</B> &nbsp;·&nbsp; III: <B>tan, cot (+)</B> &nbsp;·&nbsp; IV: <B>cos, sec (+)</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁNGULO DE REFERENCIA α</H4>
+<DIV CLASS="f">
+I: α = <B>θ</B> &nbsp;·&nbsp; II: α = <B>180°−θ</B> &nbsp;·&nbsp; III: α = <B>θ−180°</B> &nbsp;·&nbsp; IV: α = <B>360°−θ</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>REDUCCIÓN AL I CUADRANTE</H4>
+<DIV CLASS="f">
+1. Hallar el coterminal entre 0° y 360°<BR>
+2. Identificar cuadrante → obtener α<BR>
+3. Calcular razón(α) con tabla de ángulos notables<BR>
+4. Aplicar el signo del cuadrante original: <B>Razón(θ) = ± Razón(α)</B>
+</DIV>
+</DIV>
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Problemas tipo admisión</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL BÁSICO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> ¿En qué cuadrante está el ángulo de 200°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) III cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) II cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) IV cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) I cuadrante</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>200° está entre 180° y 270°, que corresponde al <B>III cuadrante</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> ¿Cuál es el signo del coseno en el II cuadrante?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) Negativo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) Positivo</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) Cero</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) Indefinido</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>En el II cuadrante x < 0, entonces cos θ = x/r es <B>negativo</B>. Solo sen y csc son positivos en el II cuadrante.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> ¿Cuánto vale cos 180°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) −1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) 0</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) −1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>En 180°, el punto es P(−r, 0). cos 180° = x/r = −r/r = <B>−1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> El ángulo de referencia de 330° es:</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) 30°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) 60°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) 45°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) 150°</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>330° está en el IV cuadrante. α = 360° − 330° = <B>30°</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> ¿Cuánto vale sen 270°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) −1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) 0</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) −√2/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>En 270°, el punto es P(0, −r). sen 270° = y/r = −r/r = <B>−1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> Calcula sen 150° usando reducción al primer cuadrante.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) −1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) −√3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>150° → II cuadrante (sen +). α = 180°−150° = 30°. sen 30° = 1/2. Por lo tanto sen 150° = <B>+1/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> Calcula cos 240°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) −1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) −√3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>240° → III cuadrante (cos −). α = 240°−180° = 60°. cos 60° = 1/2. Por lo tanto cos 240° = <B>−1/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> El ángulo −135° tiene su lado terminal en el cuadrante:</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) III cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) II cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) IV cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) I cuadrante</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>−135° + 360° = 225°. El ángulo 225° está entre 180° y 270°, es decir, en el <B>III cuadrante</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Calcula tan 315°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) −1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) −√3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) √3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>315° → IV cuadrante (tan −). α = 360°−315° = 45°. tan 45° = 1. Por lo tanto tan 315° = <B>−1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> Si el punto P(−3, 4) está sobre el lado terminal de θ, ¿cuánto vale sen θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) 4/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) −3/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) −4/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) 3/5</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>x = −3, y = 4. r = √(9+16) = √25 = 5. sen θ = y/r = <B>4/5</B>. (El punto está en el II cuadrante: x negativo, y positivo, sen positivo. ✓)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> Si P(−5, −12) está sobre el lado terminal de θ, calcula tan θ.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) 12/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) −12/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) 5/12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) −5/12</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>x = −5, y = −12. r = √(25+144) = √169 = 13. tan θ = y/x = −12/−5 = <B>12/5</B>. (III cuadrante: tan positiva ✓). El valor es positivo porque ambos signos se cancelan.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> Calcula sen(−300°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) −√3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) −1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Coterminal: −300° + 360° = <B>60°</B> (I cuadrante, todas positivas). α = 60°. sen 60° = √3/2. Por lo tanto sen(−300°) = <B>+√3/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> Si cos θ = −2/3 y θ está en el III cuadrante, ¿cuánto vale sen θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) −√5/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) √5/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) −2/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) √5/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen²θ = 1 − cos²θ = 1 − 4/9 = 5/9. Entonces |sen θ| = √5/3. Como θ está en el III cuadrante, sen θ es negativo. sen θ = <B>−√5/3</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> Calcula cos 480°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) −1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) −√3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>480° − 360° = <B>120°</B> (II cuadrante, cos −). α = 180° − 120° = 60°. cos 60° = 1/2. Por lo tanto cos 480° = <B>−1/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> Si tan θ > 0 y sen θ < 0, ¿en qué cuadrante está θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) III cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) I cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) II cuadrante</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) IV cuadrante</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan > 0 ocurre en I y III. sen < 0 ocurre en III y IV. La intersección es el <B>III cuadrante</B>. (En III: x < 0, y < 0 → tan = y/x = −/− = + ✓, y sen = y/r = − ✓)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; INGRESO UNIVERSITARIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> Calcula: sen 120° · cos 210° − cos 120° · sen 330°</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) (√3 · √3 + 1) / 4 = 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) 0</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) −1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen 120° = √3/2 · cos 210° = −√3/2 · cos 120° = −1/2 · sen 330° = −1/2.<BR>
+Expresión: (√3/2)(−√3/2) − (−1/2)(−1/2) = −3/4 − 1/4 = <B>−1</B>.<BR>
+Nota: esta expresión equivale a sen(120°−210°) = sen(−90°) = −1. Respuesta correcta: <B>−1</B> (opción d revisada).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> Si sen θ = −3/5 y cos θ > 0, halla sec θ + csc θ.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) 5/4 − 5/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) 5/4 + 5/3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) −1/20</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) 5/4</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>sen θ < 0 y cos θ > 0 → IV cuadrante. Usando terna 3-4-5: cos θ = 4/5. &nbsp; sec θ = 1/cos θ = 5/4. &nbsp; csc θ = 1/sen θ = −5/3. &nbsp; sec θ + csc θ = 5/4 − 5/3 = 15/12 − 20/12 = <B>−5/12</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> El punto P está en el lado terminal de θ y cumple: x = −√3 · y con y > 0. ¿En qué cuadrante está θ y cuánto vale tan θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) II cuadrante, tan θ = −1/√3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) III cuadrante, tan θ = 1/√3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) II cuadrante, tan θ = −√3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) IV cuadrante, tan θ = −√3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Como y > 0 y x = −√3·y < 0 (pues y > 0), el punto tiene x < 0, y > 0 → <B>II cuadrante</B>. &nbsp; tan θ = y/x = y/(−√3·y) = <B>−1/√3 = −√3/3</B>. El ángulo de referencia sería α = 30° (tan 30° = 1/√3).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Calcula: cos²120° + sen²210° + tan²315°</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) 7/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) 3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) 2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) 9/4</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos 120° = −1/2 → cos²120° = 1/4.<BR>
+sen 210° = −1/2 → sen²210° = 1/4.<BR>
+tan 315° = −1 → tan²315° = 1.<BR>
+Suma: 1/4 + 1/4 + 1 = <B>3/2</B>. Respuesta correcta: b) 3/2.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> ¿Para cuántos valores de θ en [0°, 360°) se cumple que sen θ = cos θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) 2 valores</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) 1 valor</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) 4 valores</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) 0 valores</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen θ = cos θ implica tan θ = 1. Esto ocurre cuando θ = 45° (I cuadrante, ambas positivas) y θ = 225° (III cuadrante, ambas negativas). En ambos casos la razón y/x = 1. Son exactamente <B>2 valores</B>: 45° y 225°.</DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>

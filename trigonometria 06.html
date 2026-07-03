@@ -1,0 +1,534 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>Identidades Trigonométricas de Arcos Compuestos - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:38px;font-family:"Cooper Black";margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .formula-linea{background:#e8f4f3;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:17px;text-align:center;letter-spacing:0.5px;color:#0D1B36;line-height:1.8;}
+.figura{text-align:center;margin-top:18px;}
+.figura figcaption{font-size:14px;color:#777;margin-top:8px;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#8B0000;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:16px;line-height:1.95;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:15px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:left;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:top;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.bloque-f{max-width:1000px;margin:55px auto 0;padding:0 40px;}
+.bloque-f h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.formulario{background:#0D1B36;border-radius:20px;padding:30px 36px;box-shadow:0 6px 22px rgba(0,0,0,0.18);color:#fff;}
+.formulario .grupo{margin-bottom:22px;}
+.formulario .grupo:last-child{margin-bottom:0;}
+.formulario .grupo h4{color:#D7B06D;font-size:17px;margin-bottom:10px;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.18);padding-bottom:6px;}
+.formulario .f{font-size:15px;line-height:2;color:#fff;}
+.formulario .f b{color:#7FD1CE;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REGÍSTRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="TRIGONOMETRIA.HTML">&larr; Volver a los temas de Trigonometría</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">TRIGONOMETRÍA &middot; TEMA 6</DIV>
+<H1>Identidades Trigonométricas de Arcos Compuestos</H1>
+<DIV CLASS="sub">Fórmulas de adición y sustracción &middot; Seno, coseno y tangente &middot; Ángulos complementarios &middot; Aplicaciones</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicación completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3 ID="concepto">1. ¿Qué son los arcos compuestos?</H3>
+Los <B>arcos compuestos</B> (o ángulos compuestos) son aquellos que se expresan como <B>suma o diferencia de dos ángulos</B>. Por ejemplo:
+<UL>
+  <LI>75° = 45° + 30°</LI>
+  <LI>15° = 45° − 30°</LI>
+  <LI>105° = 60° + 45°</LI>
+</UL>
+
+Las <B>identidades de arcos compuestos</B> permiten calcular las razones trigonométricas de sumas y diferencias de ángulos usando las razones de los ángulos individuales. Son cruciales en trigonometría porque:
+<UL>
+  <LI>Permiten hallar razones de ángulos que no están en la tabla de ángulos notables.</LI>
+  <LI>Simplifican ecuaciones trigonométricas complejas.</LI>
+  <LI>Son base para identidades de ángulo doble y múltiple (Tema 7).</LI>
+</UL>
+
+<H3 ID="adicion-seno">2. Fórmula de adición para el seno: sen(α + β)</H3>
+<DIV CLASS="formula-linea">
+  <B>sen(α + β) = sen α · cos β + cos α · sen β</B>
+</DIV>
+
+<H4>Interpretación geométrica:</H4>
+En un círculo unitario, cuando rotamos un ángulo α y luego otro β, el seno del ángulo total es la suma ponderada de los senos y cosenos individuales.
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula sen 75°.<BR>
+75° = 45° + 30°<BR>
+sen 75° = sen(45° + 30°) = sen 45° · cos 30° + cos 45° · sen 30°<BR>
+= (√2/2)(√3/2) + (√2/2)(1/2)<BR>
+= √6/4 + √2/4 = <B>(√6 + √2)/4</B></DIV>
+
+<H3 ID="sustraccion-seno">3. Fórmula de sustracción para el seno: sen(α − β)</H3>
+<DIV CLASS="formula-linea">
+  <B>sen(α − β) = sen α · cos β − cos α · sen β</B>
+</DIV>
+
+Es similar a la de adición, pero con signo negativo en el segundo término.
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula sen 15°.<BR>
+15° = 45° − 30°<BR>
+sen 15° = sen(45° − 30°) = sen 45° · cos 30° − cos 45° · sen 30°<BR>
+= (√2/2)(√3/2) − (√2/2)(1/2)<BR>
+= √6/4 − √2/4 = <B>(√6 − √2)/4</B></DIV>
+
+<H3 ID="adicion-coseno">4. Fórmulas de adición y sustracción para el coseno</H3>
+<DIV CLASS="formula-linea">
+  <B>cos(α + β) = cos α · cos β − sen α · sen β</B><BR>
+  <B>cos(α − β) = cos α · cos β + sen α · sen β</B>
+</DIV>
+
+<B>Nota importante:</B> En coseno es al revés que en seno: usa MENOS en la adición y MÁS en la sustracción.
+
+<DIV CLASS="ej">📐 <B>Ejemplo 1:</B> Calcula cos 75°.<BR>
+75° = 45° + 30°<BR>
+cos 75° = cos 45° · cos 30° − sen 45° · sen 30°<BR>
+= (√2/2)(√3/2) − (√2/2)(1/2)<BR>
+= √6/4 − √2/4 = <B>(√6 − √2)/4</B></DIV>
+
+<DIV CLASS="ej">📐 <B>Ejemplo 2:</B> Calcula cos 15°.<BR>
+15° = 45° − 30°<BR>
+cos 15° = cos 45° · cos 30° + sen 45° · sen 30°<BR>
+= (√2/2)(√3/2) + (√2/2)(1/2)<BR>
+= √6/4 + √2/4 = <B>(√6 + √2)/4</B></DIV>
+
+<DIV CLASS="alerta">⚠️ <B>Truco mnemotécnico para recordar:</B><BR>
+<B>SIN:</B> SIN suma = sin cos + cos sin &nbsp;·&nbsp; SIN resta = sin cos − cos sin<BR>
+<B>COS:</B> COS suma = cos cos − sin sin &nbsp;·&nbsp; COS resta = cos cos + sin sin<BR>
+En coseno, los signos están "invertidos" respecto al seno.</DIV>
+
+<H3 ID="adicion-tangente">5. Fórmulas de adición y sustracción para la tangente</H3>
+<DIV CLASS="formula-linea">
+  <B>tan(α + β) = (tan α + tan β) / (1 − tan α · tan β)</B><BR>
+  <B>tan(α − β) = (tan α − tan β) / (1 + tan α · tan β)</B>
+</DIV>
+
+Se derivan de las fórmulas de seno y coseno dividiendo ambas. El denominador tiene signos opuestos a los del numerador.
+
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> Calcula tan 75°.<BR>
+75° = 45° + 30°<BR>
+tan 75° = tan(45° + 30°) = (tan 45° + tan 30°) / (1 − tan 45° · tan 30°)<BR>
+= (1 + 1/√3) / (1 − 1 · 1/√3)<BR>
+= (1 + √3/3) / (1 − √3/3)<BR>
+= [(3 + √3)/3] / [(3 − √3)/3]<BR>
+= (3 + √3) / (3 − √3)<BR>
+Racionalizando: = (3 + √3)² / [(3 − √3)(3 + √3)] = (9 + 6√3 + 3) / (9 − 3) = (12 + 6√3) / 6 = <B>2 + √3</B></DIV>
+
+<H3 ID="tabla-resumen">6. Tabla resumen de fórmulas de arcos compuestos</H3>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Razón</TH><TH>α + β</TH><TH>α − β</TH></TR>
+<TR><TD><B>Seno</B></TD><TD>sen α cos β + cos α sen β</TD><TD>sen α cos β − cos α sen β</TD></TR>
+<TR><TD><B>Coseno</B></TD><TD>cos α cos β − sen α sen β</TD><TD>cos α cos β + sen α sen β</TD></TR>
+<TR><TD><B>Tangente</B></TD><TD>(tan α + tan β) / (1 − tan α tan β)</TD><TD>(tan α − tan β) / (1 + tan α tan β)</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="aplicaciones">7. Aplicaciones: calcular valores sin calculadora</H3>
+Usando estas fórmulas se pueden calcular exactamente las razones de ángulos como 15°, 75°, 105°, etc.
+
+<H4>Tabla de ángulos compuestos frecuentes:</H4>
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Ángulo</TH><TH>Descomposición</TH><TH>sen</TH><TH>cos</TH><TH>tan</TH></TR>
+<TR><TD>15°</TD><TD>45° − 30°</TD><TD>(√6 − √2)/4</TD><TD>(√6 + √2)/4</TD><TD>2 − √3</TD></TR>
+<TR><TD>75°</TD><TD>45° + 30°</TD><TD>(√6 + √2)/4</TD><TD>(√6 − √2)/4</TD><TD>2 + √3</TD></TR>
+<TR><TD>105°</TD><TD>60° + 45°</TD><TD>(√6 + √2)/4</TD><TD>(√2 − √6)/4</TD><TD>−(2 + √3)</TD></TR>
+<TR><TD>165°</TD><TD>120° + 45°</TD><TD>(√6 − √2)/4</TD><TD>−(√6 + √2)/4</TD><TD>−(2 − √3)</TD></TR>
+</TABLE>
+</DIV>
+
+<H3 ID="angulos-complementarios-2">8. Complementarios y suplementarios con arcos compuestos</H3>
+Las fórmulas de arcos compuestos explican por qué sen(90° − θ) = cos θ:
+<DIV CLASS="formula-linea">
+  sen(90° − θ) = sen 90° · cos θ − cos 90° · sen θ = 1 · cos θ − 0 · sen θ = <B>cos θ</B><BR>
+  cos(90° − θ) = cos 90° · cos θ + sen 90° · sen θ = 0 · cos θ + 1 · sen θ = <B>sen θ</B>
+</DIV>
+
+<DIV CLASS="ej">📐 <B>Para suplementarios (180° − θ):</B><BR>
+sen(180° − θ) = sen 180° · cos θ − cos 180° · sen θ = 0 · cos θ − (−1) · sen θ = <B>sen θ</B><BR>
+cos(180° − θ) = cos 180° · cos θ + sen 180° · sen θ = (−1) · cos θ + 0 · sen θ = <B>−cos θ</B></DIV>
+
+<H3 ID="demostraciones">9. Demostraciones y verificaciones</H3>
+Se puede verificar cada fórmula usando geometría analítica o el círculo unitario. Por ejemplo, para sen(α + β):
+
+Si punto P es (cos α, sen α) y punto Q es (cos β, sen β) en el círculo unitario, la distancia entre ellos tras rotación es:
+|P − Q|² = (cos α − cos β)² + (sen α − sen β)²
+
+Expandiendo y simplificando con la identidad pitagórica se llega a:
+sen(α + β) = sen α cos β + cos α sen β
+
+<DIV CLASS="ej">📐 <B>Verificación numérica:</B> sen(30° + 60°) = sen 90°?<BR>
+sen 30° cos 60° + cos 30° sen 60° = (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1 = sen 90° ✓</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque-f">
+<H2>Formulario</H2>
+<DIV CLASS="formulario">
+<DIV CLASS="grupo">
+<H4>FÓRMULAS DE ADICIÓN (α + β)</H4>
+<DIV CLASS="f">
+<B>sen(α + β) = sen α cos β + cos α sen β</B><BR>
+<B>cos(α + β) = cos α cos β − sen α sen β</B><BR>
+<B>tan(α + β) = (tan α + tan β) / (1 − tan α tan β)</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>FÓRMULAS DE SUSTRACCIÓN (α − β)</H4>
+<DIV CLASS="f">
+<B>sen(α − β) = sen α cos β − cos α sen β</B><BR>
+<B>cos(α − β) = cos α cos β + sen α sen β</B><BR>
+<B>tan(α − β) = (tan α − tan β) / (1 + tan α tan β)</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>COMPLEMENTARIOS Y SUPLEMENTARIOS</H4>
+<DIV CLASS="f">
+<B>sen(90° − θ) = cos θ</B> · <B>cos(90° − θ) = sen θ</B><BR>
+<B>sen(180° − θ) = sen θ</B> · <B>cos(180° − θ) = −cos θ</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁNGULOS COMPUESTOS FRECUENTES</H4>
+<DIV CLASS="f">
+sen 15° = (√6 − √2)/4 · cos 15° = (√6 + √2)/4<BR>
+sen 75° = (√6 + √2)/4 · cos 75° = (√6 − √2)/4<BR>
+tan 15° = 2 − √3 · tan 75° = 2 + √3
+</DIV>
+</DIV>
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Problemas tipo admisión</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL BÁSICO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> Usa la fórmula de adición para calcular sen(30° + 60°). ¿Cuánto vale?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) 0</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen(30° + 60°) = sen 30° cos 60° + cos 30° sen 60°<BR>
+= (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = <B>1</B>. (Y sen 90° = 1, verificado ✓)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> Calcula cos(60° − 30°) usando la fórmula de sustracción.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) √2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos(60° − 30°) = cos 60° cos 30° + sen 60° sen 30°<BR>
+= (1/2)(√3/2) + (√3/2)(1/2) = √3/4 + √3/4 = √3/2. (Y cos 30° = √3/2, verificado ✓)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> ¿Cuál es la fórmula correcta para sen(α + β)?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) sen α + sen β</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) sen α cos β + cos α sen β</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) sen α cos β − cos α sen β</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) cos α cos β − sen α sen β</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>La fórmula de adición para seno es: <B>sen(α + β) = sen α cos β + cos α sen β</B>. Tiene dos términos con signo positivo.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> ¿Cuánto vale sen 90° − 45° utilizando la fórmula de sustracción?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) √2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) 0</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen(90° − 45°) = sen 90° cos 45° − cos 90° sen 45°<BR>
+= (1)(√2/2) − (0)(√2/2) = √2/2. (Y sen 45° = √2/2, verificado ✓)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> Si sen 90° = 1, ¿cuánto vale sen(45° + 45°) usando fórmula de adición?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) √2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>sen(45° + 45°) = sen 45° cos 45° + cos 45° sen 45°<BR>
+= (√2/2)(√2/2) + (√2/2)(√2/2) = 2/4 + 2/4 = <B>1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> Calcula sen 75° descomponiendo como 45° + 30°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) (√6 − √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) (√6 + √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) (√6 + 2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>sen 75° = sen(45° + 30°) = sen 45° cos 30° + cos 45° sen 30°<BR>
+= (√2/2)(√3/2) + (√2/2)(1/2) = √6/4 + √2/4 = <B>(√6 + √2)/4</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> Calcula cos 75° usando 45° + 30°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) (√6 + √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) (√6 − √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) (√6 − 2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) 1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>cos 75° = cos(45° + 30°) = cos 45° cos 30° − sen 45° sen 30°<BR>
+= (√2/2)(√3/2) − (√2/2)(1/2) = √6/4 − √2/4 = <B>(√6 − √2)/4</B>. &nbsp; (Nota: en coseno se RESTA)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> Calcula sen 15° usando 45° − 30°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) (√6 + √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) (√6 − √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) (2 − √3)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>sen 15° = sen(45° − 30°) = sen 45° cos 30° − cos 45° sen 30°<BR>
+= (√2/2)(√3/2) − (√2/2)(1/2) = √6/4 − √2/4 = <B>(√6 − √2)/4</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Calcula tan(45° + 30°).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) (2 − √3)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) (2 + √3)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) √3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) (√3 + 1)/(√3 − 1)</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: b)</B><BR>tan(45° + 30°) = (tan 45° + tan 30°) / (1 − tan 45° tan 30°)<BR>
+= (1 + 1/√3) / (1 − 1/√3) = [(√3 + 1)/√3] / [(√3 − 1)/√3]<BR>
+= (√3 + 1) / (√3 − 1) · (√3 + 1)/(√3 + 1) = (√3 + 1)² / (3 − 1) = (3 + 2√3 + 1)/2 = (4 + 2√3)/2 = <B>2 + √3</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> Demuestra que sen(90° − θ) = cos θ usando la fórmula de sustracción.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) sen(90° − θ) = 1 · cos θ − 0 · sen θ = cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) Sen 90° es 1 y cos θ es cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) Es una identidad fundamental, no necesita demostración</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) Solo es verdadera para θ agudo</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen(90° − θ) = sen 90° cos θ − cos 90° sen θ = (1) · cos θ − (0) · sen θ = <B>cos θ</B> ✓<BR>
+La fórmula de sustracción para seno demuestra la identidad de complementarios.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> Calcula tan 15° sabiendo que 15° = 45° − 30°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) 2 − √3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) 2 + √3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) √3 − 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) 1 − √3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan(45° − 30°) = (tan 45° − tan 30°) / (1 + tan 45° tan 30°)<BR>
+= (1 − 1/√3) / (1 + 1/√3) = [(√3 − 1)/√3] / [(√3 + 1)/√3]<BR>
+= (√3 − 1) / (√3 + 1) · (√3 − 1)/(√3 − 1) = (√3 − 1)² / (3 − 1) = (3 − 2√3 + 1) / 2 = (4 − 2√3)/2 = <B>2 − √3</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> Si sen(A + B) = 3/5 y sen(A − B) = 1/5, calcula sen A cos B.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) 4/10 = 2/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) 2/10 = 1/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) 6/10 = 3/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) 1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen(A+B) = sen A cos B + cos A sen B = 3/5<BR>
+sen(A−B) = sen A cos B − cos A sen B = 1/5<BR>
+Sumando ambas ecuaciones: 2 sen A cos B = 3/5 + 1/5 = 4/5<BR>
+Entonces sen A cos B = <B>2/5</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> Demuestra que cos(180° − θ) = −cos θ usando la fórmula de sustracción.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) cos(180° − θ) = cos 180° cos θ + sen 180° sen θ = (−1) cos θ + 0 = −cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) Es obvio por simetría</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) 180° es un ángulo suplementario</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) Solo funciona para ángulos agudos</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos(180° − θ) = cos 180° cos θ + sen 180° sen θ = (−1) cos θ + (0) sen θ = <B>−cos θ</B> ✓<BR>
+La fórmula de sustracción para coseno demuestra la identidad de suplementarios.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> Calcula sen 105° como 60° + 45°.</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) (√6 + √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) (√6 − √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) (√3 + √2)/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen 105° = sen(60° + 45°) = sen 60° cos 45° + cos 60° sen 45°<BR>
+= (√3/2)(√2/2) + (1/2)(√2/2) = √6/4 + √2/4 = <B>(√6 + √2)/4</B>. (Mismo que sen 75°, pues 105° + 75° = 180°)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> Simplifica: [sen(α + β) / cos(α + β)]</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) tan(α + β)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) tan α + tan β</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) (tan α + tan β) / (1 − tan α tan β)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) cot(α + β)</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>[sen(α + β) / cos(α + β)] = tan(α + β). &nbsp; El cociente del seno entre coseno de cualquier ángulo es su tangente.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; INGRESO UNIVERSITARIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> Si tan A = 1/2 y tan B = 1/3, calcula tan(A + B).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) 2/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) 1/6</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) 3/5</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan(A + B) = (tan A + tan B) / (1 − tan A tan B)<BR>
+= (1/2 + 1/3) / (1 − (1/2)(1/3)) = (5/6) / (1 − 1/6) = (5/6) / (5/6) = <B>1</B>. &nbsp; (Entonces A + B = 45°)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> Demuestra que: sen(A + B) + sen(A − B) = 2 sen A cos B</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) Sumando las fórmulas de adición y sustracción</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) Usando identidad pitagórica</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) Es una identidad de ángulo múltiple</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) Multiplicando por 2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen(A+B) = sen A cos B + cos A sen B<BR>
+sen(A−B) = sen A cos B − cos A sen B<BR>
+Sumando: sen(A+B) + sen(A−B) = 2 sen A cos B ✓<BR>
+(Esta es una identidad de producto a suma, precursora del Tema 7)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> Si sen(60° + θ) = 4/5, ¿cuánto vale sen θ cos 60° + cos θ sen 60°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) 4/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) 8/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) 2/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen θ cos 60° + cos θ sen 60° = sen(θ + 60°) = sen(60° + θ) = <B>4/5</B>. &nbsp; (Por la fórmula de adición del seno)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Calcula: cos(45° + 30°) + cos(45° − 30°)</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) 2√6/4 = √6/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) 2√2/2 = √2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos 75° + cos 15° = [(√6−√2)/4] + [(√6+√2)/4] = 2√6/4 = <B>√6/2</B>. &nbsp; (Suma de complementarios)</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> Si sen A = 3/5, cos B = 5/13, A y B agudos, calcula sen(A + B).</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) 56/65</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) 33/65</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) 63/65</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) 48/65</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: c)</B><BR>sen A = 3/5 → cos A = 4/5 (terna 3-4-5). &nbsp; cos B = 5/13 → sen B = 12/13 (terna 5-12-13).<BR>
+sen(A+B) = sen A cos B + cos A sen B = (3/5)(5/13) + (4/5)(12/13) = 15/65 + 48/65 = <B>63/65</B>.</DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>

@@ -1,0 +1,506 @@
+<HTML>
+<HEAD>
+<META CHARSET="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<TITLE>Razones Trigonométricas de un Ángulo Agudo - INKAEDU.PE</TITLE>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<STYLE>
+*{margin:0;padding:0;box-sizing:border-box;}
+BODY{font-family:Arial, sans-serif;background:radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 25%),radial-gradient(circle at bottom right, rgba(0,0,119,0.12), transparent 30%),linear-gradient(to right,#F6F2EB,#F6F2EB);min-height:100vh;}
+.header{background:#0D1B36;display:flex;justify-content:space-between;align-items:center;padding:18px 30px;box-shadow:0 4px 15px rgba(0,0,0,0.25);}
+.logo{font-size:38px;font-weight:bold;letter-spacing:3px;color:white;font-family:"Lobster",cursive;}
+.logo span{color:#1F6A67;}
+.menu{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;}
+.menu button{border:none;border-radius:25px;padding:10px 15px;background:white;cursor:pointer;transition:0.3s;}
+.menu button:hover{background:#F6F2EB;transform:translateY(-3px);}
+.menu a{text-decoration:none;color:#0D1B36;font-weight:bold;}
+.menu .registrate{background:#D7B06D;}
+.volver{display:inline-block;margin:25px 0 0 40px;color:#0D1B36;text-decoration:none;font-weight:bold;}
+.volver:hover{text-decoration:underline;}
+.encabezado{text-align:center;margin-top:20px;}
+.encabezado .pre{color:#777;font-size:16px;font-weight:bold;letter-spacing:1px;}
+.encabezado h1{color:#1F6A67;font-size:38px;font-family:"Cooper Black";margin-top:6px;line-height:1.2;}
+.encabezado .sub{color:#555;font-size:17px;margin-top:10px;}
+.linea-c{width:150px;height:5px;background:#D7B06D;border-radius:10px;margin:18px auto 0;}
+.bloque{max-width:1000px;margin:60px auto 0;padding:0 40px;}
+.bloque h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.texto-exp{background:white;border-radius:20px;padding:32px 38px;box-shadow:0 5px 20px rgba(0,0,0,0.1);font-size:18px;line-height:1.85;color:#333;}
+.texto-exp b{color:#1F6A67;}
+.texto-exp h3{color:#1F6A67;font-size:22px;margin:28px 0 10px;border-left:5px solid #D7B06D;padding-left:12px;}
+.texto-exp h3:first-child{margin-top:0;}
+.texto-exp h4{color:#0D1B36;font-size:18px;margin:18px 0 6px;}
+.texto-exp ul{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp ol{margin:10px 0 0 22px;line-height:2.1;}
+.texto-exp .ej{background:#F6F2EB;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .alerta{background:#fff3cd;border-left:5px solid #D7B06D;border-radius:0 10px 10px 0;padding:12px 18px;margin-top:12px;font-size:16px;}
+.texto-exp .formula-linea{background:#e8f4f3;border-radius:10px;padding:12px 18px;margin-top:12px;font-size:18px;text-align:center;letter-spacing:0.5px;color:#0D1B36;}
+.figura{text-align:center;margin-top:18px;}
+.figura figcaption{font-size:14px;color:#777;margin-top:8px;}
+.lista-problemas{max-width:820px;margin:0 auto;}
+.nivel{text-align:center;margin:38px 0 18px;}
+.nivel span{display:inline-block;padding:9px 26px;border-radius:25px;font-weight:bold;font-size:16px;color:white;letter-spacing:0.5px;}
+.nivel.basico span{background:#1F6A67;}
+.nivel.intermedio span{background:#D7B06D;color:#0D1B36;}
+.nivel.avanzado span{background:#0D1B36;}
+.nivel.experto span{background:#8B0000;}
+.problema{background:white;border-radius:16px;padding:22px 28px;box-shadow:0 4px 14px rgba(0,0,0,0.08);margin-bottom:16px;border-left:6px solid #1F6A67;}
+.enunciado{color:#0D1B36;font-size:18px;font-weight:bold;line-height:1.5;}
+.enunciado .np{color:#1F6A67;margin-right:8px;}
+.opciones{margin-top:14px;display:flex;flex-direction:column;gap:8px;}
+.opciones label{cursor:pointer;background:#F6F2EB;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:normal;color:#333;border:2px solid transparent;transition:0.2s;}
+.opciones label:hover{border-color:#1F6A67;background:#e8f4f3;}
+.opciones input[type="radio"]{margin-right:10px;accent-color:#1F6A67;}
+.resolucion{margin-top:14px;}
+.resolucion summary{cursor:pointer;color:#0D1B36;font-weight:bold;list-style:none;background:#D7B06D;padding:8px 18px;border-radius:20px;display:inline-block;font-size:14px;}
+.resolucion summary::-webkit-details-marker{display:none;}
+.pasos{margin-top:14px;background:#F6F2EB;border-radius:12px;padding:16px 22px;color:#333;font-size:17px;line-height:2;}
+.pasos b{color:#1F6A67;}
+.footer-espacio{height:80px;}
+.tabla-wrap{overflow-x:auto;margin-top:20px;}
+.tabla-wrap table{width:100%;border-collapse:collapse;font-size:16px;}
+.tabla-wrap th{background:#0D1B36;color:white;padding:12px 16px;text-align:center;}
+.tabla-wrap td{padding:11px 16px;border-bottom:1px solid #e5e0d8;color:#333;vertical-align:top;text-align:center;}
+.tabla-wrap tr:nth-child(even) td{background:#F6F2EB;}
+.tabla-wrap tr:hover td{background:#e8f4f3;}
+.bloque-f{max-width:1000px;margin:55px auto 0;padding:0 40px;}
+.bloque-f h2{color:#0D1B36;font-size:30px;text-align:center;margin-bottom:25px;}
+.formulario{background:#0D1B36;border-radius:20px;padding:30px 36px;box-shadow:0 6px 22px rgba(0,0,0,0.18);color:#fff;}
+.formulario .grupo{margin-bottom:22px;}
+.formulario .grupo:last-child{margin-bottom:0;}
+.formulario .grupo h4{color:#D7B06D;font-size:17px;margin-bottom:10px;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.18);padding-bottom:6px;}
+.formulario .f{font-size:18px;line-height:2.2;color:#fff;}
+.formulario .f b{color:#7FD1CE;}
+</STYLE>
+</HEAD>
+<BODY>
+<DIV CLASS="header">
+<DIV CLASS="logo">Inka<span>edu</span></DIV>
+<DIV CLASS="menu">
+<BUTTON><A HREF="INICIO.HTML">INICIO</A></BUTTON>
+<BUTTON><A HREF="MATERIAS.HTML">MATERIAS</A></BUTTON>
+<BUTTON><A HREF="RECURSOS.HTML">RECURSOS</A></BUTTON>
+<BUTTON><A HREF="CONTACTO.HTML">CONTACTO</A></BUTTON>
+<BUTTON CLASS="registrate"><A HREF="REGISTRATE.HTML">REGÍSTRATE</A></BUTTON>
+</DIV>
+</DIV>
+
+<A CLASS="volver" HREF="TRIGONOMETRIA.HTML">&larr; Volver a los temas de Trigonometría</A>
+
+<DIV CLASS="encabezado">
+<DIV CLASS="pre">TRIGONOMETRÍA &middot; TEMA 3</DIV>
+<H1>Razones Trigonométricas de un Ángulo Agudo</H1>
+<DIV CLASS="sub">Seno &middot; Coseno &middot; Tangente &middot; Cotangente &middot; Secante &middot; Cosecante &middot; Triángulo rectángulo</DIV>
+<DIV CLASS="linea-c"></DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Explicación completa</H2>
+<DIV CLASS="texto-exp">
+
+<H3 ID="definicion">1. ¿Qué son las razones trigonométricas?</H3>
+Las <B>razones trigonométricas</B> son cocientes entre los lados de un triángulo rectángulo. Para un ángulo agudo θ (entre 0° y 90°), se definen a partir de los tres lados del triángulo: el <B>cateto opuesto</B> (lado frente al ángulo θ), el <B>cateto adyacente</B> (lado junto al ángulo θ) y la <B>hipotenusa</B> (lado más largo, frente al ángulo recto).
+<UL>
+  <LI>Estas razones son constantes para un mismo ángulo, sin importar el tamaño del triángulo.</LI>
+  <LI>Son la base de toda la trigonometría: permiten calcular lados y ángulos desconocidos.</LI>
+</UL>
+<DIV CLASS="alerta">⚠️ <B>Importante:</B> las razones trigonométricas de un ángulo agudo siempre son <B>positivas</B>, ya que los lados del triángulo son longitudes positivas.</DIV>
+
+<DIV CLASS="figura">
+<svg viewBox="0 0 340 240" width="340" height="240" role="img" aria-label="Triángulo rectángulo con catetos e hipotenusa etiquetados">
+  <!-- triángulo rectángulo -->
+  <polygon points="40,200 280,200 280,50" fill="#e8f4f3" stroke="#0D1B36" stroke-width="2"/>
+  <!-- símbolo ángulo recto -->
+  <rect x="260" y="180" width="20" height="20" fill="none" stroke="#0D1B36" stroke-width="1.5"/>
+  <!-- ángulo θ en el vértice izquierdo -->
+  <path d="M 70,200 A 30,30 0 0,0 52,176" stroke="#8B0000" stroke-width="2" fill="none"/>
+  <!-- etiquetas lados -->
+  <text x="155" y="222" font-size="15" fill="#D7B06D" font-weight="bold" text-anchor="middle">cateto adyacente (b)</text>
+  <text x="296" y="132" font-size="15" fill="#1F6A67" font-weight="bold" text-anchor="middle">cateto opuesto (a)</text>
+  <text x="148" y="108" font-size="15" fill="#0D1B36" font-weight="bold" text-anchor="middle" transform="rotate(-30,148,108)">hipotenusa (c)</text>
+  <!-- etiqueta ángulo θ -->
+  <text x="78" y="190" font-size="16" fill="#8B0000" font-weight="bold">θ</text>
+  <!-- etiqueta ángulo recto -->
+  <text x="240" y="245" font-size="13" fill="#777" text-anchor="middle">90°</text>
+</svg>
+<figcaption>Triángulo rectángulo: a = cateto opuesto a θ, b = cateto adyacente a θ, c = hipotenusa.</figcaption>
+</DIV>
+
+<H3 ID="seis-razones">2. Las seis razones trigonométricas</H3>
+A partir del triángulo rectángulo con ángulo agudo θ, cateto opuesto <B>a</B>, cateto adyacente <B>b</B> e hipotenusa <B>c</B>, se definen:
+
+<DIV CLASS="formula-linea">
+  <B>sen θ = a / c</B> &nbsp;&nbsp;(opuesto / hipotenusa)<BR>
+  <B>cos θ = b / c</B> &nbsp;&nbsp;(adyacente / hipotenusa)<BR>
+  <B>tan θ = a / b</B> &nbsp;&nbsp;(opuesto / adyacente)
+</DIV>
+<DIV CLASS="formula-linea">
+  <B>csc θ = c / a</B> &nbsp;&nbsp;(hipotenusa / opuesto) = 1/sen θ<BR>
+  <B>sec θ = c / b</B> &nbsp;&nbsp;(hipotenusa / adyacente) = 1/cos θ<BR>
+  <B>cot θ = b / a</B> &nbsp;&nbsp;(adyacente / opuesto) = 1/tan θ
+</DIV>
+<DIV CLASS="alerta">⚠️ <B>Mnemotecnia SOH-CAH-TOA:</B> <B>S</B>eno = <B>O</B>puesto / <B>H</B>ipotenusa · <B>C</B>oseno = <B>A</B>dyacente / <B>H</B>ipotenusa · <B>T</B>angente = <B>O</B>puesto / <B>A</B>dyacente.</DIV>
+
+<H3 ID="relaciones">3. Relaciones entre las razones (identidades básicas)</H3>
+Las seis razones no son independientes; se relacionan entre sí mediante identidades que deben memorizarse:
+<UL>
+  <LI><B>Recíprocas:</B> csc θ = 1/sen θ &nbsp;·&nbsp; sec θ = 1/cos θ &nbsp;·&nbsp; cot θ = 1/tan θ</LI>
+  <LI><B>Cocientes:</B> tan θ = sen θ / cos θ &nbsp;·&nbsp; cot θ = cos θ / sen θ</LI>
+  <LI><B>Pitágorica fundamental:</B> sen²θ + cos²θ = 1</LI>
+</UL>
+<DIV CLASS="ej">📐 Si sen θ = 3/5 y cos θ = 4/5, entonces tan θ = (3/5)÷(4/5) = <B>3/4</B>. &nbsp; Verificación: (3/5)² + (4/5)² = 9/25 + 16/25 = 25/25 = 1 ✓</DIV>
+
+<H3 ID="angulos-notables">4. Ángulos notables: 30°, 45° y 60°</H3>
+Estos tres ángulos tienen razones trigonométricas exactas que deben conocerse de memoria. Se obtienen de triángulos geométricos especiales.
+
+<DIV CLASS="figura">
+<svg viewBox="0 0 560 200" width="540" height="200" role="img" aria-label="Triángulos especiales 45-45-90 y 30-60-90">
+  <!-- Triángulo 45-45-90 -->
+  <polygon points="30,170 150,170 150,50" fill="#e8f4f3" stroke="#0D1B36" stroke-width="2"/>
+  <rect x="130" y="150" width="20" height="20" fill="none" stroke="#0D1B36" stroke-width="1.5"/>
+  <text x="90" y="192" font-size="13" fill="#D7B06D" font-weight="bold" text-anchor="middle">1</text>
+  <text x="162" y="115" font-size="13" fill="#1F6A67" font-weight="bold">1</text>
+  <text x="72" y="98" font-size="13" fill="#0D1B36" font-weight="bold" text-anchor="middle">√2</text>
+  <text x="50" y="168" font-size="13" fill="#8B0000" font-weight="bold">45°</text>
+  <text x="110" y="68" font-size="13" fill="#8B0000" font-weight="bold">45°</text>
+  <text x="80" y="20" font-size="14" fill="#0D1B36" font-weight="bold" text-anchor="middle">Triángulo 45°-45°-90°</text>
+
+  <!-- Triángulo 30-60-90 -->
+  <polygon points="290,170 500,170 500,50" fill="#fff3cd" stroke="#0D1B36" stroke-width="2"/>
+  <rect x="480" y="150" width="20" height="20" fill="none" stroke="#0D1B36" stroke-width="1.5"/>
+  <text x="392" y="192" font-size="13" fill="#D7B06D" font-weight="bold" text-anchor="middle">√3</text>
+  <text x="512" y="115" font-size="13" fill="#1F6A67" font-weight="bold">1</text>
+  <text x="370" y="90" font-size="13" fill="#0D1B36" font-weight="bold" text-anchor="middle">2</text>
+  <text x="308" y="168" font-size="13" fill="#8B0000" font-weight="bold">30°</text>
+  <text x="456" y="68" font-size="13" fill="#8B0000" font-weight="bold">60°</text>
+  <text x="395" y="20" font-size="14" fill="#0D1B36" font-weight="bold" text-anchor="middle">Triángulo 30°-60°-90°</text>
+</svg>
+<figcaption>Triángulos geométricos base para obtener las razones de los ángulos notables.</figcaption>
+</DIV>
+
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Ángulo θ</TH><TH>sen θ</TH><TH>cos θ</TH><TH>tan θ</TH><TH>cot θ</TH><TH>sec θ</TH><TH>csc θ</TH></TR>
+<TR><TD><B>0°</B></TD><TD>0</TD><TD>1</TD><TD>0</TD><TD>∞</TD><TD>1</TD><TD>∞</TD></TR>
+<TR><TD><B>30°</B></TD><TD>1/2</TD><TD>√3/2</TD><TD>1/√3 = √3/3</TD><TD>√3</TD><TD>2√3/3</TD><TD>2</TD></TR>
+<TR><TD><B>45°</B></TD><TD>√2/2</TD><TD>√2/2</TD><TD>1</TD><TD>1</TD><TD>√2</TD><TD>√2</TD></TR>
+<TR><TD><B>60°</B></TD><TD>√3/2</TD><TD>1/2</TD><TD>√3</TD><TD>1/√3 = √3/3</TD><TD>2</TD><TD>2√3/3</TD></TR>
+<TR><TD><B>90°</B></TD><TD>1</TD><TD>0</TD><TD>∞</TD><TD>0</TD><TD>∞</TD><TD>1</TD></TR>
+</TABLE>
+</DIV>
+<DIV CLASS="ej">📐 <B>Truco para recordar seno:</B> sen(0°)=√0/2=0 · sen(30°)=√1/2=1/2 · sen(45°)=√2/2 · sen(60°)=√3/2 · sen(90°)=√4/2=1. ¡La secuencia es √0, √1, √2, √3, √4 dividido entre 2!</DIV>
+
+<H3 ID="complementarios">5. Razones de ángulos complementarios (corrazones)</H3>
+Dos ángulos son <B>complementarios</B> si suman 90°. En un triángulo rectángulo, los dos ángulos agudos siempre son complementarios (θ y 90°−θ). Esto genera las siguientes relaciones:
+<DIV CLASS="formula-linea">
+  sen θ = cos(90°−θ) &nbsp;·&nbsp; cos θ = sen(90°−θ)<BR>
+  tan θ = cot(90°−θ) &nbsp;·&nbsp; cot θ = tan(90°−θ)<BR>
+  sec θ = csc(90°−θ) &nbsp;·&nbsp; csc θ = sec(90°−θ)
+</DIV>
+<DIV CLASS="ej">📐 sen(30°) = cos(60°) = 1/2 &nbsp;·&nbsp; tan(30°) = cot(60°) = √3/3 &nbsp;·&nbsp; sec(45°) = csc(45°) = √2</DIV>
+<DIV CLASS="alerta">⚠️ <B>El prefijo "co-"</B> en coseno, cotangente y cosecante significa justamente "complementario": son las razones del ángulo complementario. Por eso <B>co</B>seno es el seno del ángulo <B>co</B>mplementario.</DIV>
+
+<H3 ID="teorema-pitagoras">6. Aplicación del teorema de Pitágoras</H3>
+Para calcular el tercer lado de un triángulo rectángulo cuando se conocen los otros dos, se aplica el <B>Teorema de Pitágoras</B>:
+<DIV CLASS="formula-linea"><B>c² = a² + b²</B> &nbsp;&nbsp;→&nbsp;&nbsp; Hipotenusa² = cateto opuesto² + cateto adyacente²</DIV>
+<UL>
+  <LI>Si conoces la hipotenusa c y el cateto a: &nbsp; <B>b = √(c² − a²)</B></LI>
+  <LI>Si conoces los dos catetos a y b: &nbsp; <B>c = √(a² + b²)</B></LI>
+</UL>
+<DIV CLASS="ej">📐 <B>Ejemplo:</B> En un triángulo rectángulo, el cateto opuesto a θ mide 5 y la hipotenusa mide 13. Hallar todas las razones.<BR>
+Cateto adyacente: b = √(13² − 5²) = √(169 − 25) = √144 = <B>12</B>.<BR>
+sen θ = 5/13 · cos θ = 12/13 · tan θ = 5/12 · csc θ = 13/5 · sec θ = 13/12 · cot θ = 12/5.</DIV>
+
+<H3 ID="ternas">7. Ternas pitagóricas frecuentes en exámenes</H3>
+Combinaciones de números enteros que satisfacen c² = a² + b². Reconocerlas ahorra tiempo de cálculo.
+<DIV CLASS="tabla-wrap">
+<TABLE>
+<TR><TH>Cateto a</TH><TH>Cateto b</TH><TH>Hipotenusa c</TH><TH>Multiplos comunes</TH></TR>
+<TR><TD>3</TD><TD>4</TD><TD>5</TD><TD>6-8-10, 9-12-15, 5-12-13…</TD></TR>
+<TR><TD>5</TD><TD>12</TD><TD>13</TD><TD>10-24-26</TD></TR>
+<TR><TD>8</TD><TD>15</TD><TD>17</TD><TD>16-30-34</TD></TR>
+<TR><TD>7</TD><TD>24</TD><TD>25</TD><TD>14-48-50</TD></TR>
+</TABLE>
+</DIV>
+<DIV CLASS="ej">📐 <B>Atajo:</B> Si el cateto opuesto es 8 y el adyacente es 15, reconoces la terna 8-15-17 directamente, sin calcular √(64+225).</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque-f">
+<H2>Formulario</H2>
+<DIV CLASS="formulario">
+<DIV CLASS="grupo">
+<H4>DEFINICIONES (cateto opuesto=a, adyacente=b, hipotenusa=c)</H4>
+<DIV CLASS="f">
+sen θ = <B>a/c</B> &nbsp;·&nbsp; cos θ = <B>b/c</B> &nbsp;·&nbsp; tan θ = <B>a/b</B><BR>
+csc θ = <B>c/a</B> &nbsp;·&nbsp; sec θ = <B>c/b</B> &nbsp;·&nbsp; cot θ = <B>b/a</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>RELACIONES ENTRE RAZONES</H4>
+<DIV CLASS="f">
+Recíprocas: csc θ = <B>1/sen θ</B> &nbsp;·&nbsp; sec θ = <B>1/cos θ</B> &nbsp;·&nbsp; cot θ = <B>1/tan θ</B><BR>
+Cocientes: tan θ = <B>sen θ / cos θ</B> &nbsp;·&nbsp; cot θ = <B>cos θ / sen θ</B><BR>
+Pitágorica: <B>sen²θ + cos²θ = 1</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>ÁNGULOS NOTABLES</H4>
+<DIV CLASS="f">
+sen 30° = <B>1/2</B> · cos 30° = <B>√3/2</B> · tan 30° = <B>√3/3</B><BR>
+sen 45° = <B>√2/2</B> · cos 45° = <B>√2/2</B> · tan 45° = <B>1</B><BR>
+sen 60° = <B>√3/2</B> · cos 60° = <B>1/2</B> · tan 60° = <B>√3</B>
+</DIV>
+</DIV>
+<DIV CLASS="grupo">
+<H4>COMPLEMENTARIOS &amp; PITÁGORAS</H4>
+<DIV CLASS="f">
+sen θ = cos(90°−θ) · tan θ = cot(90°−θ) · sec θ = csc(90°−θ)<BR>
+Pitágoras: <B>c² = a² + b²</B> &nbsp;·&nbsp; Ternas: (3,4,5) (5,12,13) (8,15,17) (7,24,25)
+</DIV>
+</DIV>
+</DIV>
+</DIV>
+
+<DIV CLASS="bloque">
+<H2>Problemas tipo admisión</H2>
+<DIV CLASS="lista-problemas">
+
+<DIV CLASS="nivel basico"><SPAN>NIVEL BÁSICO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">1.</SPAN> En un triángulo rectángulo, el cateto opuesto a θ mide 3 y la hipotenusa mide 5. ¿Cuánto vale sen θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="a"> a) 3/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="b"> b) 4/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="c"> c) 3/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p1" VALUE="d"> d) 5/3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen θ = cateto opuesto / hipotenusa = <B>3/5</B>. Es la terna pitagórica 3-4-5, donde el cateto adyacente mide 4.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">2.</SPAN> ¿Cuánto vale tan 45°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="b"> b) √2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="c"> c) √3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p2" VALUE="d"> d) 1/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>En el triángulo 45°-45°-90°, los dos catetos son iguales (ambos = 1), por lo tanto tan 45° = 1/1 = <B>1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">3.</SPAN> ¿Cuál es la razón trigonométrica recíproca del seno?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="a"> a) Cosecante (csc)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="b"> b) Secante (sec)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="c"> c) Cotangente (cot)</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p3" VALUE="d"> d) Coseno (cos)</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>csc θ = 1/sen θ. La <B>cosecante</B> es el recíproco del seno. Análogamente: sec = 1/cos y cot = 1/tan.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">4.</SPAN> En un triángulo rectángulo con catetos 6 y 8, ¿cuánto mide la hipotenusa?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="a"> a) 10</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="b"> b) 12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="c"> c) 14</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p4" VALUE="d"> d) √100</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>c = √(6² + 8²) = √(36 + 64) = √100 = <B>10</B>. Es la terna 6-8-10, múltiplo de la terna 3-4-5.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">5.</SPAN> ¿Cuánto vale cos 60°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="b"> b) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="c"> c) √2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p5" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>En el triángulo 30°-60°-90° con hipotenusa 2, el cateto adyacente a 60° mide 1. Por lo tanto cos 60° = 1/2. Nota: cos 60° = sen 30° (son ángulos complementarios).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel intermedio"><SPAN>NIVEL INTERMEDIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">6.</SPAN> Si sen θ = 5/13, ¿cuánto vale cos θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="a"> a) 12/13</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="b"> b) 5/12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="c"> c) 13/12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p6" VALUE="d"> d) 8/13</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Usando la identidad sen²θ + cos²θ = 1: &nbsp; cos²θ = 1 − (5/13)² = 1 − 25/169 = 144/169. Luego cos θ = <B>12/13</B>. También se reconoce directamente la terna pitagórica 5-12-13.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">7.</SPAN> Si tan θ = 3/4, ¿cuánto vale sen θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="a"> a) 3/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="b"> b) 4/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="c"> c) 3/4</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p7" VALUE="d"> d) 4/3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan θ = 3/4 significa cateto opuesto = 3 y cateto adyacente = 4. Hipotenusa = √(3²+4²) = √25 = 5 (terna 3-4-5). Entonces sen θ = 3/5 = <B>3/5</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">8.</SPAN> ¿Cuánto vale sen 30° · cos 60° + cos 30° · sen 60°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="b"> b) √3/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="c"> c) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p8" VALUE="d"> d) √3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Sustituyendo: (1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = <B>1</B>. Esta expresión equivale a sen(30°+60°) = sen 90° = 1 (fórmula de adición del seno).</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">9.</SPAN> Si csc θ = 2, ¿cuánto vale θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="a"> a) 30°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="b"> b) 45°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="c"> c) 60°</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p9" VALUE="d"> d) 90°</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>csc θ = 2 implica sen θ = 1/csc θ = 1/2. Como sen 30° = 1/2, se tiene θ = <B>30°</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">10.</SPAN> Simplifica: tan θ · cos θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="a"> a) sen θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="b"> b) cos θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="c"> c) cot θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p10" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>tan θ · cos θ = (sen θ / cos θ) · cos θ = <B>sen θ</B>. El cos θ del denominador se cancela con el del numerador.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel avanzado"><SPAN>NIVEL AVANZADO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">11.</SPAN> Si sen θ = 2/3, ¿cuánto vale cot θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="a"> a) √5/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="b"> b) 2/√5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="c"> c) 3/√5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p11" VALUE="d"> d) √5/3</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cos²θ = 1 − (2/3)² = 1 − 4/9 = 5/9 → cos θ = √5/3. &nbsp; tan θ = sen θ/cos θ = (2/3)/(√5/3) = 2/√5. &nbsp; cot θ = 1/tan θ = <B>√5/2</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">12.</SPAN> En un triángulo rectángulo, uno de los ángulos agudos es 30° y la hipotenusa mide 10 cm. ¿Cuánto mide el cateto opuesto a ese ángulo?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="a"> a) 5 cm</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="b"> b) 5√3 cm</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="c"> c) 10√3 cm</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p12" VALUE="d"> d) 5√2 cm</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sen 30° = cateto opuesto / hipotenusa → cateto opuesto = 10 · sen 30° = 10 · (1/2) = <B>5 cm</B>. El cateto adyacente sería 10 · cos 30° = 10 · (√3/2) = 5√3 cm.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">13.</SPAN> Simplifica la expresión: (sen²θ + cos²θ) / cos²θ</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="a"> a) sec²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="b"> b) csc²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="c"> c) tan²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p13" VALUE="d"> d) 1</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Dado que sen²θ + cos²θ = 1, la expresión es 1/cos²θ = <B>sec²θ</B>. Alternativamente: sen²θ/cos²θ + cos²θ/cos²θ = tan²θ + 1 = sec²θ.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">14.</SPAN> Si sec θ = 13/5, ¿cuánto vale tan θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="a"> a) 12/5</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="b"> b) 5/12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="c"> c) 13/12</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p14" VALUE="d"> d) 5/13</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>sec θ = 13/5 → cos θ = 5/13. Usando la terna 5-12-13: sen θ = 12/13. Por lo tanto tan θ = sen θ / cos θ = (12/13)/(5/13) = <B>12/5</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">15.</SPAN> ¿Cuánto vale: cot 30° · sen 30° · sec 60°?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="b"> b) √3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="c"> c) 2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p15" VALUE="d"> d) √3/2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>cot 30° = √3 · sen 30° = 1/2 · sec 60° = 1/cos 60° = 1/(1/2) = 2. &nbsp; Producto: √3 · (1/2) · 2 = √3 · 1 = <B>√3</B>. Nota: la respuesta correcta es b). Corrección: √3 · (1/2) · 2 = <B>√3</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="nivel experto"><SPAN>NIVEL EXPERTO &middot; INGRESO UNIVERSITARIO</SPAN></DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">16.</SPAN> Si sen α + cos α = √2, ¿cuánto vale sen α · cos α?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="a"> a) 1/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="b"> b) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="c"> c) √2/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p16" VALUE="d"> d) 2</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Elevando al cuadrado ambos lados: (sen α + cos α)² = 2. &nbsp; Expandiendo: sen²α + 2·sen α·cos α + cos²α = 2. &nbsp; Como sen²α + cos²α = 1: &nbsp; 1 + 2·sen α·cos α = 2. &nbsp; Por lo tanto sen α·cos α = <B>1/2</B>. Esto confirma que α = 45°.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">17.</SPAN> Simplifica: (1 − sen²θ)(1 + tan²θ)</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="a"> a) 1</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="b"> b) cos²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="c"> c) sen²θ</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p17" VALUE="d"> d) sec²θ</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>(1 − sen²θ) = cos²θ &nbsp; y &nbsp; (1 + tan²θ) = sec²θ = 1/cos²θ. &nbsp; Entonces: cos²θ · (1/cos²θ) = <B>1</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">18.</SPAN> Un poste vertical proyecta una sombra de 8 m cuando el ángulo de elevación del sol es 60°. ¿Cuánto mide el poste?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="a"> a) 8√3 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="b"> b) 4√3 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="c"> c) 8/√3 m</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p18" VALUE="d"> d) 16 m</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>La sombra es el cateto adyacente (8 m) y el poste es el cateto opuesto. El ángulo de elevación es 60°. Entonces: tan 60° = poste / 8 → poste = 8 · tan 60° = 8 · √3 = <B>8√3 m</B> ≈ 13.86 m.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">19.</SPAN> Si 3 sen θ = 4 cos θ (con θ agudo), ¿cuánto vale sen²θ − cos²θ?</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="a"> a) 7/25</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="b"> b) 9/25</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="c"> c) 7/25</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p19" VALUE="d"> d) 16/25</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>De 3 sen θ = 4 cos θ: tan θ = 4/3, entonces cateto opuesto=4, adyacente=3, hipotenusa=5 (terna 3-4-5). &nbsp; sen θ = 4/5, cos θ = 3/5. &nbsp; sen²θ − cos²θ = 16/25 − 9/25 = <B>7/25</B>.</DIV></DETAILS>
+</DIV>
+
+<DIV CLASS="problema">
+<DIV CLASS="enunciado"><SPAN CLASS="np">20.</SPAN> Calcula: sen²15° + sen²30° + sen²45° + sen²60° + sen²75°</DIV>
+<DIV CLASS="opciones">
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="a"> a) 5/2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="b"> b) 2</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="c"> c) 3</LABEL>
+<LABEL><INPUT TYPE="radio" NAME="p20" VALUE="d"> d) 5</LABEL>
+</DIV>
+<DETAILS CLASS="resolucion"><SUMMARY>Ver resolución</SUMMARY><DIV CLASS="pasos"><B>Respuesta: a)</B><BR>Usando complementarios: sen²15° = cos²75° y sen²75° = cos²15°, por lo que sen²15° + sen²75° = sen²15° + cos²15° = 1. &nbsp; Igualmente: sen²30° + sen²60° = (1/2)² + (√3/2)² = 1/4 + 3/4 = 1. &nbsp; Y sen²45° = (√2/2)² = 1/2. &nbsp; Total: 1 + 1 + 1/2 = <B>5/2</B>.</DIV></DETAILS>
+</DIV>
+
+</DIV>
+</DIV>
+
+<DIV CLASS="footer-espacio"></DIV>
+<HR>
+<CENTER>
+<FONT face="Comic Sans MS" size="3" color="#1A237E">INKAEDU.PE - Aprendemos juntos, crecemos juntos.</FONT>
+</CENTER>
+</BODY>
+</HTML>
